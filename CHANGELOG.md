@@ -12,7 +12,8 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`ernestdefoe/lobby`](https://github.com/ernestdefoe/lobby) (8% complete)
+* [`ernestdefoe/lobby`](https://github.com/ernestdefoe/lobby) (10% complete)
+* [`huseyinfiliz/theme-transitions`](https://github.com/huseyinfiliz/theme-transitions) (22% complete)
 
 
 **Updated translations for extensions**:
