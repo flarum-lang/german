@@ -10,9 +10,15 @@ CHANGELOG
 * Updated Flarum core translations (8 added).
 
 
+**Added support for new extensions**:
+
+* [`ernestdefoe/lobby`](https://github.com/ernestdefoe/lobby) (8% complete)
+
+
 **Updated translations for extensions**:
 
 * [`ernestdefoe/segue`](https://github.com/ernestdefoe/segue) (12 added, 2 changed, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (188 added, 4 changed, 54% complete)
 
 
