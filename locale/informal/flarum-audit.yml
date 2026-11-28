@@ -37,6 +37,7 @@ flarum-audit:
         access_token: Zugriffstoken
         api_key: API-Schlüssel
         cli: Befehlszeile
+        mcp: MCP
         session: Websitzung
         unknown: 'Unbekannter Client'
       controls:
