@@ -11,3 +11,6 @@ ernestdefoe-lobby:
       accent_label: Akzentfarbe
       accent_pink: Pink
       accent_primary: 'Farbe des forumsdť'
+  forum:
+    row:
+      new_since: 'Neu seit dem letzten Besuch'
