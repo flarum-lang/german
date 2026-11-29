@@ -26,6 +26,7 @@ CHANGELOG
 * [`ernestdefoe/segue`](https://github.com/ernestdefoe/segue) (12 added, 4 changed, 100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (200 added, 4 changed, 55% complete)
+* [`flarum/mcp`](https://github.com/flarum/mcp) (28 added, 64% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (2 added, 100% complete)
 
 
