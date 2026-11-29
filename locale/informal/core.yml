@@ -72,13 +72,13 @@ core:
         pause_help: 'Während der Pause nehmen Worker keine neuen Aufträge aus den betroffenen Warteschlangen mehr an – die Aufträge sammeln sich an, bis die Bearbeitung wieder aufgenommen wird. Bereits laufende Aufträge sind davon nicht betroffen.'
         pause_label: 'Verarbeitung der Warteschlange pausieren'
         pause_queue_label: 'Warteschlange {queue} pausieren'
-        rest_help: 'Zeit, die zwischen der Verarbeitung von Jobs gewartet werden soll. Der Standardwert ist 0 Sekunden.'
+        rest_help: 'Zeit, die zwischen der Verarbeitung von Aufträgen gewartet werden soll. Der Standardwert ist 0 Sekunden.'
         rest_label: 'Restzeit (Sekunden)'
         retries_help: 'Maximale Anzahl von Versuchen, einen Job auszuführen, bevor er als fehlgeschlagen markiert wird. Der Standardwert ist 1.'
         retries_label: Job-Wiederholungsversuche
         section_label: Warteschlange
         sync_help: 'Für eine bessere Leistung und Benutzererfahrung solltest du die Verwendung des Datenbank-Warteschlangentreibers in Betracht ziehen. Weitere Informationen findest du in der Dokumentation.'
-        sync_info: 'Dein Forum verwendet den synchronen Warteschlangentreiber. Jobs werden sofort im Hauptprozess-Thread verarbeitet.'
+        sync_info: 'Dein Forum verwendet den synchronen Warteschlangentreiber. Aufträge werden sofort im Hauptprozess-Thread verarbeitet.'
         timeout_help: 'Maximaldauer, die ein einzelner Job ausgeführt werden kann. Der Standardwert beträgt 60 Sekunden.'
         timeout_label: 'Zeitlimit für Jobs (Sekunden)'
       search:
@@ -289,6 +289,7 @@ core:
       queue_paused_warning: 'Die Warteschlangenverarbeitung wurde pausiert (Warteschlange: {queues}). Die Aufträge sammeln sich an, bis die Verarbeitung wieder aufgenommen wird.'
       status:
         headers:
+          image-driver: Bild-Treiber
           queue-driver: Warteschlangen-Treiber
           scheduler-status: Scheduler
           session-driver: Session-Treiber
@@ -321,6 +322,7 @@ core:
       delete_button: 'Gruppe löschen'
       delete_confirmation: 'Bist du sicher, dass du diese Gruppe löschen möchtest? Die Mitglieder der Gruppe werden nicht gelöscht.'
       hide_label: 'Im Forum ausblenden'
+      icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
       icon_image_label: '=> core.ref.icon_image'
       icon_image_text: '=> core.ref.icon_image_text'
       icon_label: '=> core.ref.icon'
@@ -365,12 +367,16 @@ core:
       mail_smtp_verify_peer_help: 'Überprüfe das SSL-Zertifikat des Servers, wenn du TLS- oder SSL-Verschlüsselung verwendest. Deaktiviere diese Option nur, wenn dein Mailserver ein selbstsigniertes Zertifikat verwendet.'
       mail_smtp_verify_peer_label: 'SSL-Zertifikat überprüfen'
       mail_username_label: '=> core.ref.username'
+      mailgun_description: 'Versende E-Mails über die HTTP-API von Mailgun. Gib die Domain und den geheimen Schlüssel aus deinem Mailgun-Konto ein und wähle die Region aus, die deiner Domain entspricht.'
       mailgun_heading: 'Mailgun Einstellungen'
       not_sending_message: 'Flarum sendet derzeit keine E-Mails. Bitte überprüfe die Korrektheit deiner E-Mail-Konfiguration.'
       postmark_description: 'E-Mails über die HTTP-API von Postmark versenden. Optional kann ein Nachrichtenstream angegeben werden, um einen anderen als den Standardstream zu verwenden.'
       postmark_heading: Postmark-Einstellungen
+      register_webhook_button: 'Webhook mit Anbieter registrieren'
+      register_webhook_success: 'Webhook mit deinem E-Mail-Anbieter registriert.'
       sections:
         sending:
+          description: 'Von welchem Absender die E-Mails deines Forums stammen und wie sie versendet werden.'
           label: Versand
       send_test_mail_button: Absenden
       send_test_mail_heading: 'Test-E-Mail senden'
@@ -378,8 +384,26 @@ core:
       send_test_mail_text: 'Versende eine E-Mail mit der gegebenen Konfiguration an deine Adresse, {email}.'
       smtp_description: 'Konfiguriere die SMTP-Verbindungseinstellungen. Gängige Konfigurationen: Port 587 mit TLS oder Port 465 mit SSL.'
       smtp_heading: 'SMTP Einstellungen'
+      suppress_bounced_help: 'Wenn aktiviert, werden Nutzer, deren E-Mail-Adresse zu einem Rücklauf geführt hat oder die eine Spam-Beschwerde eingereicht haben, beim Versand von Benachrichtigungs-E-Mails übersprungen, bis sie ihre E-Mail-Adresse aktualisieren und bestätigen.'
+      suppress_bounced_label: 'Sende keine E-Mails mehr an Adressen, bei denen die Zustellung fehlgeschlagen ist'
       title: '=> core.ref.email'
+      unregister_webhook_button: 'Webhook vom Anbieter entfernen'
+      unregister_webhook_success: 'Webhook von deinem E-Mail-Anbieter entfernt.'
+      webhook_password_label: Webhook-Passwort
+      webhook_url_help: 'Füge diese URL als Webhook im Dashboard deines E-Mail-Anbieters hinzu und aktiviere dabei die Ereignisse für Bounce-Meldungen und Spam-Beschwerden.'
       webhook_url_label: Webhook-URL
+      webhook_url_provision_help: '„Webhook mit Anbieter registrieren“ fügt diese URL automatisch bei deinem E-Mail-Anbieter hinzu.'
+      webhook_username_help: 'Wähle einen Benutzernamen ohne Doppelpunkte und ein sicheres Passwort. Diese Angaben sind für Treiber erforderlich, die Webhooks anhand von Benutzername und Passwort authentifizieren, sowie für Foren, die hinter einer HTTP-Basisauthentifizierung liegen. Die Anmeldedaten sind in der Webhook-URL enthalten. Nachdem du diese geändert hast, registriere den Webhook erneut oder aktualisiere dessen URL im Dashboard deines Anbieters.'
+      webhook_username_label: Webhook-Benutzername
+    email_bounces:
+      not_configured: 'Die Bearbeitung von Rückläufern ist noch nicht vollständig eingerichtet, daher werden keine Rückläufer empfangen. <a>Überprüfe deine E-Mail-Einstellungen</a>.'
+      period_hour: 'Letzte Stunde'
+      period_month: 'Letzter Monat'
+      period_total: Allzeit
+      period_week: 'Letzte Woche'
+      refresh: Aktualisieren
+      title: E-Mail-Rückläufer
+      view_affected: 'Betroffene Benutzer anzeigen'
     extension:
       abandoned_no_replacement: 'Diese Erweiterung wird vom Autor nicht mehr gepflegt und erhält möglicherweise keine Updates mehr.'
       abandoned_with_replacement: 'Diese Erweiterung wurde durch {replacement} ersetzt. Ziehe in Betracht, zum Ersatzpaket zu wechseln.'
@@ -400,6 +424,7 @@ core:
         website: Webseite
       no_permissions: 'Diese Erweiterung verfügt über keine Berechtigungen.'
       no_settings: 'Diese Erweiterung verfügt über keine Einstellungen.'
+      no_settings_or_permissions: 'Diese Erweiterung hat keine Einstellungen und erfordert keine Berechtigungen.'
       open_modal: 'Einstellungen öffnen'
       permissions_title: Berechtigungen
       purge_button: Bereinigen
@@ -416,6 +441,7 @@ core:
         title_extension: 'Einstellungen für {extensionTitle} zurücksetzen'
         warning: 'Dieser Vorgang ist unwiderruflich. Die folgenden Einstellungen werden dauerhaft aus der Datenbank gelöscht und auf ihre Standardwerte zurückgesetzt. Die Daten dieser Erweiterung sind davon nicht betroffen.'
       safe_mode_warning: 'Der abgesicherte Modus ist derzeit aktiviert. Erweiterungen werden nicht gestartet, sodass auf ihre Einstellungen nicht zugegriffen werden kann.'
+      unsaved_changes: 'Ungespeicherte Änderungen'
     extensions-health-widget:
       abandoned_no_replacement: 'Kein Ersatz verfügbar'
       abandoned_with_replacement: 'Ersetzt durch {replacement}'
@@ -502,6 +528,7 @@ core:
       participate_heading: Teilnehmer
       post_without_throttle_label: 'Mehrfachantworten ohne Wartezeit gestatten'
       read_heading: Lesen
+      remove_scope_button: '=> core.ref.remove'
       remove_scope_confirmation: 'Möchtest du den Bereich {scope} wirklich entfernen?'
       remove_scope_label: 'Geltungsbereich {scope} entfernen'
       rename_discussions_label: 'Diskussionen umbenennen'
@@ -537,12 +564,19 @@ core:
       saved_message: 'Deine Änderungen wurden gespeichert.'
       select_dropdown_custom_label: Benutzerdefiniert
       submit_button: '=> core.ref.save_changes'
+    streaming-warning:
+      check_again_button: 'Erneut prüfen'
+      detail: 'Dieser Server hält Antworten, die den Browser erreichen sollten, während sie geschrieben werden, zurück und sendet sie erst, wenn sie vollständig sind. Der Fortschritt, wie beispielsweise das Leeren des Caches, sowie Antworten, die bei ihrem Eintreffen geschrieben werden, werden erst am Ende angezeigt. Deaktiviere die Pufferung für diese Website, wo immer sie aktiviert ist: PHPs `output_buffering` oder `zlib.output_compression`, Apaches `mod_deflate` (oder `flushpackets=on` für PHP-FPM hinter `mod_proxy_fcgi`), nginx’ `fastcgi_buffering` oder `proxy_buffering` sowie einen Proxy oder ein CDN vor der Website.'
+      label: 'Zurückgehaltene Antworten'
     upload_image:
       remove_button: '=> core.ref.remove'
+      set_by_extension_text: 'Wird von {extension} festgelegt, sodass es hier nicht geändert werden kann.'
+      set_in_code_text: 'Dies ist im Code des Forums festgelegt, sodass es hier nicht geändert werden kann.'
       upload_button: 'Ein Bild hochladen…'
     users:
       create_user_button: 'Neuen Benutzer erstellen'
       description: 'Eine paginierte Liste aller Benutzer in deinem Forum.'
+      filters_label: 'Filtern nach:'
       grid:
         columns:
           display_name:
@@ -551,6 +585,9 @@ core:
             title: '=> core.ref.email'
             visibility_hide: 'E-Mail-Adresse verstecken'
             visibility_show: 'E-Mail-Adresse anzeigen'
+          email_bounced:
+            bounced: 'Zustellung fehlgeschlagen'
+            title: E-Mail-Zustellung
           group_badges:
             no_badges: Keine
             title: Gruppen
