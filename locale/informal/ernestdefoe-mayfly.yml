@@ -4,8 +4,12 @@
 
 ernestdefoe-mayfly:
   admin:
+    permissions:
+      set_timer_label: 'Verschwindende Nachrichten aktivieren'
     settings:
       enabled_label: 'Verschwindende Nachrichten'
+      mode_read: Lesen
+      mode_sent: Versand
   forum:
     banner:
       change_button: Ändern
@@ -22,6 +26,9 @@ ernestdefoe-mayfly:
       disappeared: 'Nachricht verschwunden'
       no_messages: 'Keine Nachrichten'
     event:
+      'off': '{name} hat verschwindende Nachrichten deaktiviert.'
+      on_read: '{name} hat Nachrichten zum Verschwinden {duration} nach dem Lesen eingerichtet.'
+      on_sent: '{name} hat Nachrichten zum Verschwinden {duration} nach dem Versand eingerichtet.'
       someone: Jemand
     timer_modal:
       duration_label: 'Nachrichten löschen'
