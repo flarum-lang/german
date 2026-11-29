@@ -15,6 +15,8 @@ CHANGELOG
 
 * [`ernestdefoe/astrolabe`](https://github.com/ernestdefoe/astrolabe) (100% complete)
 * [`ernestdefoe/lobby`](https://github.com/ernestdefoe/lobby) (10% complete)
+* [`ernestdefoe/mayfly`](https://github.com/ernestdefoe/mayfly) (44% complete)
+* [`ernestdefoe/postcards`](https://github.com/ernestdefoe/postcards) (44% complete)
 * [`huseyinfiliz/theme-transitions`](https://github.com/huseyinfiliz/theme-transitions) (22% complete)
 
 
