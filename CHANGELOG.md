@@ -7,20 +7,24 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (76 added, 3 changed).
+* Updated Flarum core translations (166 added, 3 changed).
+* Updated validation translations (2 added).
 
 
 **Added support for new extensions**:
 
+* [`ernestdefoe/astrolabe`](https://github.com/ernestdefoe/astrolabe) (100% complete)
 * [`ernestdefoe/lobby`](https://github.com/ernestdefoe/lobby) (10% complete)
 * [`huseyinfiliz/theme-transitions`](https://github.com/huseyinfiliz/theme-transitions) (22% complete)
 
 
 **Updated translations for extensions**:
 
+* [`ernestdefoe/ladder`](https://github.com/ernestdefoe/ladder) (12 added, 94% complete)
 * [`ernestdefoe/segue`](https://github.com/ernestdefoe/segue) (12 added, 2 changed, 100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (188 added, 4 changed, 54% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (2 added, 100% complete)
 
 
 All changes: [2.0.36...2.0.37](https://github.com/flarum-lang/german/compare/2.0.36...2.0.37).
