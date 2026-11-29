@@ -21,9 +21,9 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`ernestdefoe/ladder`](https://github.com/ernestdefoe/ladder) (12 added, 94% complete)
-* [`ernestdefoe/segue`](https://github.com/ernestdefoe/segue) (12 added, 2 changed, 100% complete)
+* [`ernestdefoe/segue`](https://github.com/ernestdefoe/segue) (12 added, 4 changed, 100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
-* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (188 added, 4 changed, 54% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (200 added, 4 changed, 55% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (2 added, 100% complete)
 
 
