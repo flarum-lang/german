@@ -26,7 +26,7 @@ ernestdefoe-segue:
       pulse: Pulsieren
       remove: 'Dieses Symbol entfernen'
       ring: Ring
-      upload: 'Füge dein eigenes hinzu'
+      upload: 'Dein eigenes'
       upload_help: 'Laden Sie eine GIF-, PNG-, WebP- oder JPEG-Datei mit einer Größe von bis zu 2 MB hoch. Animierte GIFs und WebP-Dateien werden weiterhin abgespielt. Symbole werden sofort nach dem Hochladen gespeichert; um eines auszuwählen, müssen Sie weiterhin auf „Änderungen speichern“ klicken.'
     loader_help: 'Die Seite wird beim Start des Forums mit Ihrem Ladesymbol überlagert, das anschließend ausgeblendet wird, anstatt dass die Seite während des Aufbaus flackert. Bei schnellem Laden wird das Symbol einfach eingeblendet; es erscheint nur, wenn das Laden länger als einen Moment dauert.'
     loader_label: 'Einen Ladebildschirm anzeigen'

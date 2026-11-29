@@ -180,6 +180,7 @@ flarum-extension-manager:
       title: '{name}: was ist neu seit {from}'
     required_php_functions: "Der Erweiterungsmanager erfordert, dass die folgenden PHP-Funktionen aktiviert sind: <code>{functions}</code>. Wenn du keinen Zugriff auf die PHP-Konfiguration hast, wende dich bitte an deinen Hosting-Anbieter.\n"
     run:
+      another_driver: 'Ein Hintergrundprozess führt gerade den nächsten Schritt aus, daher überwacht diese Seite lediglich.'
       details: 'Details zur Aktualisierung'
       dismiss: Verwerfen
       done: 'Aktualisierung abgeschlossen'
@@ -418,7 +419,12 @@ flarum-extension-manager:
     run:
       finished: Abgeschlossen
       finished_phase: '{phase} abgeschlossen'
+      no_worker: 'In diesem Forum gibt es keinen Hintergrundprozess, lasse diese Seite daher bitte geöffnet, bis der Vorgang abgeschlossen ist. Solltest du die Seite dennoch schließen, wird der Vorgang an der Stelle fortgesetzt, an der er unterbrochen wurde.'
+      queue_worker: Warteschlangenprozess
       rolled_back: 'Rückgängig gemacht: {undone}'
+      worker_available: 'Ein Hintergrundprozess ist aktiv, sodass der Vorgang auch dann weiterläuft, wenn du diese Seite schließt.'
+      worker_stopped: 'Der Hintergrundprozess, der diese Aktualisierung ausführt, wurde angehalten: {error}'
     start:
       in_progress: 'Eine Aktualisierung wird bereits ausgeführt.'
+      in_progress_stale: 'Eine Aktualisierung ist bereits im Gange, auch wenn sich seit {minutes} Minuten nichts getan hat.'
     unknown_action: 'Unbekannte Aktion.'
