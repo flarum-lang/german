@@ -5,6 +5,7 @@
 flarum-mcp:
   admin:
     page:
+      access_destructive: 'Schreibzugriff, destruktiv'
       access_read: Lesen
       access_write: Schreiben
       capabilities_failed: 'Die Liste konnte nicht geladen werden.'
@@ -14,17 +15,31 @@ flarum-mcp:
       column_kind: Art
       column_name: Name
       column_source: 'Hinzugefügt von'
+      copied: 'In die Zwischenablage kopiert.'
       copy_button: Kopieren
+      copy_failed: 'Konnte nicht in die Zwischenablage kopieren.'
       kind_prompt: Prompt
+      kind_resource: Ressource
+      kind_template: Ressourcenvorlage
+      kind_tool: Werkzeug
+      metadata_url_label: Ressourcen-Metadaten-URL
       server_url_label: Server-URL
+      token_title: 'Cursor und andere Clients'
       vscode_title: 'VS Code'
     permissions:
       heading: MCP
+      use_label: 'KI-Assistenten verbinden (MCP)'
     sections:
+      capabilities:
+        label: 'Worauf Assistenten zugreifen dürfen'
       server:
         label: Server
     tabs:
       capabilities: Fähigkeiten
       connect: Verbinden
   api:
+    fields_not_writable: '{fields} von {type} dürfen nicht mittels MCP geändert werden.'
+    forbidden: 'Du hast keine Berechtigung dazu.'
+    invalid: 'Die Anfrage war ungültig.'
+    not_exposed: '{operation} auf {type} ist mittels MCP nicht verfügbar.'
     not_found: 'Nicht gefunden.'
