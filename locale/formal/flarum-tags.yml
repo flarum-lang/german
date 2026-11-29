@@ -28,6 +28,7 @@ flarum-tags:
       delete_tag_confirmation: 'Soll das Tag wirklich entfernt werden? Die Diskussionen werden NICHT gelöscht.'
       description_label: Beschreibung
       hide_label: 'Von allen Diskussionen ausblenden'
+      icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
       icon_image_label: '=> core.ref.icon_image'
       icon_image_text: '=> core.ref.icon_image_text'
       icon_label: '=> core.ref.icon'

@@ -11,6 +11,7 @@ validation:
   alpha: 'Das Feld :attribute darf nur Buchstaben enthalten.'
   alpha_dash: 'Das Feld :attribute darf nur Buchstaben, Zahlen, Bindestriche und Unterstriche enthalten.'
   alpha_num: 'Das Feld :attribute darf nur Buchstaben und Zahlen enthalten.'
+  animated_webp: 'Animierte WebP-Bilder werden nicht unterstützt. Verwende stattdessen ein GIF oder ein Standbild.'
   array: 'Das Feld :attribute muss ein Array sein.'
   ascii: 'Das Feld :attribute darf nur alphanumerische Zeichen und Symbole mit einem Byte enthalten.'
   attributes:
