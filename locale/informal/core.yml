@@ -642,6 +642,8 @@ core:
       default_title: Benachrichtigung
       footer:
         main_text: 'Diese E-Mail wurde an {email} gesendet, da du Benachrichtigungen vom Typ „{type}” auf [{forumTitle}]({forumUrl}) abonniert hast.'
+        main_text_generic: 'Diese E-Mail wurde an {email} gesendet, da für dein Konto auf [{forumTitle}]({forumUrl}) E-Mail-Benachrichtigungen aktiviert sind.'
+        main_text_generic_plain: 'Diese E-Mail wurde an {email} gesendet, da für dein Konto auf {forumTitle} E-Mail-Benachrichtigungen aktiviert sind.'
         main_text_plain: 'Diese E-Mail wurde an {email} gesendet, da du Benachrichtigungen vom Typ „{type}” auf {forumTitle} abonniert hast.'
         settings_text: 'Verwalte deine Benachrichtigungseinstellungen [hier]({settingsLink}).'
         settings_text_plain: 'Verwalte deine Benachrichtigungseinstellungen hier: {settingsLink}'
@@ -903,7 +905,7 @@ core:
       edit_button: '=> core.ref.edit'
       toggle_dropdown_accessible_label: 'Dropdown-Menü der Benutzersteuerung umschalten'
     user_email_bounced:
-      alert_message: 'Die E-Mail an {email} wurde zurückgesendet oder als Spam gemeldet. Bitte überprüfe deine E-Mail-Adresse oder wende dich an einen Administrator.'
+      alert_message: 'Die E-Mail an {email} war ein Rückläufer oder wurde als Spam gemeldet. Bitte überprüfe deine E-Mail-Adresse oder wende dich an einen Administrator.'
       update_button: 'E-Mail aktualisieren'
     user_email_confirmation:
       alert_message: '=> core.ref.confirmation_email_sent'
@@ -997,6 +999,8 @@ core:
           hint: 'API oder eine durch Kommas getrennte Liste von Quellen'
           key: quelle
       users:
+        bounced:
+          key: rückläufer
         email:
           hint: beispiel@rechner.local
           key: email
