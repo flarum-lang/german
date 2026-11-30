@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.38 (XXXX-XX-XX)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (6 added, 2 changed).
+
+
+All changes: [2.0.37...2.0.38](https://github.com/flarum-lang/german/compare/2.0.37...2.0.38).
+
+
 2.0.37 (2026-11-30)
 -------------------
 
