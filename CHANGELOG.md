@@ -10,6 +10,11 @@ CHANGELOG
 * Updated Flarum core translations (6 added, 2 changed).
 
 
+**Updated translations for extensions**:
+
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (4 changed, 100% complete)
+
+
 All changes: [2.0.37...2.0.38](https://github.com/flarum-lang/german/compare/2.0.37...2.0.38).
 
 
