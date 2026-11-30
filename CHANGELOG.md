@@ -12,6 +12,8 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`ernestdefoe/brainstorm`](https://github.com/ernestdefoe/brainstorm) (92 added, 67% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (18 added, 56% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (4 changed, 100% complete)
 
 
