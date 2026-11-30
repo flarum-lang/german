@@ -3,8 +3,19 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-brainstorm:
+  admin:
+    permissions:
+      create: 'Quiz erstellen'
+      take: 'An Quiz teilnehmen'
+      view: 'Quiz ansehen'
+    settings:
+      show_nav: '„Quiz“ in der Seitenleiste anzeigen'
+    widgets:
+      quizzes: Quiz
   api:
     accepted_count: 'Frage {number} benötigt {min} bis {max} akzeptierte Antworten.'
+    assessment_empty: 'Füge vor der Veröffentlichung mindestens ein Quiz hinzu.'
+    course: 'Du kannst ein Quiz nur auf Kurse beschränken, die du selbst lehrst.'
     dates: 'Das Enddatum muss nach dem Startdatum liegen.'
     image_url: 'Das Bild für Frage {number} muss eine Webadresse beginnend mit http:// oder https:// oder ein Pfad auf diesem Forum sein.'
     no_attempts_left: 'Du hast alle deine Versuche für dieses Quiz aufgebraucht.'
@@ -20,6 +31,36 @@ ernestdefoe-brainstorm:
     title: 'Gib dem Quiz einen Titel mit bis zu 200 Zeichen.'
     too_many_questions: 'Ein Quiz darf bis zu {max} Fragen beinhalten.'
   forum:
+    assessment:
+      complete: Fertig!
+      count: '{count, plural, one {# Quiz} other {# Quiz}}'
+      delete: Löschen
+      log_in: 'Anmelden, um deinen Fortschritt zu sehen.'
+      not_started: 'Noch nicht begonnen'
+      open: Offen
+      optional: Optional
+      standing: '{percent} · {done} von {total} abgeschlossen'
+    assessment_editor:
+      add: 'Quiz hinzufügen…'
+      description: Beschreibung
+      down: 'Nach unten'
+      edit_title: 'Bewertung bearbeiten'
+      new_title: 'Neue Bewertung'
+      publish: Veröffentlichen
+      published: Veröffentlicht.
+      quiz_number: 'Quiz {id}'
+      quizzes: 'Quiz ({count})'
+      remove: Entfernen
+      required: Erforderlich
+      save: Speichern
+      save_draft: 'Entwurf speichern'
+      saved: Gespeichert.
+      settings: Einstellungen
+      title: Titel
+      unpublish: 'Zurück zum Entwurf'
+      up: 'Nach oben'
+      weight: Gewichtung
+      weighting: Gesamtergebnis
     card:
       again: 'Erneut versuchen'
       best: 'Dein bestes Ergebnis: {score}'
@@ -64,6 +105,8 @@ ernestdefoe-brainstorm:
       remove: Entfernen
       remove_answer: Entfernen
       remove_confirm: 'Frage {number} entfernen?'
+      reveals:
+        score: 'Nur die Punktwertung'
       seconds: Sek
       settings: Einstellungen
       shuffle_options: 'Antworten durcheinander würfeln'
@@ -83,6 +126,7 @@ ernestdefoe-brainstorm:
       attempts: '{count, plural, one {# Versuch} other {# Versuche}}'
       attempts_left: '{count} von {max} Versuchen verbleiben'
       badge: 'Abzeichen: {name}'
+      course_only: 'Nur für Kursteilnehmer'
       pass_mark: 'Mindestpunktzahl zum Bestehen: {mark} %'
       points: '{count, plural, one {# Punkt} other {# Punkte}}'
       questions: '{count, plural, one {# Frage} other {# Fragen}}'
@@ -105,6 +149,7 @@ ernestdefoe-brainstorm:
       passed: '{count, plural, one {# bestanden} other {# bestanden}}'
       see_all: 'Ganze Rangliste ansehen'
       title: Rangliste
+      you_overall: 'Du: #{rank}, {count, plural, one {# Quiz bestanden} other {# Quiz bestanden}}'
       you_quiz: 'Du: #{rank} mit {score}'
     nav: Quiz
     player:
@@ -142,6 +187,7 @@ ernestdefoe-brainstorm:
         board: Rangliste
         results: Ergebnisse
     result:
+      accepted: 'Angenommen:'
       again: 'Erneut versuchen'
       close: Schließen
       no_answer: '(Keine Antwort)'
@@ -155,14 +201,27 @@ ernestdefoe-brainstorm:
       you_typed: 'Du hast eingegeben:'
       your_answer: 'Deine Antwort'
     results:
+      asked: '{count, plural, one {Einmal gefragt} other {# Mal gefragt}}'
       attempts: Versuche
       deleted_user: 'Ein gelöschtes Mitglied'
+      expired: 'Zeit abgelaufen'
       more: 'Mehr laden'
       none: 'Bisher hat noch niemand das Quiz abgeschlossen.'
     settings:
       private: 'Zeige mich nicht auf Quiz-Ranglisten an'
+    widget:
+      all: 'Alle Quiz'
+      limit: 'Wie viele'
+      show: Anzeigen
+      show_latest: 'Neueste Quiz'
   lib:
     units:
       hours: '{count, plural, one {# Stunde} other {# Stunden}}'
       minutes: '{count, plural, one {# Minute} other {# Minuten}}'
       seconds: '{count, plural, one {# Sekunde} other {# Sekunden}}'
+ernestdefoe-onramp:
+  lib:
+    types:
+      brainstorm:
+        passed:
+          button: 'Quiz finden'

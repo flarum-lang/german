@@ -84,6 +84,7 @@ flarum-extension-manager:
           dev: 'Unveröffentlichter Code'
           rc: Release-Kandidaten
           stable: 'nur fertige'
+        stat: 'niedrigste akzeptierte Version'
       remove_repository_label: '{name} entfernen'
       repositories:
         add_modal:
@@ -106,6 +107,7 @@ flarum-extension-manager:
         stat: '{count, plural, one {Repository} other {Repositorys}}'
         type_help:
           composer: 'Private Packagist oder ein bezahlter Marktplatz'
+          path: 'Ein lokaler Checkout, zu Entwicklungszwecken'
           vcs: 'GitHub, GitLab, Bitbucket oder einem beliebigen Git-Host'
         types:
           artifact: 'Ordner mit Paketarchiven'
@@ -134,6 +136,7 @@ flarum-extension-manager:
       library: Composer-Paket
       library_why: 'Eine Bibliothek, die dieses Forum in seiner eigenen composer.json-Datei benötigt. Du verfügst über keine Einstellungsseite, und der Extension Manager bietet nie an, sie zu entfernen.'
       open_settings: 'Einstellungen von {name} öffnen'
+      path_install: 'lokaler Checkout'
       path_install_why: 'Diese Erweiterung ist ein symbolischer Link zu einem Verzeichnis auf diesem Server, es handelt sich also wahrscheinlich um eine Erweiterung, an der du gerade arbeitest. Der Extension Manager wird sie nicht ersetzen – aktualisiere sie stattdessen mittels Git.'
       proceed: Fortfahren
       remove: Deinstallieren
@@ -284,6 +287,7 @@ flarum-extension-manager:
           peak_memory_used: 'Höchste Speichernutzung'
           status: Status
         flarum: Flarum
+        migrations: 'Datenbank geändert ({count, plural, one {# Änderung} other {# Änderungen}}).'
         new_version: '{version} (neu)'
         none: 'Es gibt noch keine Aufgaben.'
         nothing: 'Nichts wurde geändert'
@@ -349,12 +353,14 @@ flarum-extension-manager:
       banner:
         dismiss: 'Nicht jetzt'
         more: 'und {count} weitere'
+        open: 'Näher ansehen'
         title: '{count, plural, one {# Paket hat} other {# Pakete haben}} eine neuere Version'
       check_for_updates: 'Nach Updates suchen'
       check_now: 'Jetzt prüfen'
       checking: 'Wird geprüft…'
       core:
         checking: '{count, plural, one {# weitere Erweiterung} other {# weitere Erweiterungen}} werden geprüft…'
+        current: 'Keine neuere Flarum-Version seit der letzten Überprüfung veröffentlicht.'
         loading: 'Flarum wird geprüft…'
         running: 'Dieses Forum verwendet Flarum {version}.'
         update_to: 'Flarum auf {version} aktualisieren'
@@ -374,6 +380,8 @@ flarum-extension-manager:
       title: 'Warum wird es nicht aktualisiert'
   api:
     capability:
+      disk_free: 'Speicherplatz: {gb} GB frei'
+      disk_unknown: 'Speicherplatz: unbekannt'
       memory: 'Speicher: {memory}'
       unlimited: unbegrenzt
     change:
@@ -386,6 +394,7 @@ flarum-extension-manager:
       downloaded: '{package} heruntergeladen'
       flarum_command_failed: '`flarum {command}` fehlgeschlagen:'
       health_ok_after: 'Die Website antwortet nach der Aktualisierung normal.'
+      health_ok_before: 'Die Webseite antwortet vor dem Beginn.'
       limit_joiner: 'und '
       not_in_plan: '{package} wurde nicht eingeplant.'
       nothing_to_do: 'nichts zu tun'
