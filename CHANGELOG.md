@@ -2,6 +2,37 @@ CHANGELOG
 =========
 
 
+2.0.37 (2026-11-30)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (166 added, 3 changed).
+* Updated validation translations (2 added).
+
+
+**Added support for new extensions**:
+
+* [`ernestdefoe/astrolabe`](https://github.com/ernestdefoe/astrolabe) (100% complete)
+* [`ernestdefoe/lobby`](https://github.com/ernestdefoe/lobby) (10% complete)
+* [`ernestdefoe/mayfly`](https://github.com/ernestdefoe/mayfly) (55% complete)
+* [`ernestdefoe/postcards`](https://github.com/ernestdefoe/postcards) (44% complete)
+* [`huseyinfiliz/theme-transitions`](https://github.com/huseyinfiliz/theme-transitions) (22% complete)
+
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/ladder`](https://github.com/ernestdefoe/ladder) (12 added, 94% complete)
+* [`ernestdefoe/segue`](https://github.com/ernestdefoe/segue) (12 added, 4 changed, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (200 added, 4 changed, 55% complete)
+* [`flarum/mcp`](https://github.com/flarum/mcp) (28 added, 64% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (2 added, 100% complete)
+
+
+All changes: [2.0.36...2.0.37](https://github.com/flarum-lang/german/compare/2.0.36...2.0.37).
+
+
 2.0.36 (2026-11-28)
 -------------------
 
