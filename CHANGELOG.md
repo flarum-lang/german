@@ -12,15 +12,15 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`ernestdefoe/stepwise`](https://github.com/ernestdefoe/stepwise) (0% complete)
+* [`ernestdefoe/stepwise`](https://github.com/ernestdefoe/stepwise) (27% complete)
 
 
 **Updated translations for extensions**:
 
 * [`ernestdefoe/brainstorm`](https://github.com/ernestdefoe/brainstorm) (92 added, 67% complete)
-* [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (6 added, 98% complete)
-* [`ernestdefoe/forum-pet`](https://github.com/ernestdefoe/forum-pet) (14 added, 94% complete)
-* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (18 added, 56% complete)
+* [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (10 added, 100% complete)
+* [`ernestdefoe/forum-pet`](https://github.com/ernestdefoe/forum-pet) (32 added, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (38 added, 58% complete)
 * [`flarum/mcp`](https://github.com/flarum/mcp) (4 added, 68% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (2 changed, 100% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (4 changed, 100% complete)
