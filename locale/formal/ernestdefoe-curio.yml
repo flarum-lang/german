@@ -56,6 +56,7 @@ ernestdefoe-curio:
       ebay_app_label: 'eBay App-ID (Client-ID) (optional)'
       ebay_cert_label: 'eBay Cert-ID (Client Secret)'
       ebay_help: 'Für Barcodes, die UPCitemdb und Open Icecat nicht kennen, ermöglicht ein kostenloses eBay-Entwicklerkonto Curio, eBay abzufragen, wo fast jedes verpackte Produkt gelistet ist. Melde dich an (oder tritt dem eBay-Entwicklerprogramm bei), öffne „Anwendungsschlüssel“ und erstelle einen Produktionsschlüsselsatz (beliebiger Name). Öffne neben dem Schlüsselsatz den Bereich „Benachrichtigungen“ und aktiviere unter „Löschung des Marktplatzkontos“ die Ausnahme „Keine eBay-Daten speichern“: Curio speichert nur den ausgelesenen Produktnamen und den Barcode, niemals Angebote, Verkäufer oder Käufer. Kopiere hier die App-ID und die Zertifikats-ID. eBay wird zuletzt abgefragt, höchstens 1.000 Mal pro Tag; dessen Fotos werden nicht verwendet.'
+      ebay_link: 'eBay-Anwendungs-Schlüssel öffnen'
       ebay_market_auto: 'Sprache des Forums folgen'
       ebay_market_help: 'Die eBay-Website, in deren Angeboten der Barcode angegeben ist. Standardmäßig richtet sich dies nach der Sprache des Forums (Französisch → eBay Frankreich, Deutsch → eBay Deutschland, britisches Englisch → eBay UK, andernfalls eBay US).'
       ebay_market_label: 'eBay-Seite, die angefragt werden soll'
@@ -68,6 +69,7 @@ ernestdefoe-curio:
       igdb_id_label: 'IGDB Client-ID (optional)'
       igdb_link: 'Twitch-Anwendung erstellen'
       igdb_secret_label: 'IGDB Client-Secret'
+      latest_help: 'Eine Zeile auf der Seite „Sammlungen“ mit den Mitgliedern, deren aktueller Fortschritt angezeigt wird (abgeschlossen, in Bearbeitung …), sowie den zuletzt von ihnen abgegebenen Bewertungen aus den Sammlungen, die der Leser einsehen kann.'
       latest_label: '„Neueste Änderungen“ anzeigen'
       layout_compact: 'Kompakte Registerkarten (eine Reihe kleiner Schaltflächen)'
       layout_covers: Titelbildkacheln
@@ -117,9 +119,12 @@ ernestdefoe-curio:
       add: 'Typ hinzufügen'
       add_choice: 'Auswahl hinzufügen…'
       add_field: 'Detail hinzufügen'
+      cards_help: 'Kostenlos, kein Schlüssel erforderlich: Pokémon aus TCGdex (in der Sprache des Lesers, sofern verfügbar), Magic aus Scryfall, Yu-Gi-Oh! aus YGOPRODeck. Set, Kartennummer, Seltenheit und Sprache werden in die Details mit den entsprechenden Bezeichnungen (Set, Nummer, Seltenheit, Sprache) eingetragen, sofern diese Angaben für den jeweiligen Typ vorhanden sind.'
       color: Farbe
       color_help: 'Ein Hex-Code wie beispielsweise #5b3fd1. Lasse das Feld leer, um die Farbe des Forums zu verwenden.'
       conditions: Zustandsskala
+      conditions_cards: 'Sammelkarten (Mint, Near Mint, Light Played… Damaged)'
+      conditions_general: 'Allgemein (Sealed, Mint, Very good… Poor)'
       create: 'Typ erstellen'
       delete: 'Typ löschen'
       delete_confirm: 'Typ {name} löschen?'
@@ -136,6 +141,8 @@ ernestdefoe-curio:
       fields_help: 'Welche Angaben die Mitglieder zu den einzelnen Punkten machen. Das Feld „Erste Wahl“ dient der Aufschlüsselung und Filterung auf den Sammlungsseiten (Plattform, Format …).'
       heading: 'Typen von Sammlungen'
       help: 'Die Mitglieder wählen für jede Sammlung einen Typ aus. Ein Typ legt die Form des Deckblatts, die abgefragten Angaben und die Quelle der Abfragen fest. Ziehe die Elemente, um die Reihenfolge zu ändern.'
+      hours: 'Stunden erfassen'
+      hours_help: 'Für jeden Eintrag können die dafür aufgewendeten Stunden erfasst werden (bei Spielen die Spielzeit), die neben dem Fortschritt angezeigt werden. Zunächst einmal für Videospiele aktiviert.'
       icon: Symbol
       import: Importieren
       import_done: '{count, plural, one {# Typ importiert} other {# Typen importiert}}'
@@ -151,6 +158,7 @@ ernestdefoe-curio:
       progress_help: 'Jeder Artikel kann als „Noch nicht begonnen“, „In Bearbeitung“, „Abgeschlossen“, „Zurückgestellt“ oder „Aufgegeben“ markiert werden: ein Symbol auf dem Artikel und ein Filter auf der Sammlungsseite. Praktisch für eine Liste mit noch zu spielenden Spielen, noch zu lesenden Büchern oder noch anzusehenden Filmen.'
       remove_choice: 'Auswahlmöglichkeit entfernen'
       remove_field: 'Detail entfernen'
+      review_link: 'Link zur Bewertung: Neben der Bewertung wird „Meine Bewertung lesen“ angezeigt'
       save: 'Typ speichern'
       save_failed: 'Der Typ konnte nicht gespeichert werden.'
       shape: 'Form des Deckblatts'
@@ -206,18 +214,23 @@ ernestdefoe-curio:
       most_owned_title: Titel
       no_results: 'Keine Treffer.'
       none: 'Hier gibt es noch keine Sammlungen.'
+      none_collectors: 'Noch sammelt niemand etwas.'
+      none_most_owned: 'Noch nichts im Besitz.'
       none_owned: 'Noch nichts hinzugefügt.'
       none_progress: 'Noch kein Fortschritt erfasst.'
       none_ratings: 'Noch nichts bewertet.'
+      none_trade: 'Noch nichts zum Tausch verfügbar.'
       none_wishlist: 'Noch keine Artikel auf der Wunschliste.'
       owned_by: '{count, plural, one {# Mitglied} other {# Mitglieder}}'
       recent: 'Kürzlich hinzugefügt'
       results: 'Ergebnisse für „{q}“'
       search: 'Alle Sammlungen durchsuchen…'
       tab_collectors: Top-Sammler
+      tab_most_owned: 'Am häufigsten im Besitz'
       tab_owned: 'Im Besitz'
       tab_progress: Status
       tab_ratings: Bewertungen
+      tab_trade: 'Zum Tausch verfügbar'
       tab_wishlist: Wunschliste
       title: Sammlungen
       types: 'Arten von Sammlungen'
@@ -311,6 +324,7 @@ ernestdefoe-curio:
       edit: Bearbeiten
       edit_this: 'Diesen Artikel bearbeiten'
       favourite: Favorit
+      for_trade: 'Zum Tausch'
       from_wikidata: 'Beschreibung von Wikidata'
       from_wikipedia: 'Beschreibung von Wikipedia'
       genres: Genres
@@ -478,6 +492,9 @@ ernestdefoe-curio:
       items: Artikel
       nav: Sammlungen
       new: 'Neue Sammlung'
+      played_empty_completed: 'Noch nichts abgeschlossen.'
+      played_empty_in_progress: 'Derzeit wird nichts gespielt.'
+      played_heading: Fortschritt
       since: 'Sammelt seit'
       trade: 'Zum Tausch'
       wanted: Wunschliste
