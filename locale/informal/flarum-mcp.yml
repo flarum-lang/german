@@ -24,6 +24,8 @@ flarum-mcp:
       kind_tool: Werkzeug
       metadata_url_label: Ressourcen-Metadaten-URL
       server_url_label: Server-URL
+      sub_path_apache: 'Bei Apache in der .htaccess-Datei im Stammverzeichnis der Website:'
+      sub_path_nginx: 'Bei nginx im Server-Block:'
       token_title: 'Cursor und andere Clients'
       vscode_title: 'VS Code'
     permissions:

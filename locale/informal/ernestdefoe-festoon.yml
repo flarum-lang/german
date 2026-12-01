@@ -29,6 +29,9 @@ ernestdefoe-festoon:
       name_required: 'Gib dem Feiertag einen Namen.'
       on_label: Angeschaltet
       ornament_label: 'Um den Forennamen'
+      pin_label: 'Eine Diskussion anheften'
+      pin_placeholder: 'Diskussionen nach Titel suchen'
+      pin_remove: Entfernen
       primary_label: Hauptfarbe
       priority_help: 'Wenn zwei Looks dasselbe Datum haben, gewinnt die höhere Zahl. Feiertage zählen 20, Jahreszeiten 10 und selbst erstellte 30.'
       priority_label: Priorität
