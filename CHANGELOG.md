@@ -19,6 +19,7 @@ CHANGELOG
 
 * [`ernestdefoe/brainstorm`](https://github.com/ernestdefoe/brainstorm) (92 added, 67% complete)
 * [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (6 added, 98% complete)
+* [`ernestdefoe/forum-pet`](https://github.com/ernestdefoe/forum-pet) (14 added, 94% complete)
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (18 added, 56% complete)
 * [`flarum/mcp`](https://github.com/flarum/mcp) (4 added, 68% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (2 changed, 100% complete)
