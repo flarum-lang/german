@@ -398,6 +398,7 @@ flarum-extension-manager:
       health_ok_before: 'Die Webseite antwortet vor dem Beginn.'
       limit_joiner: 'und '
       not_in_plan: '{package} wurde nicht eingeplant.'
+      nothing_changed_install: 'Es hat sich nichts geändert – dieses Paket ist in dieser Version bereits installiert.'
       nothing_to_do: 'nichts zu tun'
       permissions_not_checked: 'Dateiberechtigungen wurden auf diesem Host nicht überprüft'
       permissions_ok: 'Jede Datei, die durch diese Aktualisierung geändert wird, ist schreibbar'

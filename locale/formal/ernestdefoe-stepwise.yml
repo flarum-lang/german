@@ -5,7 +5,10 @@
 ernestdefoe-stepwise:
   admin:
     settings:
+      currency_help: 'Die Kosten für Anleitungen werden als reine Zahlen angegeben und in dieser Währung ausgewiesen.'
       currency_label: Währung
+      image_urls_help: 'Mitglieder können ein Titelbild oder ein Schritt-für-Schritt-Foto von einer anderen Website verlinken. Deaktiviere diese Option, um nur hier hochgeladene Fotos zuzulassen. Anleitungen, die bereits ein solches Bild enthalten, behalten es bei.'
+      image_urls_label: 'Bilder von anderen Websites zulassen'
       photo_max_mb_help: 'Zwischen 1 und 50.'
   api:
     photo_unavailable: 'Eines der Fotos in dieser Anleitung kann nicht verwendet werden. Bitte lade es erneut hoch.'
