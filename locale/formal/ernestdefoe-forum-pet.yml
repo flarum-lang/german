@@ -7,6 +7,8 @@ ernestdefoe-forum-pet:
     errors:
       forum_pet_remove_failed: 'Das Bild konnte nicht entfernt werden. Erneut versuchen.'
       forum_pet_upload_failed: 'Das Bild konnte nicht hochgeladen werden. Erneut versuchen.'
+      forum_pet_upload_not_image: 'Diese Datei ist kein PNG-, GIF-, WebP- oder JPEG-Bild mit einer Breite zwischen 16 und 4096 Pixel. SVG-Dateien werden nicht akzeptiert.'
+      forum_pet_upload_too_big: 'Das Bild ist größer als 2 MB. Versuche es mit einem kleineren.'
     permissions:
       care: 'Das Forum-Haustier füttern und mit ihm spielen'
       view: 'Forum-Haustier anzeigen'
@@ -17,11 +19,14 @@ ernestdefoe-forum-pet:
       art_replace: Ersetzen
       art_upload: Hochladen
       corner: 'Kleines Haustier in der Ecke anzeigen, solange die Karte in der Seitenleiste nicht angezeigt wird'
+      corner_help: 'Auf Mobilgeräten, auf Seiten ohne Seitenleiste und bei Designs, bei denen die Seitenleiste ausgeblendet ist, erscheint in der unteren linken Ecke ein kleines Tierchen, das seine Karte öffnet.'
       growth: 'Wie viel Pflege es zur Weiterentwicklung benötigt'
       growth_grow: 'Zum Aufwachsen'
       growth_hatch: 'Zum Schlüpfen'
+      growth_help: 'Jede Fütterung und jedes Spiel zählt als eine Pflegeaktion. Jedes Mitglied kann einmal am Tag füttern und spielen.'
       growth_invalid: 'Verwende drei aufeinanderfolgende ganze Zahlen, beginnend mit 1. Bis dahin werden die Standardwerte (15, 75, 300) verwendet.'
       growth_special: Spezialform
+      look_help: 'Änderungen werden im Forum angezeigt, sobald du sie speicherst. Das hochgeladene Bild (unten) ersetzt das standardmäßige Bild, sobald das Ei geschlüpft ist.'
       name: 'Name des Haustiers'
       name_help: 'Bis zu 40 Zeichen.'
       nav: 'Link zur Haustierseite in der Seitenleiste'
@@ -32,6 +37,7 @@ ernestdefoe-forum-pet:
       skin: Hautton
       species: Tierart
       timezone: 'Zeitzone für den Haustiertag'
+      timezone_help: 'Wann „heute“ in Bezug auf Fütterung und Spielzeit beginnt und endet, als Zeitzonenname wie z. B. „America/New_York“ oder „Europe/Berlin“. Bei unbekannten Namen wird UTC verwendet.'
     skins:
       autumn: Herbst
       cocoa: Kakao
@@ -84,6 +90,7 @@ ernestdefoe-forum-pet:
       dismiss: Verwerfen
       feed: '{pet} konnte gerade nicht gefüttert werden. Versuche es in einem Moment erneut.'
       not_allowed: 'Du kannst {pet} gerade weder füttern noch mit ihm spielen.'
+      offline: 'Du scheinst gerade offline zu sein, daher hat {pet} das nicht mitbekommen. Versuche es noch einmal, sobald du wieder online bist.'
       play: '{pet} konnte gerade nicht spielen. Versuche es in einem Moment erneut.'
     evolved:
       adult: 'Schau dir das an! {pet} ist groß geworden – dank dir und allen anderen, {member}!'
@@ -177,3 +184,7 @@ ernestdefoe-forum-pet:
         3: 'Du wirfst die besten Bälle, {member}!'
         4: 'Danke, dass du mit mir gespielt hast, {member}!'
     visit: '{pet} besuchen'
+  lib:
+    gdpr:
+      delete: 'Entfernt die Tage, an denen du das Forum-Haustier gefüttert oder mit ihm gespielt hast.'
+      export: 'Die Tage, an denen du das Forum-Haustier gefüttert oder mit ihm gespielt hast.'

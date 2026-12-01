@@ -29,7 +29,9 @@ ernestdefoe-festoon:
       name_required: 'Gib dem Feiertag einen Namen.'
       on_label: Angeschaltet
       ornament_label: 'Um den Forennamen'
+      pin_help: 'Festoon heftet diese Diskussion an, solange sie angezeigt wird, und hebt die Anheftung auf, sobald sie beendet ist. Eine Diskussion, die bereits angeheftet ist oder die ein Moderator in der Zwischenzeit anheftet oder deren Anheftung aufhebt, bleibt so, wie es der Moderator wünscht. Die Änderung wird innerhalb von fünf Minuten wirksam, sofern der Scheduler deines Forums läuft.'
       pin_label: 'Eine Diskussion anheften'
+      pin_missing: 'Diskussion #{id} (gelöscht oder ausgeblendet)'
       pin_placeholder: 'Diskussionen nach Titel suchen'
       pin_remove: Entfernen
       primary_label: Hauptfarbe

@@ -6,3 +6,50 @@ ernestdefoe-stepwise:
   admin:
     settings:
       currency_label: Währung
+      photo_max_mb_help: 'Zwischen 1 und 50.'
+  api:
+    photo_unavailable: 'Eines der Fotos in dieser Anleitung kann nicht verwendet werden. Bitte lade es erneut hoch.'
+  forum:
+    card:
+      reading:
+        back: Zurück
+        done_close: Schließen
+        done_title: 'Du hast es geschafft'
+        next: 'Nächster Schritt'
+        step_of: 'Schritt {n} von {count}'
+        steps: Schritte
+    library:
+      all_tags: 'Alle Tags'
+      any_difficulty: 'Jede Schwierigkeit'
+      any_time: 'Jede Dauer'
+      nav: Anleitungen
+      title: Anleitungen
+      under: 'Unter {time}'
+  lib:
+    composer:
+      button: Anleitung
+      card_edit: 'Anleitung bearbeiten'
+      card_label: 'Anleitung: {title}'
+      card_untitled: 'Unbenannte Anleitung'
+    form:
+      add_group: 'Gruppe hinzufügen'
+      add_materials: 'Material hinzufügen'
+      add_tools: 'Werkzeug hinzufügen'
+      cost: 'Kosten ({currency})'
+      cover: Titelbild
+      description: Beschreibung
+      difficulty: Schwierigkeit
+      group: 'Gruppe {n}'
+      group_placeholder: 'Gruppe {n} Name (optional)'
+      group_title: Gruppenname
+      list_materials: Materialien
+      list_tools: Werkzeuge
+      list_tools_help: 'Dinge, die man benutzt und behält.'
+      note_note: Anmerkung
+      note_tip: Tipp
+      note_warning: Warnung
+      step: 'Schritt {n}'
+      step_photo: Foto
+      title_edit: 'Anleitung bearbeiten'
+      title_new: 'Schreibe eine Anleitung'
+      yields: Ergebnis

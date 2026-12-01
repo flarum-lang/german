@@ -360,6 +360,7 @@ flarum-extension-manager:
       checking: 'Wird geprüft…'
       core:
         checking: '{count, plural, one {# weitere Erweiterung} other {# weitere Erweiterungen}} werden geprüft…'
+        clear: 'Für jede installierte Erweiterung gibt es eine Version, die mit Flarum {version} kompatibel ist.'
         current: 'Keine neuere Flarum-Version seit der letzten Überprüfung veröffentlicht.'
         loading: 'Flarum wird geprüft…'
         running: 'Dieses Forum verwendet Flarum {version}.'
@@ -398,12 +399,19 @@ flarum-extension-manager:
       limit_joiner: 'und '
       not_in_plan: '{package} wurde nicht eingeplant.'
       nothing_to_do: 'nichts zu tun'
+      permissions_not_checked: 'Dateiberechtigungen wurden auf diesem Host nicht überprüft'
+      permissions_ok: 'Jede Datei, die durch diese Aktualisierung geändert wird, ist schreibbar'
       pin_raised: '{package} wird in {version} statt in {current} benötigt'
+      save_before_resolve_failed: 'Eine Kopie von {file} konnte vor der Auflösung nicht gespeichert werden, daher wurde nichts gestartet.'
       the_error_was: 'Der Fehler war: {error}'
       tidy_rest_tonight: 'Der Rest wird heute nacht aufgeräumt.'
+      wait_too_long: 'Die Dateien wurden aktualisiert. Dieser Host liest sie erst {seconds, plural, one {in einer Sekunde} other { alle # Sekunden}} erneut ein, was hier zu lange dauert – starte PHP-FPM neu, damit die Aktualisierung sofort wirksam wird.'
       will_change: '{count, plural, one {# Paket} other {# Pakete}} werden geändert: {list}'
     config:
       basic_needs_username: 'https-basic benötigt einen Benutzernamen sowie ein Passwort.'
+      json_encode_failed: '{file} konnte nicht kodiert werden: {error}'
+      json_invalid: '{file} ist kein gültiges JSON, daher wird es vom Extension Manager nicht überschrieben. Korrigiere es zunächst manuell – {error}.'
+      json_refuse_write: 'Das Schreiben von {file} wird verweigert: Das Ergebnis lässt sich nicht analysieren.'
       json_replace_failed: '{path} konnte nicht ersetzt werden.'
       json_unreadable: '{path} konnte nicht gelesen werden.'
       repo_exists: 'Dieses Repository ist bereits eingerichtet.'
@@ -420,6 +428,8 @@ flarum-extension-manager:
       no_response: 'keine Antwort'
     permissions:
       and_more: '… und {count} weitere'
+    php_path:
+      not_absolute: 'Gib den vollständigen Pfad ein, beginnend mit /.'
     process:
       the_command: 'der Befehl'
       the_command_start: 'Der Befehl'
@@ -431,6 +441,7 @@ flarum-extension-manager:
       no_worker: 'In diesem Forum gibt es keinen Hintergrundprozess, lasse diese Seite daher bitte geöffnet, bis der Vorgang abgeschlossen ist. Solltest du die Seite dennoch schließen, wird der Vorgang an der Stelle fortgesetzt, an der er unterbrochen wurde.'
       queue_worker: Warteschlangenprozess
       rolled_back: 'Rückgängig gemacht: {undone}'
+      starting: 'Wird gestartet'
       worker_available: 'Ein Hintergrundprozess ist aktiv, sodass der Vorgang auch dann weiterläuft, wenn du diese Seite schließt.'
       worker_stopped: 'Der Hintergrundprozess, der diese Aktualisierung ausführt, wurde angehalten: {error}'
     start:
