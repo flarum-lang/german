@@ -56,6 +56,7 @@ ernestdefoe-forum-pet:
   forum:
     already:
       feed: 'Du hast {pet} heute bereits gefüttert. Schau morgen noch einmal vorbei!'
+      play: 'Du hast heute bereits mit {pet} gespielt. Schau morgen noch einmal vorbei!'
     art_label: '{pet}, das Forum-Haustier: {stage}, {mood}'
     banner:
       adult: '{pet} ist heute gewachsen – vielen Dank an alle, die sich um es gekümmert haben.'
@@ -81,6 +82,13 @@ ernestdefoe-forum-pet:
       play: 'Heute gespielt'
     error:
       dismiss: Verwerfen
+      feed: '{pet} konnte gerade nicht gefüttert werden. Versuche es in einem Moment erneut.'
+      not_allowed: 'Du kannst {pet} gerade weder füttern noch mit ihm spielen.'
+      play: '{pet} konnte gerade nicht spielen. Versuche es in einem Moment erneut.'
+    evolved:
+      adult: 'Schau dir das an! {pet} ist groß geworden – dank dir und allen anderen, {member}!'
+      baby: 'Knack! {pet} ist geschlüpft, und du warst dabei, {member}!'
+      special: 'Wow! {pet} hat seine Spezialform erreicht! Das hast du geschafft, {member}!'
     grow:
       aria: 'Wie nah {pet} an der nächsten Stufe ist'
       complete: '{pet} ist ausgewachsen'
