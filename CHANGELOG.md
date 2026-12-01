@@ -12,6 +12,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
+* [`ernestdefoe/callboard`](https://github.com/ernestdefoe/callboard) (32% complete)
 * [`ernestdefoe/stepwise`](https://github.com/ernestdefoe/stepwise) (30% complete)
 
 
