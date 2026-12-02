@@ -19,7 +19,7 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`ernestdefoe/brainstorm`](https://github.com/ernestdefoe/brainstorm) (92 added, 67% complete)
-* [`ernestdefoe/curio`](https://github.com/ernestdefoe/curio) (34 added, 99% complete)
+* [`ernestdefoe/curio`](https://github.com/ernestdefoe/curio) (40 added, 100% complete)
 * [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (10 added, 100% complete)
 * [`ernestdefoe/forum-pet`](https://github.com/ernestdefoe/forum-pet) (32 added, 100% complete)
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (40 added, 58% complete)
