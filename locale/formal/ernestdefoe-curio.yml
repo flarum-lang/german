@@ -125,6 +125,7 @@ ernestdefoe-curio:
       conditions: Zustandsskala
       conditions_cards: 'Sammelkarten (Mint, Near Mint, Light Played… Damaged)'
       conditions_general: 'Allgemein (Sealed, Mint, Very good… Poor)'
+      conditions_help: 'Die Zustände, aus denen Mitglieder für Artikel dieser Art auswählen können. Bei Sammelkarten wird die Bewertungsskala der Kartengeschäfte mit ihren Abkürzungen (NM, LP…) verwendet.'
       create: 'Typ erstellen'
       delete: 'Typ löschen'
       delete_confirm: 'Typ {name} löschen?'
@@ -139,6 +140,8 @@ ernestdefoe-curio:
       field_label: 'Beschriftung ({language})'
       fields: Details
       fields_help: 'Welche Angaben die Mitglieder zu den einzelnen Punkten machen. Das Feld „Erste Wahl“ dient der Aufschlüsselung und Filterung auf den Sammlungsseiten (Plattform, Format …).'
+      grading: 'Graded Kontrollkästchen'
+      grading_help: 'Mitglieder können einen Beitrag als „professionell bewertet“ markieren: Dazu erscheint ein kleines Abzeichen darauf. Auf ihren eigenen Fotos ist zu sehen, wer den Beitrag bewertet hat und wie die Punktzahl lautet.'
       heading: 'Typen von Sammlungen'
       help: 'Die Mitglieder wählen für jede Sammlung einen Typ aus. Ein Typ legt die Form des Deckblatts, die abgefragten Angaben und die Quelle der Abfragen fest. Ziehe die Elemente, um die Reihenfolge zu ändern.'
       hours: 'Stunden erfassen'
