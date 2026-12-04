@@ -54,6 +54,8 @@ validation:
   exists: 'Der gewählte Wert für :attribute ist ungültig.'
   extensions: 'Das Feld :attribute muss eine der folgenden Erweiterungen haben: :values.'
   file: 'Das Feld :attribute muss eine Datei sein.'
+  file_too_large: ':attribute ist zu groß.'
+  file_upload_failed: ':attribute konnte nicht hochgeladen werden.'
   filled: ':attribute muss ausgefüllt sein.'
   gt:
     array: 'Das Feld :attribute muss mehr als :value Elemente haben.'
