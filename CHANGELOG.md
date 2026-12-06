@@ -2,6 +2,41 @@ CHANGELOG
 =========
 
 
+2.0.38 (2026-12-06)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (6 added, 2 changed).
+* Updated validation translations (4 added).
+
+
+**Added support for new extensions**:
+
+* [`ernestdefoe/callboard`](https://github.com/ernestdefoe/callboard) (32% complete)
+* [`ernestdefoe/stepwise`](https://github.com/ernestdefoe/stepwise) (30% complete)
+
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/brainstorm`](https://github.com/ernestdefoe/brainstorm) (92 added, 67% complete)
+* [`ernestdefoe/curio`](https://github.com/ernestdefoe/curio) (40 added, 100% complete)
+* [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (10 added, 100% complete)
+* [`ernestdefoe/forum-pet`](https://github.com/ernestdefoe/forum-pet) (32 added, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (40 added, 58% complete)
+* [`flarum/mcp`](https://github.com/flarum/mcp) (4 added, 68% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (14 added, 87% complete)
+* [`flarum/realtime`](https://github.com/flarum/realtime) (4 added, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (2 changed, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (2 added, 100% complete)
+* [`fof/profile-image-crop`](https://github.com/FriendsOfFlarum/profile-image-crop) (4 added, 100% complete)
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (4 changed, 100% complete)
+* [`fof/user-directory`](https://github.com/FriendsOfFlarum/user-directory) (2 added, 100% complete)
+
+
+All changes: [2.0.37...2.0.38](https://github.com/flarum-lang/german/compare/2.0.37...2.0.38).
+
+
 2.0.37 (2026-11-30)
 -------------------
 
