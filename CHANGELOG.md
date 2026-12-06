@@ -25,8 +25,13 @@ CHANGELOG
 * [`ernestdefoe/forum-pet`](https://github.com/ernestdefoe/forum-pet) (32 added, 100% complete)
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (40 added, 58% complete)
 * [`flarum/mcp`](https://github.com/flarum/mcp) (4 added, 68% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (14 added, 87% complete)
+* [`flarum/realtime`](https://github.com/flarum/realtime) (4 added, 100% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (2 changed, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (2 added, 100% complete)
+* [`fof/profile-image-crop`](https://github.com/FriendsOfFlarum/profile-image-crop) (4 added, 100% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (4 changed, 100% complete)
+* [`fof/user-directory`](https://github.com/FriendsOfFlarum/user-directory) (2 added, 100% complete)
 
 
 All changes: [2.0.37...2.0.38](https://github.com/flarum-lang/german/compare/2.0.37...2.0.38).
