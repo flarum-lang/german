@@ -80,13 +80,16 @@ flarum-messages:
       back_label: Zurück
       cannot_reply_text: 'Dieser Benutzer kann nicht antworten'
       controls:
+        add_members_button: 'Mitglieder hinzufügen'
         details_button: Details
         leave_button: 'Unterhaltung verlassen'
         rename_button: 'Unterhaltung umbenennen'
       controls_toggle_label: Dialogsteuerungsaktionen
       details_modal:
+        add_members_button: 'Mitglieder oder Gruppen hinzufügen'
         created_at: Erstellungsdatum
         recipients: Teilnehmer
+        remove_button: '{name} entfernen'
         title: Konversationsdetails
       leave_confirmation: 'Diese Unterhaltung verlassen? Dann wirst du sie nicht mehr sehen und auch nicht mehr über neue Nachrichten darin benachrichtigt. Was du geschrieben hast, bleibt für die anderen sichtbar.'
       members_button: '{count, plural, one {# Mitglied} other {# Mitglieder}}'
@@ -124,6 +127,8 @@ flarum-messages:
       refresh_tooltip: Aktualisieren
       send_message_button: 'Nachricht senden'
       stream:
+        groups_added_text: '{username} hat {groups} hinzugefügt'
+        groups_removed_text: '{username} hat {groups} entfernt'
         load_next_button: 'Nächste Nachrichten laden'
         load_previous_button: 'Vorherige Nachrichten laden'
         name_removed_text: '{username} hat den Namen der Unterhaltung entfernt'
@@ -131,6 +136,8 @@ flarum-messages:
         start_of_the_conversation: 'Beginn der Unterhaltung'
         time_lapsed_text: '=> core.forum.post_stream.time_lapsed_text'
         user_left_text: '{username} hat die Unterhaltung verlassen'
+        users_added_text: '{username} hat {users} hinzugefügt'
+        users_removed_text: '{username} hat {users} entfernt'
       title: Nachrichten
     notifications:
       message_liked_text: '{username} hat deine Nachricht geliked'

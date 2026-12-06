@@ -51,6 +51,7 @@ fof-cookie-consent:
       accept: Akzeptieren
       decline: Ablehnen
       description: 'Diese Website verwendet Cookies. Du kannst deine Einstellungen anpassen oder alle Cookies akzeptieren.'
+      label: Cookie-Einwilligung
       learn_more: 'Weitere Informationen'
       preferences: 'Einstellungen anpassen'
     categories:

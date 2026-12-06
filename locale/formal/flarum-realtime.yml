@@ -38,6 +38,9 @@ flarum-realtime:
     push:
       discussion-list-new-activity: '{count, plural, one {# aktualisierte Diskussion anzeigen} other {# aktualisierte Diskussionen anzeigen}}'
       discussion-list-new-activity-with-auto-release: '{count, plural, one {# Diskussion hat} other {# Diskussionen haben}} aktualisierte Aktivität und wird in {releaseTimeout} Sekunden veröffentlicht. Klicke hier, um sie jetzt anzuzeigen.'
+    session-ended:
+      log-in: '=> core.ref.log_in'
+      message: 'Deine Sitzung ist abgelaufen, daher wird diese Seite nicht mehr aktualisiert. Melde dich erneut an, um fortzufahren.'
     typing-indicator:
       anonymous-user: '[Verborgen]'
       hidden-user: '{username} (verborgen)'
