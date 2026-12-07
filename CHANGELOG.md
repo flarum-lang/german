@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.39 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`nwnuyhs/flarum-for-you`](https://github.com/nwnuyhs/flarum-for-you) (100% complete)
+
+
+All changes: [2.0.38...2.0.39](https://github.com/flarum-lang/german/compare/2.0.38...2.0.39).
+
+
 2.0.38 (2026-12-06)
 -------------------
 
