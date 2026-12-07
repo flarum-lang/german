@@ -5,14 +5,19 @@
 fof-bookmarks:
   admin:
     settings:
+      discussion_bookmarks: 'Diskussions-Lesezeichen aktivieren'
+      discussion_bookmarks_help: 'Ermöglicht es Benutzern, Diskussionen mit Lesezeichen zu versehen. Wenn deaktiviert, werden Diskussions-Lesezeichen überall ausgeblendet, auch auf der Lesezeichen-Seite, bereits vorhandene Lesezeichen bleiben jedoch erhalten.'
       independent_button: 'Lesezeichen-Steuerelement für Diskussionen in der Seitenleiste anzeigen'
-      independent_button_help: 'Wenn deaktiviert, wird das Steuerelement stattdessen im Dropdown-Menü „Diskussion“ angezeigt.'
+      independent_button_help: 'Wenn deaktiviert, wird das Steuerelement stattdessen im Dropdown-Menü „Diskussion“ angezeigt. Findet nur bei aktivierten Diskussions-Lesezeichen Anwendung.'
+      post_bookmarks: 'Beitrags-Lesezeichen aktivieren'
+      post_bookmarks_help: 'Ermöglicht es Benutzern, Beiträge mit einem Lesezeichen zu versehen. Wenn deaktiviert, werden die Lesezeichen für Beiträge überall ausgeblendet, auch auf der Lesezeichen-Seite, aber bereits vorhandene Lesezeichen bleiben erhalten.'
       post_button_position: 'Position der Schaltfläche „Lesezeichen setzen“'
       post_button_position_actions: 'Unter dem Beitrag (Schnellaktionen)'
       post_button_position_header: 'Über dem Beitrag (Kopfzeile)'
+      post_button_position_help: 'Findet nur bei aktivierten Beitrags-Lesezeichen Anwendung.'
       post_button_position_menu: 'Im Beitragsmenü (Drei-Punkte-Menü)'
       post_header_badge: 'Beschriftung für Beiträge mit Lesezeichen'
-      post_header_badge_help: 'Zeigt eine Beschriftung über einem mit einem Lesezeichen versehenen Beitrag an. Gilt nur, wenn sich die Schaltfläche nicht in der Kopfzeile befindet.'
+      post_header_badge_help: 'Zeigt eine Beschriftung über einem mit einem Lesezeichen versehenen Beitrag an. Gilt nur, wenn Beitrags-Lesezeichen aktiviert sind und die Schaltfläche sich nicht in der Kopfzeile befindet.'
   forum:
     alert:
       added: 'Lesezeichen hinzugefügt!'
@@ -28,6 +33,8 @@ fof-bookmarks:
     page:
       hero:
         subtitle: 'Die Diskussionen und Beiträge, die du für später gespeichert hast.'
+        subtitle_discussions: 'Die Diskussionen, die du gespeichert hast, um später darauf zurückzukommen.'
+        subtitle_posts: 'Die Beiträge, die du gespeichert hast, um später darauf zurückzukommen.'
         title: Lesezeichen
       link: Lesezeichen
       tab:
