@@ -10,6 +10,11 @@ CHANGELOG
 * [`nwnuyhs/flarum-for-you`](https://github.com/nwnuyhs/flarum-for-you) (100% complete)
 
 
+**Updated translations for extensions**:
+
+* [`fof/bookmarks`](https://github.com/FriendsOfFlarum/bookmarks) (14 added, 4 changed, 100% complete)
+
+
 All changes: [2.0.38...2.0.39](https://github.com/flarum-lang/german/compare/2.0.38...2.0.39).
 
 
