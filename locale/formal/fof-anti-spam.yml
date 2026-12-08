@@ -11,6 +11,8 @@ flarum-audit:
         marked_as_spammer: 'Hat {username} als Spammer markiert'
 fof-anti-spam:
   admin:
+    ai:
+      feature_label: Spamprüfungen
     blocked_registrations:
       attempted-at: 'Versucht am'
       button: 'Blockierte Registrierungen'
@@ -85,6 +87,7 @@ fof-anti-spam:
         advanced_block_patterns_help: 'Benutzerdefinierte Regex-Muster für fortgeschrittene Benutzer. Mit Vorsicht verwenden – ungültige Muster werden übersprungen. Das Format sollte ein JSON-Array aus Objekten mit den Schlüsseln „pattern“ und optional „description“ sein.'
         advanced_block_patterns_label: 'Erweiterte Muster (Regex)'
         advanced_patterns_heading: 'Erweiterte Blockiermuster'
+        ai_heading: KI-Prüfung
         allowed_domains_help: 'URLs aus diesen Domänen werden nicht markiert. Gib pro Zeile eine Domäne ein. Die Domäne deines Forums wird automatisch auf die Zulassungsliste gesetzt.'
         allowed_domains_label: 'Erlaubte Domänen'
         allowlist_heading: Domänen-Zulassungsliste
@@ -203,8 +206,10 @@ fof-anti-spam:
         username_label: Benutzernamen-Spam-Prüfung
     statistics:
       awaiting_review: 'Markiert zur Überprüfung ausstehend'
+      caught_by_ai: 'Durch KI: {count}'
       failed: 'Spam-Statistiken konnten nicht geladen werden.'
       heading: Spamabwehr
+      posts_caught: 'Erwischte Beiträge diese Woche'
       posts_flagged: 'Beiträge als Spam markiert'
       registrations_blocked: 'Registrierungen blockiert'
       this_week: '{count, plural, one {# diese Woche} other {# diese Woche}}'

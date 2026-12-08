@@ -45,9 +45,40 @@ flarum-ai:
       extension_text: 'Von {extension}.'
       heading: Funktionen
       model_label: Modell
+      temperature_label: Temperatur
     models:
       check_button: 'Jetzt prüfen'
+      dashboard_button: 'Andere Modelle wählen'
       deprecated_text: '{model} ist veraltet.'
       heading: Modelle
+    permissions:
+      use_feature_label: 'KI verwenden: {feature}'
     server:
       heading: Server
+    tabs:
+      connections: Verbindungen
+      features: Funktionen
+      usage: Nutzung
+    test:
+      again_button: 'Erneut testen'
+      default_model_text: 'Das Standardmodell'
+      error:
+        credits_text: 'Laut dem Anbieter ist das Guthaben auf dem Konto aufgebraucht.'
+        failed_text: 'Der Testaufruf ist fehlgeschlagen.'
+        lost_text: 'Die Verbindung zum Forum ging verloren bevor der Test abgeschlossen wurde.'
+      ms_text: '{ms} ms'
+      provider_status_text: 'Der Anbieter hat geantwortet {status}: {message}'
+      provider_text: 'Der Anbieter hat mitgeteilt: {message}'
+      reply_label: 'Die Antwort bisher'
+      seconds_text: '{seconds} s'
+      title: '{name} wird getestet'
+      usage_text: 'Tokens verwendet: {tokens}.'
+    usage:
+      by_connection_heading: 'Nach Verbindung'
+      by_feature_heading: 'Nach Funktion'
+      calls_column: Aufrufe
+      days_heading: 'Letzte 30 Tage'
+      heading: 'Nutzung im {month}'
+      name_column: Name
+      retry_button: 'Erneut versuchen'
+      tokens_column: Token

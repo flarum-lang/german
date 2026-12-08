@@ -7,7 +7,7 @@ ernestdefoe-festoon:
     edit:
       after_label: 'Tage danach'
       before_label: 'Tage vor'
-      corner_label: Ornament
+      corner_label: Seitenornament
       dates_help: 'Monat und Tag. Ein Zeitraum kann sich über das Neujahrsfest erstrecken, beispielsweise vom 21. Dezember bis zum 19. März.'
       day_help: 'Der Tag selbst, jedes Jahr. Passe das Datum an, falls dieser Feiertag in deinem Land an einem anderen Tag begangen wird, so wie Weihnachten am 24. Dezember. Die Tage davor und danach werden ab diesem Tag gezählt.'
       day_label: Tag
@@ -41,6 +41,7 @@ ernestdefoe-festoon:
       secondary_label: Akzentfarbe
       size_help: 'In Pixeln, von 16 bis 64. Gilt für dein Emoji oder dein SVG-Bild.'
       size_label: 'Größe neben dem Namen des Forums'
+      slots_help: 'Neben dem Namen des Forums: ein Element neben dem Logo oder dem Namen des Forums in der Kopfzeile (bei einigen Designs, wie z. B. „Weihnachten“, gibt es zunächst keine). Seitenverzierung: auf dem Willkommensbanner, in Widgets, im ersten Beitrag und zwischen den Beiträgen. Effekt: das, was auf der Seite herunterfällt.'
       speed_fast: Schnell
       speed_label: Geschwindigkeit
       speed_normal: Normal
