@@ -12,6 +12,9 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (2 added, 2 changed, 91% complete)
+* [`flarum/ai`](https://github.com/flarum/ai) (52 added, 36% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 added, 91% complete)
 * [`fof/bookmarks`](https://github.com/FriendsOfFlarum/bookmarks) (14 added, 4 changed, 100% complete)
 * [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (18 added, 4 changed, 94% complete)
 
