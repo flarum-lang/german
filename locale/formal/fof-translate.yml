@@ -22,6 +22,8 @@ flarum-gdpr:
         export_description: 'Exportiert die Übersetzungen der Beiträge und Diskussionstitel des Benutzers, wobei für jeden Beitrag die jeweilige Sprache ermittelt wird.'
 fof-translate:
   admin:
+    ai:
+      feature_label: Übersetzen
     detection:
       cancel_button: Abbrechen
       counts_failed_text: 'Der Erkennungsstatus konnte nicht geladen werden.'
@@ -43,14 +45,24 @@ fof-translate:
       refresh_label: 'Gespeicherte Übersetzungen aktualisieren'
       translate_any_language_label: 'In jede Forums-Sprache übersetzen'
       translate_label: 'Inhalt übersetzen'
+    sections:
+      detection:
+        label: Spracherkennung
+      provider:
+        description: 'Der Dienst zur Übersetzung von Beiträgen, Diskussionstiteln und Umfragen.'
+        label: Übersetzungsanbieter
+      reading:
+        label: Lesen
+      requests:
+        label: Anfragen
     settings:
       ai:
-        de_variant_help: 'Welche Art von Deutsch die KI-Autoren verwenden, wenn sie ins Deutsche übersetzen.'
+        de_variant_help: 'Welche Art von Deutsch die KI verwendet, wenn sie ins Deutsche übersetzt.'
         de_variant_label: 'Deutsche Sprachvarietät'
         de_variant_options:
           casual: 'Umgangsdeutsch (du)'
           swiss: 'Schweizer Standarddeutsch'
-        en_variant_help: 'Welche Schreibweise die KI-Autoren bei der Übersetzung ins Englische verwenden.'
+        en_variant_help: 'Welche Schreibweise die KI bei der Übersetzung ins Englische verwendet.'
         en_variant_label: 'Englische Sprachvarietät'
       api_key_help: 'Kann auch über die Umgebungsvariable {env} festgelegt werden, die Vorrang vor diesem Feld hat.'
       claude:
@@ -156,6 +168,9 @@ fof-translate:
       translate_all_enabled_label: 'Übersetzung in jede beliebige Sprache zulassen'
       use_native_locale_names_help: 'Sprachnamen als Endonym - in ihrer jeweiligen Sprache (فارسی, 日本語) anzeigen, anstatt in der Sprache des Lesers.'
       use_native_locale_names_label: 'Namen in der jeweiligen Landessprache verwenden'
+    tabs:
+      detection: Spracherkennung
+      translation: Übersetzung
     test:
       button: 'Übersetzung testen'
       detected_text: 'Erkannte Ausgangssprache: {language}'
@@ -199,6 +214,7 @@ fof-translate:
       thread_failed_text: '{count, plural, one {# Beitrag konnte} other {# Beiträge konnten}} nicht übersetzt werden. Bitte erneut versuchen.'
   lib:
     drivers:
+      ai: KI
       claude: Claude
       deepl: DeepL
       google: 'Google Translate'
