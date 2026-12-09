@@ -14,10 +14,11 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (2 added, 2 changed, 91% complete)
-* [`flarum/ai`](https://github.com/flarum/ai) (62 added, 38% complete)
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 added, 91% complete)
+* [`flarum/ai`](https://github.com/flarum/ai) (70 added, 41% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (24 added, 6 changed, 94% complete)
 * [`fof/bookmarks`](https://github.com/FriendsOfFlarum/bookmarks) (14 added, 4 changed, 100% complete)
-* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (24 added, 6 changed, 96% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (30 added, 100% complete)
+* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (34 added, 8 changed, 100% complete)
 
 
 All changes: [2.0.38...2.0.39](https://github.com/flarum-lang/german/compare/2.0.38...2.0.39).
