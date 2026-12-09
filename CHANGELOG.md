@@ -2,6 +2,30 @@ CHANGELOG
 =========
 
 
+2.0.39 (2026-12-09)
+-------------------
+
+**Added support for new extensions**:
+
+* [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) (42% complete)
+* [`nwnuyhs/flarum-for-you`](https://github.com/nwnuyhs/flarum-for-you) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (2 added, 2 changed, 91% complete)
+* [`flarum/ai`](https://github.com/flarum/ai) (170 added, 68% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (4 added, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (48 added, 18 changed, 100% complete)
+* [`fof/bookmarks`](https://github.com/FriendsOfFlarum/bookmarks) (14 added, 4 changed, 100% complete)
+* [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (6 added, 100% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (30 added, 100% complete)
+* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (34 added, 8 changed, 100% complete)
+
+
+All changes: [2.0.38...2.0.39](https://github.com/flarum-lang/german/compare/2.0.38...2.0.39).
+
+
 2.0.38 (2026-12-06)
 -------------------
 
