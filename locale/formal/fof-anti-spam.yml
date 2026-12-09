@@ -12,6 +12,7 @@ flarum-audit:
 fof-anti-spam:
   admin:
     ai:
+      feature_description: "Fragt das Modell ab, ob Beiträge, Diskussionstitel und Profilfelder von Konten, die vom FoF-Anti-Spam-Inhaltsfilter überwacht werden, Spam sind.\n"
       feature_label: Spamprüfungen
     blocked_registrations:
       attempted-at: 'Versucht am'
@@ -129,13 +130,17 @@ fof-anti-spam:
         held_email_domains_help: "Jeder Beitrag eines neuen Kontos, dessen E-Mail-Adresse zu einer dieser Domains gehört, wird zur Freigabe zurückgehalten, unabhängig vom Inhalt. Gib eine Domain pro Zeile ein; Subdomains sind darin enthalten. Ein Konto gilt als neu, solange es die oben genannten Kriterien hinsichtlich der Anzahl der Beiträge oder des Alters erfüllt, selbst wenn alle Benutzer überwacht werden, und zurückgehaltene Beiträge zählen erst nach ihrer Freigabe zur Beitragsanzahl. Es werden nur neue Beiträge zurückgehalten: Bearbeitungen werden dem Inhaltsfilter überlassen. Dies gilt auch dann, wenn der Inhaltsfilter deaktiviert ist. Administratoren und alle, deren Gruppe Diskussionen ausblenden kann, werden niemals zurückgehalten. Moderatoren, die Markierungen sehen können, wird die übereinstimmende Domain angezeigt.\n"
         held_email_domains_label: 'Zurückzuhaltende E-Mail-Domains'
         introduction: 'Spam-Inhalte von neuen Benutzern automatisch erkennen und kennzeichnen. Dieses System überwacht Beiträge und Diskussionen von neuen Konten auf häufige Spam-Indikatoren wie Telefonnummern, E-Mail-Adressen und verdächtige URLs.'
-        monitor_all_users_help: "Überprüfe jeden Beitrag, nicht nur diejenigen von neuen Konten. Andernfalls wird ein Konto nie wieder überprüft, sobald es die unten genannten Grenzwerte überschreitet – was genau bei Mitgliedern der Fall ist, deren Konto gehackt wurde, oder bei solchen, die erst ein paar harmlose Beiträge veröffentlichen, bevor sie Spam posten. Administratoren und alle, deren Gruppe Diskussionen ausblenden kann, werden in keinem Fall überwacht. Rechne mit mehr Fehlalarmen bei etablierten Mitgliedern, überprüfe daher deine Schwellenwerte, bevor du diese Funktion aktivierst.\n"
+        monitor_after_password_change_help: "Behandle ein Konto nach einer Passwortänderung hinsichtlich der oben genannten Beitragszahl und Stunden ab dem ersten Beitrag wieder wie ein neues Konto. Dadurch werden Diebe abgefangen, die das Konto über das E-Mail-Konto des Besitzers übernehmen und die E-Mail-Adresse unverändert lassen; gleichzeitig werden jedoch auch Mitglieder überprüft, die ihr Passwort aus ganz normalen Gründen ändern.\n"
+        monitor_after_password_change_label: 'Benutzer nach einer Passwortänderung erneut überwachen'
+        monitor_all_users_help: "Überprüfe jeden Beitrag, nicht nur die von neuen Konten. Andernfalls wird ein Konto, das die unten genannten Grenzwerte einhält, erst nach einer längeren Inaktivität oder einer Änderung der E-Mail-Adresse (bzw. des Passworts, falls diese Option unten aktiviert ist) erneut überprüft. Dabei werden kompromittierte Konten übersehen, bei denen der Hacker keine dieser Angaben ändert, sowie solche, die zunächst eine Zeit lang harmlose Beiträge veröffentlichen, bevor sie Spam versenden. Administratoren und alle, deren Gruppe Diskussionen ausblenden kann, werden in keinem Fall überwacht. Rechne bei etablierten Mitgliedern mit mehr Fehlalarmen; überprüfe daher deine Schwellenwerte, bevor du diese Funktion aktivierst.\n"
         monitor_all_users_label: 'Alle Benutzer überwachen'
+        monitor_dormant_days_help: "Ein Konto, das nach so vielen Tagen ohne öffentlichen Beitrag wieder aktiv wird, wird erneut wie ein neues Konto behandelt: Die oben genannte Beitragszahl und die Zeitdauer beginnen ab dem ersten Beitrag nach der Rückkehr von Neuem. Das Gleiche gilt, wenn sich die E-Mail-Adresse ändert – ab dem ersten Beitrag nach der Änderung. Auf diese Weise beginnen gestohlene Konten in der Regel wieder mit dem Posten. Bei einem Stand von 0 wird das Zeitfenster durch eine Pause nicht zurückgesetzt; eine neue E-Mail-Adresse hingegen schon.\n"
+        monitor_dormant_days_label: 'Benutzer nach Tagen ohne Beitrag erneut überprüfen'
         monitor_hours_old_help: "Ein Konto wird so lange überwacht, bis diese Anzahl an Stunden seit der Veröffentlichung seines ersten öffentlichen Beitrags verstrichen ist und es zudem die oben angegebene Beitragsanzahl überschritten hat. Die Stunden werden ab diesem Beitrag gezählt, nicht ab der Registrierung; ein Konto hat also keinen Vorteil davon, ungenutzt zu bleiben, bevor es mit dem Posten beginnt. Bei 0 entscheidet ausschließlich die Beitragsanzahl.\n"
         monitor_hours_old_label: 'Benutzer bis zu dieser Anzahl Stunden nach ihrem ersten Beitrag überwachen'
         monitor_post_count_help: "Ein Konto wird so lange überwacht, bis es mehr als diese Anzahl öffentlicher Beiträge verfasst hat und zudem die unten angegebene Altersgrenze überschritten hat. Beiträge, die noch auf Freigabe warten, werden erst gezählt, nachdem sie freigegeben wurden.\n"
         monitor_post_count_label: 'Benutzer bis zu dieser Beitragsanzahl überwachen'
-        monitor_window_held_only: 'Da alle Benutzer überwacht werden, legen die beiden folgenden Grenzwerte lediglich fest, für welche Konten die Einschränkung für die E-Mail-Domain gilt.'
+        monitor_window_held_only: 'Da alle Benutzer überwacht werden, legen die folgenden Grenzwerte lediglich fest, für welche Konten die Einschränkung für die E-Mail-Domain gilt.'
         no_action_extensions: 'Installiere die Erweiterungen „flarum/approval“ und/oder „flarum/flags“, um automatische Moderationsmaßnahmen zu aktivieren. Erkannter Spam wird über die in Flarum integrierte Genehmigungswarteschlange und das Meldesystem verwaltet.'
         posting_rate_heading: Beitragsfrequenz
         spam_threshold_help: 'Inhalte mit einer Spam-Bewertung, die diesem Wert entspricht oder darüber liegt, werden automatisch abgelehnt (erfordert die Erweiterung „flarum/approval“).'
@@ -167,6 +172,9 @@ fof-anti-spam:
         introduction: 'Diese Überprüfungen führt das Forum bei jeder Registrierung selbst durch, ohne dass Daten an einen externen Dienst übermittelt werden. Abfragen bei StopForumSpam haben einen eigenen Reiter.'
         registration_throttle_help: 'Flarum schränkt ein, wie oft jemand Beiträge verfassen darf, nicht jedoch, wie oft er Konten erstellen darf. Mit dem Wert 0 wird diese Einschränkung deaktiviert. Beachte, dass in Büros, Schulen und Mobilfunknetzen oft viele Personen dieselbe IP-Adresse gemeinsam nutzen.'
         registration_throttle_label: 'Sekunden zwischen Registrierungen von einer Adresse'
+        retention_heading: Datenhaltung
+        retention_help: 'Blockierte Versuche, die älter als dieser Zeitraum sind, werden einmal täglich gelöscht, wofür der Flarum-Scheduler laufen muss. Bei der Einstellung „0“ bleiben alle erhalten. Gelöschte Versuche fließen nicht mehr in die Gesamtzahlen, Diagramme und Aufschlüsselungen des Dashboards ein. Bei einem Zeitraum von weniger als 14 Tagen ist der Vergleich des Dashboards mit der Vorwoche verzerrt, da ein Teil oder die gesamte Woche bereits gelöscht wurde.'
+        retention_label: 'Gesperrte Registrierungen löschen nach (Tage)'
         throttle_heading: Ratenbegrenzung
       stopforumspam:
         also_block_heading: 'Auch blockieren'
@@ -246,7 +254,7 @@ fof-anti-spam:
       hard_delete_user_help: 'Dadurch wird dieser Benutzer dauerhaft gelöscht. Wenn diese Option deaktiviert ist, wird der Benutzer stattdessen nur eingeschränkt.'
       hard_delete_user_label: 'Benutzer löschen'
       intro: 'Wenn ein Benutzer als Spammer markiert wird, werden mehrere Aktionen vorgenommen, abhängig von den in deinem Forum aktivierten Erweiterungen.'
-      move_discussions_tag_help: 'Dadurch werden alle von diesem Benutzer gestarteten Diskussionen in das Tag verschoben, das du in den Forumeinstellungen festgelegt hast. Wenn diese Option deaktiviert ist, verbleiben Diskussionen im bisherigen Tag.'
+      move_discussions_tag_help: 'Dadurch werden alle von diesem Benutzer gestarteten Diskussionen, die nicht gelöscht wurden, in das Tag verschoben, das du in den Forumeinstellungen festgelegt hast. Wenn deaktiviert, verbleiben Diskussionen im bisherigen Tag.'
       move_discussions_tag_label: 'Diskussion in Quarantäne-Tag verschieben'
       process_button: 'Aktionen anwenden'
       report_to_sfs_help: 'Hiermit werden die grundlegenden Benutzerdaten (Benutzername, E-Mail-Adresse, IP-Adresse) an StopForumSpam übermittelt. Damit wird verhindert, dass sich der Benutzer in anderen Foren registriert, die den StopForumSpam-Dienst nutzen.'

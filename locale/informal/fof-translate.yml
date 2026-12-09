@@ -49,7 +49,7 @@ fof-translate:
     sections:
       detection:
         description: 'Wenn man die Sprache eines Beitrags oder einer Diskussion kennt, wird die Schaltfläche „Übersetzen“ ausgeblendet, sofern der Text bereits in der Sprache des Lesers vorliegt.'
-        label: Spracherkennung
+        label: Sprachenerkennung
       provider:
         description: 'Der Dienst zur Übersetzung von Beiträgen, Diskussionstiteln und Umfragen.'
         label: Übersetzungsanbieter
@@ -57,6 +57,7 @@ fof-translate:
         description: 'In welche Sprachen die Leser übersetzen können und wie Übersetzungen angezeigt werden.'
         label: Lesen
       requests:
+        description: 'Was aus Übersetzungen weggelassen wird und wie oft Leser eine Übersetzung anfordern dürfen.'
         label: Anfragen
     settings:
       ai:
@@ -67,6 +68,10 @@ fof-translate:
           swiss: 'Schweizer Standarddeutsch'
         en_variant_help: 'Welche Schreibweise die KI bei der Übersetzung ins Englische verwendet.'
         en_variant_label: 'Englische Sprachvarietät'
+        enable_extension_help: 'Um mit einem KI-Anbieter wie Anthropic, OpenAI, Gemini oder einem selbst betriebenen Modell zu übersetzen, aktiviere die KI-Erweiterung.'
+        extension_disabled_notice: 'Die Übersetzung wurde unterbrochen, da sie die KI-Erweiterung nutzt, die deaktiviert ist. Aktiviere die KI-Erweiterung oder wähle unten einen anderen Übersetzungs-Treiber aus.'
+        intro: 'Die Übersetzung erfolgt über die KI-Erweiterung. Wähle auf der Registerkarte <features>Funktionen</features> die Verbindung, das Modell und das tägliche Token-Limit für die Übersetzungsfunktion aus. Leser benötigen außerdem die Berechtigung „KI verwenden: Übersetzen“ auf der Registerkarte <permissions>Berechtigungen</permissions> sowie die Übersetzungs-Berechtigung hier.'
+        not_configured: 'Die Übersetzungsfunktion ist deaktiviert oder verfügt über keine Verbindung. Aktiviere sie und wähle die entsprechende Verbindung auf der Registerkarte <a>Funktionen</a> der KI-Erweiterung aus.'
       api_key_help: 'Kann auch über die Umgebungsvariable {env} festgelegt werden, die Vorrang vor diesem Feld hat.'
       claude:
         api_key_label: 'Anthropic API-Schlüssel'
@@ -172,7 +177,7 @@ fof-translate:
       use_native_locale_names_help: 'Sprachnamen als Endonym - in ihrer jeweiligen Sprache (فارسی, 日本語) anzeigen, anstatt in der Sprache des Lesers.'
       use_native_locale_names_label: 'Namen in der jeweiligen Landessprache verwenden'
     tabs:
-      detection: Spracherkennung
+      detection: Sprachenerkennung
       translation: Übersetzung
     test:
       button: 'Übersetzung testen'
@@ -188,7 +193,7 @@ fof-translate:
     already_in_language: 'Dieser Inhalt ist bereits in der ausgewählten Sprache verfügbar.'
     glossaries_failed: 'Die DeepL-Glossare konnten nicht geladen werden. Bitte überprüfe den API-Schlüssel.'
     invalid_detection_cursor: 'Ungültige Erkennungsposition.'
-    invalid_detection_type: 'Unbekannter Inhaltstyp für die Spracherkennung.'
+    invalid_detection_type: 'Unbekannter Inhaltstyp für die Sprachenerkennung.'
     invalid_openai_base_url: 'Verwende eine HTTP- oder HTTPS-API-Basis-URL ohne Anmeldedaten, Abfrage oder Fragment.'
     no_driver: 'In diesem Forum ist die Übersetzungsfunktion nicht konfiguriert.'
     not_translatable: 'Dieser Beitrag kann nicht übersetzt werden.'

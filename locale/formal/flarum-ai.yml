@@ -8,6 +8,8 @@ flarum-ai:
       add_button: 'Verbindung hinzufügen'
       default_badge: Standard
       default_label: Standardverbindung
+      default_locked_badge: 'Standard, in config.php festgelegt'
+      driver_invalid_message: 'Einen Anbieter für „{name}“ wählen.'
       edit_button: '=> core.ref.edit'
       heading: Verbindungen
       key_saved_text: 'Schlüssel gespeichert'
@@ -54,11 +56,13 @@ flarum-ai:
       dashboard_button: 'Andere Modelle wählen'
       deprecated_text: '{model} ist veraltet.'
       heading: Modelle
+      load_error_text: 'Die Liste der Modelle konnte nicht geladen werden.'
       refresh_button: 'Liste der Modelle erneut laden'
     permissions:
       use_feature_label: 'KI verwenden: {feature}'
     server:
       heading: Server
+      help: 'Was KI-Funktionen von dem Server benötigen, auf dem dieses Forum läuft.'
       scheduler_label: 'Tägliche Prüfungen'
     streaming:
       again_button: 'Erneut prüfen'
