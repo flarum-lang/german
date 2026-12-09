@@ -46,15 +46,22 @@ flarum-ai:
       heading: Funktionen
       model_label: Modell
       temperature_label: Temperatur
+    limits:
+      heading: Begrenzungen
+      member_daily_label: 'Token pro Mitglied pro Tag'
     models:
       check_button: 'Jetzt prüfen'
       dashboard_button: 'Andere Modelle wählen'
       deprecated_text: '{model} ist veraltet.'
       heading: Modelle
+      refresh_button: 'Liste der Modelle erneut laden'
     permissions:
       use_feature_label: 'KI verwenden: {feature}'
     server:
       heading: Server
+      scheduler_label: 'Tägliche Prüfungen'
+    streaming:
+      again_button: 'Erneut prüfen'
     tabs:
       connections: Verbindungen
       features: Funktionen
