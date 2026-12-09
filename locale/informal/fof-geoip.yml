@@ -37,6 +37,9 @@ fof-geoip:
       request_url_label: Anfrage-URL
       response_headers_label: Antwort-Header
       service_forced: 'Der Lookup-Dienst wurde von einem Extender auf {service} festgelegt und kann daher hier nicht geändert werden.'
+      service_internetdata_access_key_help: 'Mit einem kostenlosen Schlüssel von app.internetdata.io lassen sich Länder- und Netzwerkdaten abrufen. Ein kostenpflichtiger Schlüssel ergänzt diese um die Organisation, die Stadt, die Region, die Postleitzahl und die Koordinaten.'
+      service_internetdata_description: 'Verwende <b>https://internetdata.io</b>, um Länder- und Netzwerkdaten abzurufen. Ein bereits genutztes Kontingent wird erst nach dessen Zurücksetzung wieder freigegeben, und Abfragen werden bis zum nächsten UTC-Tag zurückgestellt. Ein kostenloser Schlüssel von <b>https://app.internetdata.io</b> ist erforderlich; bei einem kostenpflichtigen Tarif werden zusätzlich die Organisation, die Stadt, die Region, die Postleitzahl und die Koordinaten hinzugefügt. Siehe <b>https://docs.internetdata.io/api/rate-limits</b>.'
+      service_internetdata_label: InternetData
       service_ipapi-pro_description: 'Verwende <b>https://members.ip-api.com/#pricing</b>. Das Pro-Abonnement beinhaltet uneingeschränkte Nutzung.'
       service_ipapi-pro_label: 'IP API Pro'
       service_ipapi_description: 'Verwende <b>http://ip-api.com/</b>, um bis zu 45 kostenlose Auflösungen pro Minute durchzuführen. Wenn Du mehr durchführst, werden deine Anfragen eingereiht und erst nach dem Zurücksetzen des Zeitfensters aufgelöst.'

@@ -143,6 +143,8 @@ flarum-audit:
         logged_in_with_provider: 'Im Konto von {username} angemeldet mit {provider}'
         logged_out: 'Aus Konto von {username} abgemeldet'
         logged_out_everywhere: 'Konto {username} überall abgemeldet'
+        login_failed: 'Anmeldung beim Konto von {username} fehlgeschlagen'
+        login_failed_unmatched: 'Anmeldung mit einem unbekannten Benutzernamen oder einer unbekannten E-Mail-Adresse fehlgeschlagen'
         nickname_request_approved: 'Änderung des Spitznamens für Benutzer {username} von {old_nickname} zu {new_nickname} genehmigt'
         nickname_request_rejected: 'Änderung des Spitznamens für Benutzer {username} abgelehnt'
         nickname_requested: 'Neuen Spitznamen {new_nickname} für Benutzer {username} beantragt'

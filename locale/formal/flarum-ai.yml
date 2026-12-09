@@ -7,18 +7,42 @@ flarum-ai:
     connections:
       add_button: 'Verbindung hinzufügen'
       default_badge: Standard
+      default_help: 'Funktionen, die KI nutzen, laufen über diese Verbindung, sofern nicht eine andere angegeben wird.'
+      default_invalid_message: 'Die Standardverbindung existiert nicht mehr. Wähle eine andere.'
       default_label: Standardverbindung
       default_locked_badge: 'Standard, in config.php festgelegt'
       driver_invalid_message: 'Einen Anbieter für „{name}“ wählen.'
       edit_button: '=> core.ref.edit'
+      empty_text: 'Noch keine Verbindungen. Wähle den Anbieter aus, mit dem das Forum verbunden werden soll:'
+      feature_connection_invalid_message: 'Die für „{name}“ ausgewählte Verbindung existiert nicht mehr. Wähle eine andere aus.'
+      features_invalid_message: 'Die Funktionseinstellungen konnten nicht gelesen werden. Lade die Seite neu und versuche es erneut.'
+      guardrail_text: 'Guardrail {guardrail}, Version {version}'
       heading: Verbindungen
+      help: 'Jede Verbindung besteht aus einem KI-Anbieter und dem API-Schlüssel, über den dieser erreichbar ist. Einmal gespeicherte API-Schlüssel werden nicht erneut angezeigt. Teste eine Verbindung, um zu überprüfen, ob sie antwortet.'
+      invalid_message: 'Die Verbindungen konnten nicht gelesen werden. Lade die Seite neu und versuche es erneut.'
+      key_new_text: 'Neuer Schlüssel, noch nicht gespeichert'
+      key_required_message: '„{name}“ benötigt einen API-Schlüssel.'
       key_saved_text: 'Schlüssel gespeichert'
       locked_text: 'In config.php festgelegt'
       make_default_button: 'Als Standard festlegen'
+      max_tokens_invalid_message: 'Die längste Antwort für „{name}“ ist eine ganze Zahl von Tokens größer als Null oder leer, wenn es sich um die eigene der Erweiterung handelt.'
+      model_invalid_message: 'Das Modell für „{name}“ ist zu lang.'
       monthly_tokens_text: '{tokens} Tokens im Monat'
+      name_invalid_message: '„{name}“ kann nicht als Name verwendet werden. Beginne mit einem Buchstaben und verwende anschließend Buchstaben, Zahlen, Bindestriche und Unterstriche – insgesamt maximal 50 Zeichen.'
+      name_locked_message: '„{name}“ wurde in der Datei „config.php“ bereits festgelegt. Wähle einen anderen Namen.'
+      no_default_text: 'Standardmäßig ist keine Verbindung festgelegt, sodass Funktionen, die keine eigene Verbindung auswählen, nicht ausgeführt werden können. Lege eine Verbindung als Standard fest.'
       no_key_text: 'Kein Schlüssel'
+      region_invalid_message: '„{name}“ benötigt eine AWS-Region wie etwa „eu-central-1“.'
+      region_required_message: '„{name}“ benötigt eine AWS-Region.'
       remove_button: '=> core.ref.remove'
       test_button: Testen
+      test_unsaved_text: 'Speichere deine Änderungen, um diese Verbindung hier zu testen, oder teste sie vor dem Speichern über die Schaltfläche „Bearbeiten“.'
+      tokens_invalid_message: 'Token-Grenzwerte sind ganze Zahlen größer als Null oder leer, wenn kein Grenzwert festgelegt sein soll.'
+      url_invalid_message: 'Die API-URL für „{name}“ muss mit http:// oder https:// beginnen.'
+      url_required_message: '„{name}“ benötigt eine API-URL.'
+      usage_label: 'Token, die {name} diesen Monat verwendet hat'
+      usage_limit_text: '{tokens} von {limit} Token in diesem Monat verwendet'
+      usage_text: '{tokens} Token in diesem Monat verwendet'
     drivers:
       anthropic: Anthropic
       bedrock: 'Amazon Bedrock'
@@ -35,20 +59,39 @@ flarum-ai:
       add_title: 'Verbindung hinzufügen'
       driver_label: Anbieter
       edit_title: '{name} bearbeiten'
+      guardrail_label: Guardrail
+      guardrail_version_label: Guardrail-Version
       key_label: API-Schlüssel
+      key_link: 'Hole einen API-Schlüssel bei {provider}'
+      key_optional_help: 'Dieser Anbieter kann ohne Schlüssel genutzt werden.'
       model_label: Standardmodell
+      monthly_tokens_label: 'Token pro Monat'
+      name_help: 'Beginnt mit einem Buchstaben, gefolgt von Buchstaben, Zahlen, Bindestrichen und Unterstrichen. Funktionen, die KI nutzen, bezeichnen eine Verbindung anhand ihres Namens.'
       name_label: Name
+      name_taken_message: 'Es gibt bereits eine Verbindung mit dem Namen „{name}“.'
+      region_label: AWS-Region
+      remove_key_button: 'Gespeicherten Schlüssel entfernen'
       submit_button: '=> core.ref.okay'
+      test_button: Testen
       url_label: API-URL
+      url_optional_help: 'Lasse das Feld leer, um die Adresse des Anbieters zu verwenden.'
+      url_required_help: 'Die Adresse des Servers, zum Beispiel https://beispiel.de/v1.'
     features:
+      agent_default_placeholder: 'Standard der Erweiterung'
+      connection_default_option: Standardverbindung
       connection_label: Verbindung
       daily_tokens_label: 'Tokens pro Tag'
       enabled_label: 'KI für {feature} verwenden'
       extension_text: 'Von {extension}.'
       heading: Funktionen
+      max_tokens_invalid_message: 'Die längste Antwort ist eine ganze Zahl von Tokens größer als Null oder leer, wenn es sich um die eigene der Erweiterung handelt.'
+      max_tokens_label: 'Längste Antwort (Token)'
       model_label: Modell
+      model_placeholder: 'Standard der Verbindung'
       temperature_label: Temperatur
     limits:
+      guest_daily_label: 'Token pro Tag für alle Gäste'
+      guests_unlimited_text: 'Gäste können eine KI-Funktion nutzen und unterliegen keinem Tageslimit: Jeder Besucher könnte die Token des Forums unbegrenzt ausgeben. Lege das Tageslimit für Gäste auf der Registerkarte „Nutzung“ fest.'
       heading: Begrenzungen
       member_daily_label: 'Token pro Mitglied pro Tag'
     models:
@@ -63,9 +106,14 @@ flarum-ai:
     server:
       heading: Server
       help: 'Was KI-Funktionen von dem Server benötigen, auf dem dieses Forum läuft.'
+      queue_text: 'Funktionen, die im Hintergrund ausgeführt werden, laufen in der {driver}-Warteschlange.'
       scheduler_label: 'Tägliche Prüfungen'
     streaming:
       again_button: 'Erneut prüfen'
+      failed_text: 'Die Prüfung konnte nicht durchgeführt werden. Bitte versuche es erneut.'
+      label: 'Gestreamte Antworten'
+      streams_text: 'Antworten werden sofort nach dem Verfassen an den Browser gesendet.'
+      unknown_text: 'Die Prüfung konnte nicht feststellen, ob Antworten zurückgehalten werden.'
     tabs:
       connections: Verbindungen
       features: Funktionen
@@ -77,6 +125,7 @@ flarum-ai:
         credits_text: 'Laut dem Anbieter ist das Guthaben auf dem Konto aufgebraucht.'
         failed_text: 'Der Testaufruf ist fehlgeschlagen.'
         lost_text: 'Die Verbindung zum Forum ging verloren bevor der Test abgeschlossen wurde.'
+        unreachable_text: 'Der Anbieter konnte nicht erreicht werden. Überprüfe die API-URL und stelle sicher, dass dieser Server sie erreichen kann.'
       ms_text: '{ms} ms'
       provider_status_text: 'Der Anbieter hat geantwortet {status}: {message}'
       provider_text: 'Der Anbieter hat mitgeteilt: {message}'
@@ -89,6 +138,7 @@ flarum-ai:
       by_feature_heading: 'Nach Funktion'
       calls_column: Aufrufe
       days_heading: 'Letzte 30 Tage'
+      empty_text: 'In diesem Monat gab es noch keine KI-Aufrufe.'
       heading: 'Nutzung im {month}'
       name_column: Name
       retry_button: 'Erneut versuchen'

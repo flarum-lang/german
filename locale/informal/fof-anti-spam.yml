@@ -17,6 +17,7 @@ fof-anti-spam:
     blocked_registrations:
       attempted-at: 'Versucht am'
       button: 'Blockierte Registrierungen'
+      delete_confirmation: 'Diesen Eintrag einer gesperrten Registrierung löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.'
       delete_entry: 'Eintrag löschen'
       email: E-Mail-Adresse
       evidence:
@@ -89,7 +90,12 @@ fof-anti-spam:
         advanced_block_patterns_label: 'Erweiterte Muster (Regex)'
         advanced_patterns_heading: 'Erweiterte Blockiermuster'
         ai_heading: KI-Prüfung
+        ai_hold_help: "Ein neuer Beitrag, dessen Bewertung durch die KI den Spam-Schwellenwert erreichen könnte, bleibt zunächst verborgen und wird für Moderatoren als „zur Überprüfung“ markiert, bis die KI ihn bewertet hat: Wird er als kein Spam eingestuft, wird er veröffentlicht; ist er Spam, wird er zur Freigabe zurückgehalten. Ohne diese Vorgehensweise wird ein solcher Beitrag sofort veröffentlicht und anschließend verborgen, falls die KI ihn als Spam einstuft – nachdem die entsprechenden Benachrichtigungen bereits versendet wurden. Ein Beitrag, den die KI nicht innerhalb von 10 Minuten bewertet hat, wird veröffentlicht; hierfür muss der Scheduler laufen.\n"
+        ai_hold_label: 'Beiträge zurückhalten, die die KI verbergen könnte, bis sie sie bewertet hat'
         ai_introduction: "Ein KI-Modell kann beurteilen, was in den Beiträgen, Diskussionstiteln und Profilfeldern der überwachten Konten steht, und erhöht den Spam-Wert, wenn es etwas als Spam einstuft. Es senkt den Wert niemals und wird nur dann hinzugezogen, wenn seine Bewertung Auswirkungen auf den weiteren Ablauf haben könnte. Private Diskussionen, Benutzernamen und alles, was bei der Anmeldung eingegeben wird, werden niemals übermittelt. Ein Beitrag wird bewertet, sobald er gespeichert wird: mithilfe eines Queue-Workers im Hintergrund; andernfalls am Ende der Anfrage, die dann auf das Modell wartet. Wenn ein Aufruf fehlschlägt oder ein Limit ausgeschöpft ist, entscheiden die anderen Prüfungen allein. Aktiviere die Funktion und wähle das Modell auf der <a>KI-Seite</a> aus. Lege dort auch ein tägliches Token-Limit fest: Ein Konto kann höchstens 20 Aufrufe pro Stunde verursachen, aber viele neue Konten können eine große Anzahl verursachen.\n"
+        ai_score_help: "Bei den Standardschwellenwerten sorgt der Wert 30 dafür, dass die KI einen Beitrag zwar für einen Moderator markieren, ihn aber nicht ausblenden kann. Ab dem Spam-Schwellenwert kann die KI einen Beitrag allein zur Freigabe zurückhalten oder ein Profilfeld ablehnen. Unterhalb dieses Schwellenwerts wird ein Profilfeld nur dann abgelehnt, wenn andere Prüfungen zusammen einen Wert ergeben, der den Spam-Schwellenwert erreicht. Bei 0 wird nichts gesendet.\n"
+        ai_score_label: 'Punktzahl, wenn die KI den Text als Spam einstuft (0–100)'
+        ai_summary: "In den letzten 30 Tagen: Die KI hat {judged, plural, one {# Beitrag} other {# Beiträge}} geprüft und {caught} entdeckt, die bei den anderen Prüfungen übersehen wurden. Moderatoren haben davon {confirmed} bestätigt und {overturned} aufgehoben. Mitglieder haben {missed, plural, one {# Beitrag} other {# Beiträge}} als Spam gemeldet, die die KI als unbedenklich eingestuft hatte.\n"
         allowed_domains_help: 'URLs aus diesen Domänen werden nicht markiert. Gib pro Zeile eine Domäne ein. Die Domäne deines Forums wird automatisch auf die Zulassungsliste gesetzt.'
         allowed_domains_label: 'Erlaubte Domänen'
         allowlist_heading: Domänen-Zulassungsliste
@@ -151,15 +157,15 @@ fof-anti-spam:
         thresholds_heading: 'Schwellenwerte für die Spam-Bewertung'
         user_targeting_heading: Zielgruppenmonitoring
       default-actions:
-        delete_discussions_help: 'Dadurch werden alle von diesem Benutzer gestarteten Diskussionen dauerhaft gelöscht. Wenn diese Option deaktiviert ist, werden Diskussionen stattdessen nur vorübergehend gelöscht.'
+        delete_discussions_help: 'Dadurch werden alle von diesem Benutzer gestarteten Diskussionen dauerhaft gelöscht, die der Moderator löschen darf. Wenn deaktiviert, werden Diskussionen stattdessen nur vorübergehend gelöscht, wie auch solche, für die der Moderator keine Löschberechtigung besitzt.'
         delete_discussions_label: 'Diskussionen löschen'
-        delete_posts_help: 'Hierdurch werden alle Beiträge dieses Benutzers dauerhaft gelöscht. Wenn diese Option deaktiviert ist, werden Beiträge stattdessen „weich“ gelöscht.'
+        delete_posts_help: 'Hierdurch werden alle Beiträge dieses Benutzers dauerhaft gelöscht, die der Moderator löschen darf. Wenn deaktiviert, werden Beiträge stattdessen „weich“ gelöscht, wie auch solche, für die der Moderator keine Löschberechtigung besitzt.'
         delete_posts_label: 'Beiträge löschen'
         delete_user_help: 'Dadurch wird der Benutzer endgültig gelöscht. Wenn deaktiviert, wird der Benutzer stattdessen gesperrt.'
         delete_user_label: 'Benutzer löschen'
         heading: Standard-Moderationsmaßnahmen
-        introduction: 'Wenn ein Benutzer als Spammer markiert wird, können Moderatoren aus verschiedenen Aktionen auswählen, wie sie mit dem jeweiligen Anwendungsfall umgehen möchten. Mit diesen Einstellungen kannst du die Aktionen, die du normalerweise durchführst, vorab festlegen, um den Prozess zu beschleunigen, aber auch Variationen nach Bedarf zulassen.'
-        move_discussions_to_tags_help: 'Dadurch werden alle Diskussionen, die von diesem Benutzer begonnen wurden, in die von dir angegebenen Tags verschoben. Lösche die Tag-Auswahl, um Diskussionen in ihren ursprünglichen Tags zu belassen. Hat keinen Effekt, wenn die Option „Diskussionen löschen“ aktiviert ist.'
+        introduction: 'Wenn ein Benutzer als Spammer markiert wird, können Moderatoren aus verschiedenen Aktionen auswählen, wie sie mit dem jeweiligen Anwendungsfall umgehen möchten. Mit diesen Einstellungen kannst du die Aktionen, die du normalerweise durchführst, vorab festlegen, um den Prozess zu beschleunigen, aber auch Variationen nach Bedarf zulassen. Einem Moderator werden nur die Löschaktionen angeboten, die seine eigenen Berechtigungen zulassen, und für einen Moderator ohne diese Berechtigung wird keine Standard-Löschoption angewendet.'
+        move_discussions_to_tags_help: 'Dadurch werden alle Diskussionen, die von diesem Benutzer begonnen wurden, in die von dir angegebenen Tags verschoben. Lösche die Tag-Auswahl, um Diskussionen in ihren ursprünglichen Tags zu belassen. Gelöschte Diskussionen werden nicht verschoben.'
         move_discussions_to_tags_label: 'Diskussionen in Tags verschieben'
       sign_ups:
         heading: Registrierungschecks
@@ -214,10 +220,14 @@ fof-anti-spam:
         thresholds_heading: 'Wann blockiert wird'
         username_label: Benutzernamen-Spam-Prüfung
     statistics:
+      ai_judged_clean: '({count} von der KI als unbedenklich eingestuft)'
       awaiting_review: 'Markiert zur Überprüfung ausstehend'
       caught_by_ai: 'Durch KI: {count}'
+      caught_by_members: 'Von Mitgliedern als Spam gemeldet: {count}'
+      caught_by_rules: 'Durch Inhaltsfilter-Regeln: {count}'
       failed: 'Spam-Statistiken konnten nicht geladen werden.'
       heading: Spamabwehr
+      overturned: '({count} von Moderatoren aufgehoben)'
       posts_caught: 'Erwischte Beiträge diese Woche'
       posts_flagged: 'Beiträge als Spam markiert'
       registrations_blocked: 'Registrierungen blockiert'
@@ -243,14 +253,15 @@ fof-anti-spam:
       stopforumspam:
         blocked: 'Details deiner Registrierung wurden ein einer Datenbank zur Spamvermeidung gefunden, daher haben wir deine Registrierung abgelehnt.'
     post:
+      ai_check_text: 'Wird von einer KI geprüft: Der Beitrag wird automatisch veröffentlicht, sofern er nicht als Spam eingestuft wird'
       flagged_as_spam_text: 'Automatische Spam-Erkennung – Bewertung {score}'
       held_email_domain_text: 'Bis zur Freigabe zurückgehalten: Neues Konto mit einer E-Mail-Adresse unter {domain}'
     sign_up:
       trap_label: 'Dieses Feld leer lassen'
     spammer_modal:
-      hard_delete_discussions_help: 'Dadurch werden alle von diesem Benutzer gestarteten Diskussionen dauerhaft gelöscht. Wenn diese Option deaktiviert ist, werden Diskussionen stattdessen nur verborgen.'
+      hard_delete_discussions_help: 'Dadurch werden alle von diesem Benutzer gestarteten Diskussionen dauerhaft gelöscht, die du löschen darfst. Wenn deaktiviert, werden Diskussionen stattdessen nur verborgen, wie auch solche, für die du keine Löschberechtigung besitzt.'
       hard_delete_discussions_label: 'Diskussionen löschen'
-      hard_delete_posts_help: 'Dadurch werden alle von diesem Benutzer gestarteten Beiträge (Kommentare, Antworten, u.Ä.) dauerhaft gelöscht. Wenn diese Option deaktiviert ist, werden Beiträge stattdessen nur verborgen.'
+      hard_delete_posts_help: 'Dadurch werden alle von diesem Benutzer gestarteten Beiträge (Kommentare, Antworten, u.Ä.) dauerhaft gelöscht, die du löschen darfst. Wenn deaktiviert, werden Beiträge stattdessen nur verborgen, wie auch solche, für die du keine Löschberechtigung besitzt.'
       hard_delete_posts_label: 'Beiträge löschen'
       hard_delete_user_help: 'Dadurch wird dieser Benutzer dauerhaft gelöscht. Wenn diese Option deaktiviert ist, wird der Benutzer stattdessen nur eingeschränkt.'
       hard_delete_user_label: 'Benutzer löschen'
