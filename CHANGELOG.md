@@ -17,7 +17,7 @@ CHANGELOG
 * [`flarum/ai`](https://github.com/flarum/ai) (62 added, 38% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 added, 91% complete)
 * [`fof/bookmarks`](https://github.com/FriendsOfFlarum/bookmarks) (14 added, 4 changed, 100% complete)
-* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (18 added, 4 changed, 94% complete)
+* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (24 added, 6 changed, 96% complete)
 
 
 All changes: [2.0.38...2.0.39](https://github.com/flarum-lang/german/compare/2.0.38...2.0.39).
