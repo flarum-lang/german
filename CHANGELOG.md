@@ -15,7 +15,7 @@ CHANGELOG
 
 * [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (2 added, 2 changed, 91% complete)
 * [`flarum/ai`](https://github.com/flarum/ai) (70 added, 41% complete)
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (24 added, 6 changed, 94% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (26 added, 6 changed, 95% complete)
 * [`fof/bookmarks`](https://github.com/FriendsOfFlarum/bookmarks) (14 added, 4 changed, 100% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (30 added, 100% complete)
 * [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (34 added, 8 changed, 100% complete)
