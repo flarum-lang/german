@@ -89,6 +89,7 @@ fof-anti-spam:
         advanced_block_patterns_label: 'Erweiterte Muster (Regex)'
         advanced_patterns_heading: 'Erweiterte Blockiermuster'
         ai_heading: KI-Prüfung
+        ai_introduction: "Ein KI-Modell kann beurteilen, was in den Beiträgen, Diskussionstiteln und Profilfeldern der überwachten Konten steht, und erhöht den Spam-Wert, wenn es etwas als Spam einstuft. Es senkt den Wert niemals und wird nur dann hinzugezogen, wenn seine Bewertung Auswirkungen auf den weiteren Ablauf haben könnte. Private Diskussionen, Benutzernamen und alles, was bei der Anmeldung eingegeben wird, werden niemals übermittelt. Ein Beitrag wird bewertet, sobald er gespeichert wird: mithilfe eines Queue-Workers im Hintergrund; andernfalls am Ende der Anfrage, die dann auf das Modell wartet. Wenn ein Aufruf fehlschlägt oder ein Limit ausgeschöpft ist, entscheiden die anderen Prüfungen allein. Aktiviere die Funktion und wähle das Modell auf der <a>KI-Seite</a> aus. Lege dort auch ein tägliches Token-Limit fest: Ein Konto kann höchstens 20 Aufrufe pro Stunde verursachen, aber viele neue Konten können eine große Anzahl verursachen.\n"
         allowed_domains_help: 'URLs aus diesen Domänen werden nicht markiert. Gib pro Zeile eine Domäne ein. Die Domäne deines Forums wird automatisch auf die Zulassungsliste gesetzt.'
         allowed_domains_label: 'Erlaubte Domänen'
         allowlist_heading: Domänen-Zulassungsliste
