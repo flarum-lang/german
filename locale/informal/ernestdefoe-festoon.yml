@@ -18,6 +18,8 @@ ernestdefoe-festoon:
       garland_label: 'Girlande in der Kopfzeile'
       hat_label: Hut
       intensity_label: Intensität
+      intensity_normal: Normal
+      intensity_strong: Stark
       motion_drift: 'Von Seite zu Seite schaukeln'
       motion_float: 'Auf und ab schweben'
       motion_help: 'Wie sich dein Emoji oder SVG-Bild neben dem Namen des Forums, auf dem Willkommensbanner und in den Widgets bewegt. Es bleibt unbewegt, wenn Mitglieder ihr Gerät so einstellen, dass keine Bewegungen angezeigt werden und wenn die Option „Effekte“ deaktiviert ist.'
@@ -36,6 +38,7 @@ ernestdefoe-festoon:
       pin_missing: 'Diskussion #{id} (gelöscht oder ausgeblendet)'
       pin_placeholder: 'Diskussionen nach Titel suchen'
       pin_remove: Entfernen
+      preview_label: Vorschau
       primary_label: Hauptfarbe
       priority_help: 'Wenn zwei Looks dasselbe Datum haben, gewinnt die höhere Zahl. Feiertage zählen 20, Jahreszeiten 10 und selbst erstellte 30.'
       priority_label: Priorität
