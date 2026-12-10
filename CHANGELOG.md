@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.40 (XXXX-XX-XX)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (2 added, 2 changed, 92% complete)
+
+
+All changes: [2.0.39...2.0.40](https://github.com/flarum-lang/german/compare/2.0.39...2.0.40).
+
+
 2.0.39 (2026-12-09)
 -------------------
 
