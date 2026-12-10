@@ -17,13 +17,14 @@ ernestdefoe-festoon:
       from_label: Beginnt
       garland_label: 'Girlande in der Kopfzeile'
       hat_label: Hut
+      motion_drift: 'Von Seite zu Seite schaukeln'
       motion_float: 'Auf und ab schweben'
       motion_help: 'Wie sich dein Emoji oder SVG-Bild neben dem Namen des Forums, auf dem Willkommensbanner und in den Widgets bewegt. Es bleibt unbewegt, wenn Mitglieder ihr Gerät so einstellen, dass keine Bewegungen angezeigt werden und wenn die Option „Effekte“ deaktiviert ist.'
       motion_label: Animation
       motion_none: Keine
       motion_pulse: Pulsieren
       motion_spin: 'Langsam drehen'
-      motion_sway: Schaukeln
+      motion_sway: 'Sanftes Rotieren'
       motion_twinkle: Funkeln
       name_label: Name
       name_required: 'Gib dem Feiertag einen Namen.'
