@@ -5,6 +5,12 @@ CHANGELOG
 2.0.40 (XXXX-XX-XX)
 -------------------
 
+**Added support for new extensions**:
+
+* [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) (100% complete)
+* [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) (13% complete)
+
+
 **Updated translations for extensions**:
 
 * [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (10 added, 2 changed, 94% complete)
