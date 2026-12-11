@@ -22,9 +22,12 @@ ernestdefoe-encore:
       resume: Fortsetzen
     log:
       load_more: 'Mehr laden'
+      status_failed: Fehlgeschlagen
     nav:
       schedules: 'Geplante Diskussionen'
     page:
       title: 'Geplante Diskussionen'
     repeat:
       daily: 'Jeden Tag'
+      monthly: 'Jeden Monat'
+      weekly: 'Jede Woche'
