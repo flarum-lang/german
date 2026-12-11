@@ -8,7 +8,8 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (10 added, 2 changed, 94% complete)
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (4 added, 99% complete)
+* [`flarum/ai`](https://github.com/flarum/ai) (4 added, 69% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (4 added, 4 changed, 99% complete)
 
 
 All changes: [2.0.39...2.0.40](https://github.com/flarum-lang/german/compare/2.0.39...2.0.40).
