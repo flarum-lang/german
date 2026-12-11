@@ -8,7 +8,7 @@ CHANGELOG
 **Added support for new extensions**:
 
 * [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) (100% complete)
-* [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) (13% complete)
+* [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) (15% complete)
 
 
 **Updated translations for extensions**:
