@@ -16,6 +16,7 @@ flarum-ai:
       empty_text: 'Noch keine Verbindungen. Wähle den Anbieter aus, mit dem das Forum verbunden werden soll:'
       feature_connection_invalid_message: 'Die für „{name}“ ausgewählte Verbindung existiert nicht mehr. Wähle eine andere aus.'
       features_invalid_message: 'Die Funktionseinstellungen konnten nicht gelesen werden. Lade die Seite neu und versuche es erneut.'
+      guardrail_invalid_message: 'Die Guardrail für „{name}“ ist eine Guardrail-ID oder ARN sowie eine Versionsnummer oder DRAFT.'
       guardrail_text: 'Guardrail {guardrail}, Version {version}'
       heading: Verbindungen
       help: 'Jede Verbindung besteht aus einem KI-Anbieter und dem API-Schlüssel, über den dieser erreichbar ist. Einmal gespeicherte API-Schlüssel werden nicht erneut angezeigt. Teste eine Verbindung, um zu überprüfen, ob sie antwortet.'
@@ -35,6 +36,7 @@ flarum-ai:
       region_invalid_message: '„{name}“ benötigt eine AWS-Region wie etwa „eu-central-1“.'
       region_required_message: '„{name}“ benötigt eine AWS-Region.'
       remove_button: '=> core.ref.remove'
+      temperature_invalid_message: 'Die Temperatur für „{name}“ ist eine Zahl zwischen 0 und 2 oder leer, wenn es sich um die eigene der Erweiterung handelt.'
       test_button: Testen
       test_unsaved_text: 'Speichere deine Änderungen, um diese Verbindung hier zu testen, oder teste sie vor dem Speichern über die Schaltfläche „Bearbeiten“.'
       tokens_invalid_message: 'Token-Grenzwerte sind ganze Zahlen größer als Null oder leer, wenn kein Grenzwert festgelegt sein soll.'
