@@ -8,14 +8,17 @@ CHANGELOG
 **Added support for new extensions**:
 
 * [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) (42% complete)
-* [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) (15% complete)
+* [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) (21% complete)
 
 
 **Updated translations for extensions**:
 
 * [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (10 added, 2 changed, 94% complete)
 * [`flarum/ai`](https://github.com/flarum/ai) (4 added, 69% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (50 added, 85% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (4 added, 4 changed, 99% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (12 added, 100% complete)
+* [`ianm/syndication`](https://github.com/imorland/syndication) (2 changed, 100% complete)
 
 
 All changes: [2.0.39...2.0.40](https://github.com/flarum-lang/german/compare/2.0.39...2.0.40).
