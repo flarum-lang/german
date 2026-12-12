@@ -15,17 +15,24 @@ ernestdefoe-encore:
       timezone_help: 'Die Zeitzone, in der die neuen Zeitpläne gelten, z. B. Europe/Berlin. Leer: je nach Moderator.'
   forum:
     card:
+      count: 'Beiträge bisher'
       delete: Löschen
       edit: Bearbeiten
       next: 'Nächster Beitrag'
+      no_author: 'Dieses Konto wurde gelöscht'
       paused: Pausiert
+      posted: 'Die Diskussion wurde veröffentlicht.'
       resume: Fortsetzen
     log:
+      heading: Ausführungsprotokoll
       load_more: 'Mehr laden'
       status_failed: Fehlgeschlagen
     nav:
       schedules: 'Geplante Diskussionen'
     page:
+      empty: 'Noch keine Zeitpläne.'
+      intro: 'Jeder Zeitplan löst zum angegebenen Zeitpunkt eine neue Diskussion aus, und zwar über das von dir ausgewählte Konto. Die Zeiten sind in der Zeitzone des jeweiligen Zeitplans angegeben.'
+      new_button: 'Neuer Zeitplan'
       title: 'Geplante Diskussionen'
     repeat:
       daily: 'Jeden Tag'

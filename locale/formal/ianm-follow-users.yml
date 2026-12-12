@@ -24,6 +24,9 @@ ianm-follow-users:
       view_followed_users_label: 'Anzeigen, welchen Benutzern ein Mitglied folgt'
     settings:
       button-on-profile-label: 'Schaltfläche „Folgen“ direkt in der Kopfzeile des Benutzerprofils anzeigen'
+      quick-follow-help: 'Ist diese Option aktiviert, folgt der Nutzer einer Person, auf die er noch nicht abonniert ist, sofort auf dieser Stufe, wenn er auf „Folgen“ klickt, ohne dass er dazu aufgefordert wird. Die Stufe kann anschließend geändert werden.'
+      quick-follow-label: 'Schnelles Folgen'
+      quick-follow-off: 'Aus (nachfragen, wie gefolgt werden soll)'
       stats-on-profile-label: 'Zahlen für Follower und Gefolgte Benutzer auf Nutzerprofilen anzeigen'
   email:
     new_discussion_by_user:
@@ -76,6 +79,10 @@ ianm-follow-users:
     profile_page:
       no_followers: 'Es sieht so aus, als hätten Sie noch keine Follower.'
       no_following: 'Anscheinend folgen Sie niemandem.'
+    quick_follow:
+      change_button: '=> ianm-follow-users.lib.change_follow_type'
+      followed_follow_message: 'Du folgst nun den neuen Diskussionen von {username}.'
+      followed_lurk_message: 'Du folgst nun allen Aktivitäten von {username}.'
     settings:
       block_follow: 'Verhindern, dass Benutzer mir folgen'
       notify_new_discussion_label: 'Jemand, dem ich folge, beginnt eine Diskussion'

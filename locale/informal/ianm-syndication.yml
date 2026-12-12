@@ -10,7 +10,7 @@ ianm-syndication:
         help: 'Symbole in Alle Diskussionen, Tags und Diskussionen für einfachen Zugriff auf die Feeds anzeigen.'
         label: 'Atom / RSS Feed-Links im Forum anzeigen'
       forum-link-format:
-        help: 'Wähle aus, welches Format (Atom oder RSS) für die im Forum angezeigten Links verwendet werden soll.'
+        help: 'Das Format (Atom oder RSS) der Feeds, die in Browsern und Feed-Readern angezeigt werden, sowie der Feed-Symbole, wenn diese eingeblendet werden.'
         label: Forumfeed-Format
       full-text:
         help: 'Wenn deaktiviert, enthalten Feeds nur Auszüge aus Beiträgen, und Benutzer müssen das Forum aufrufen, um den vollständigen Beitrag zu lesen. Ich würde empfehlen, diese Option aktiviert zu lassen, um die Personen zu berücksichtigen, die das Forum über einen RSS-Aggregator verfolgen – falls vorhanden.'
