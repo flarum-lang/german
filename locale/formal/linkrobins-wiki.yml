@@ -4,6 +4,13 @@
 
 linkrobins-wiki:
   admin:
+    article_page:
+      comments_enabled_help: 'Wenn diese Funktion deaktiviert ist, haben Artikel keinen Kommentarbereich, niemand kann Kommentare lesen oder verfassen, und die Berechtigung zum Kommentieren ist ausgeblendet. Vorhandene Kommentare bleiben erhalten und werden wieder angezeigt, sobald Sie diese Funktion wieder aktivieren. Laden Sie die Admin-Seite nach dem Speichern neu, um die Berechtigungsliste zu aktualisieren.'
+      comments_enabled_label: 'Kommentare zu Artikeln zulassen'
+      heading: Artikelseite
+      intro: 'Was im oberen Bereich eines Artikels angezeigt wird und ob Leser Kommentare hinterlassen können.'
+      show_byline_help: 'Wenn diese Option aktiviert ist, wird in der Kopfzeile unter dem Titel angezeigt, wer den Artikel verfasst hat, sowie ein Symbol, das angibt, wer ihn zuletzt bearbeitet hat und wann. Wenn diese Option deaktiviert ist, wird nur die Kategorie angezeigt.'
+      show_byline_label: 'Autor und Datum der letzten Bearbeitung bei Artikeln anzeigen'
     categories:
       column_articles: Artikel
       column_name: Name
@@ -94,9 +101,13 @@ linkrobins-wiki:
       enabled_help: 'Wenn aktiviert, wird bei jedem Artikel in einem feststehenden Seitenbalken ein Inhaltsverzeichnis angezeigt, das aus den Überschriften der Ebenen #, ## und ### zusammengestellt wird. Es bleibt sichtbar, während der Leser scrollt.'
       enabled_label: 'Inhaltsverzeichnis neben Artikeln anzeigen'
       heading: Inhaltsverzeichnis
-      intro: 'Zeige in jedem Artikel ein automatisches Inhaltsverzeichnis an, das aus den Überschriften des Artikels erstellt wird.'
+      intro: 'Zeige bei jedem Artikel ein automatisches Inhaltsverzeichnis an, das aus den Überschriften des Artikels erstellt wird.'
       min_headings_help: 'Das Inhaltsverzeichnis wird nur angezeigt, wenn ein Artikel mindestens diese Anzahl an Überschriften enthält.'
       min_headings_label: 'Minimalanzahl an Überschriften'
+      position_help: 'Rechts: neben dem Artikel. Links: in der Seitenleiste auf dem Desktop.'
+      position_label: Position
+      position_left: Links
+      position_right: 'Rechts (Standard)'
   api:
     article_not_found: 'Artikel nicht gefunden.'
     article_required: 'Ein Artikel ist erforderlich.'
