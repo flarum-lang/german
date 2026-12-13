@@ -19,6 +19,7 @@ CHANGELOG
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (4 added, 4 changed, 99% complete)
 * [`ianm/follow-users`](https://github.com/imorland/follow-users) (12 added, 100% complete)
 * [`ianm/syndication`](https://github.com/imorland/syndication) (2 changed, 100% complete)
+* [`linkrobins/wiki`](https://github.com/linkrobins/flarum-wiki) (20 added, 2 changed, 100% complete)
 
 
 All changes: [2.0.39...2.0.40](https://github.com/flarum-lang/german/compare/2.0.39...2.0.40).
