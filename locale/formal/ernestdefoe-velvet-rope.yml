@@ -5,6 +5,8 @@
 ernestdefoe-velvet-rope:
   lib:
     prompt:
+      confirm_title: 'Bestätige deine E-Mail, um den Rest zu lesen'
+      confirm_title_short: 'Bestätige deine E-Mail, um diese Antwort zu lesen'
       guest_text: 'Registriere dich kostenlos, um alle Antworten zu lesen, Bilder und Dateien anzusehen und an der Diskussion teilzunehmen.'
       guest_title: 'Melde dich an, um die gesamte Diskussion zu lesen'
       guest_title_short: 'Registrieren, um diese Antwort zu lesen'
