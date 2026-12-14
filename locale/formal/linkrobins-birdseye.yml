@@ -53,6 +53,8 @@ linkrobins-birdseye:
       analytics_button: Analyse
   lib:
     dashboard:
+      all_pages: 'Alle gespeicherten Seiten'
+      apply: anwenden
       avg_visit: 'Durchschn. Besuche'
       bounce_rate: Absprungrate
       by_month: Monate
@@ -81,31 +83,51 @@ linkrobins-birdseye:
       country_lookup_relative: 'Die Länderdatenbankdatei kann nicht verwendet werden: In den Einstellungen muss der vollständige Pfad auf diesem Server angegeben werden, beginnend mit einem Schrägstrich, z. B. /home/you/geoip/GeoLite2-Country.mmdb. Ein relativer Pfad oder eine Webadresse funktionieren nicht.'
       country_lookup_unconfigured: 'Es werden keine Besucherländer erfasst, daher bleibt diese Karte leer. Birdseye liest das Land eines Besuchers aus einem vertrauenswürdigen Proxy-Header wie „CF-IPCountry“ aus oder, falls dies nicht möglich ist, aus einer lokalen Länderdatenbank. In diesem Forum hat keines von beiden. Aktiviere in den Birdseye-Einstellungen die Option „Länderdatenbank automatisch herunterladen“ und lege eine Länderdatenbankdatei fest oder verweise den vertrauenswürdigen Länder-Header auf den Wert, den dein Proxy übermittelt.'
       country_lookup_unreadable: 'Die Länderdatenbankdatei kann nicht verwendet werden: Die Datei ist zwar vorhanden, PHP hat jedoch keine Lesezugriffsrechte darauf. Mache die Datei für den Benutzer lesbar, unter dem dein Forum läuft (die Berechtigungen 644 funktionieren in der Regel).'
+      daily_metric: 'Tägliche Daten'
+      date_range: Datumsbereich
       devices: Geräte
       direct: 'Direkt / unbekannt'
       export: 'Als CSV exportieren'
       export_all: 'CSV exportieren'
+      from: 'Von (UTC)'
       history: Verlauf
+      invalid_dates: 'Wählen Sie bis zu 366 Tage aus, die gestern oder früher (UTC) endeten.'
+      load_failed: 'Dieser Datumsbereich konnte nicht geladen werden.'
       map_collapse: 'Vollbild verlassen'
       map_expand: Vollbild
+      matching_pages: 'Passende Seiten'
       members_word: Mitglieder
       new_members: 'Neue Mitglieder'
+      next: Weiter
       no_data: 'Noch keine Daten.'
       no_visitors: 'Keine Besucher'
       other: Andere
+      page_coverage: 'In die Zählung fließen nur Tage ein, an denen ein Pfad zu den 20 meistbesuchten Seiten gehörte.'
+      pages_csv: 'Alle URLs als CSV-Datei'
       pageviews: Seitenaufrufe
+      pageviews_per_day: 'Seitenaufrufe pro Tag'
       posts: Beiträge
+      posts_per_day: 'Beiträge pro Tag'
+      previous: Zurück
+      range_12m: 'Die letzten 12 Monate'
       range_30d: '30 Tage'
+      range_6m: 'Die letzten 6 Monate'
       range_7d: '7 Tage'
+      range_custom: 'Benutzerdefinierte Datumsangabe'
+      range_previous: Vormonat
+      retry: 'Erneut versuchen'
+      search_pages: 'Gespeicherte URLs suchen'
       searches: Suchbegriffe
       searches_word: Suchbegriffe
       signups: Registrierungen
+      signups_per_day: 'Registrierungen pro Tag'
       so_far: bisher
       sources: Quellen
       sync_behind_failing: 'Statistiken wurden seit dem {date} nicht mehr aktualisiert, aber der Flarum-Scheduler läuft. Überprüfe den Speicher und die Protokolle auf einen Birdseye-Fehler.'
       sync_behind_no_scheduler: 'Statistiken wurden seit dem {date} nicht mehr aktualisiert: Der Flarum-Scheduler läuft nicht. <a>Scheduler einrichten</a>'
       tags: 'Beliebteste Tags'
       title: Analyse
+      to: 'Zu (UTC)'
       today: 'Bis jetzt heute'
       today_note: 'live - wird am Ende des Tages endgültig'
       top_discussions: 'Beliebteste Diskussionen'
