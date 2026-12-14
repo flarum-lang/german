@@ -18,6 +18,8 @@ ramon-guest-cta:
       position_end: 'Am Ende der Diskussion'
       position_help: 'Füge das Beitrittsbanner zwischen dieser Beitragsnummer und dem nächsten ein.'
       position_label: 'Position der Beitrittsaufforderung (nach dem wievielten Beitrag)'
+      show_hero_cta_help: 'Fügt die Schaltflächen unter der Begrüßungsnachricht des Forums auf der Startseite hinzu. Dies ist besonders auf Smartphones nützlich, wo die Schaltflächen „Anmelden“ und „Registrieren“ in der Kopfzeile nicht sichtbar sind.'
+      show_hero_cta_label: 'Die Schaltflächen „Anmelden“ und „Registrieren“ am Ende des Begrüßungsbanners für Gäste anzeigen'
       show_post_cta_help: 'Zeige zwischen den Beiträgen einer Diskussion eine Karte mit den Optionen „Anmelden“ und „Registrieren“ an, die nur für Gäste sichtbar ist. Wähle über die Positionseinstellung aus, nach wie vielen Beiträgen sie angezeigt werden soll.'
       show_post_cta_label: 'Aufforderung zum Beitritt nach einer bestimmten Anzahl gelesener Beiträge für Gäste anzeigen'
   forum:
