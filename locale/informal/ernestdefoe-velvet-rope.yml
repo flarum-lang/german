@@ -3,7 +3,17 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-velvet-rope:
+  forum:
+    meter:
+      last_day: 'Dies ist deine letzte verbleibende Diskussion des heutigen Tages.'
+      last_month: 'Dies ist deine letzte verbleibende Diskussion diesen Monat.'
+      last_week: 'Dies ist deine letzte verbleibende Diskussion diese Woche.'
   lib:
+    lock:
+      confirm:
+        embed: 'Bestätige deine E-Mail, um dies anzusehen'
+        file: 'Bestätige deine E-Mail, um diese Datei herunterzuladen'
+        image: 'Bestätige deine E-Mail, um dieses Bild zu sehen'
     prompt:
       confirm_title: 'Bestätige deine E-Mail, um den Rest zu lesen'
       confirm_title_short: 'Bestätige deine E-Mail, um diese Antwort zu lesen'
@@ -15,4 +25,5 @@ ernestdefoe-velvet-rope:
       meter_title_month: '{count, plural, one {Du hast deine kostenlose Diskussion für diesen Monat gelesen} other {Du hast deine # kostenlosen Diskussionen für diesen Monat gelesen}}'
       meter_title_short: 'Registrieren, um weiter zu lesen'
       meter_title_week: '{count, plural, one {Du hast deine kostenlose Diskussion für diese Woche gelesen} other {Du hast deine # kostenlosen Diskussionen für diese Woche gelesen}}'
+      resend: 'E-Mail erneut senden'
       sign_up: 'Kostenlos registrieren'
