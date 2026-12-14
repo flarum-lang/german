@@ -16,11 +16,12 @@ CHANGELOG
 * [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (10 added, 2 changed, 94% complete)
 * [`flarum/ai`](https://github.com/flarum/ai) (4 added, 69% complete)
 * [`flarum/messages`](https://github.com/flarum/messages) (50 added, 85% complete)
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (4 added, 4 changed, 99% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 added, 6 changed, 100% complete)
 * [`ianm/follow-users`](https://github.com/imorland/follow-users) (12 added, 100% complete)
 * [`ianm/syndication`](https://github.com/imorland/syndication) (2 changed, 100% complete)
 * [`linkrobins/birdseye`](https://github.com/linkrobins/birdseye) (44 added, 100% complete)
 * [`linkrobins/wiki`](https://github.com/linkrobins/flarum-wiki) (20 added, 2 changed, 100% complete)
+* [`ramon/guest-cta`](https://github.com/ram0ng1/guest-cta) (4 added, 100% complete)
 
 
 All changes: [2.0.39...2.0.40](https://github.com/flarum-lang/german/compare/2.0.39...2.0.40).
