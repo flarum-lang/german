@@ -7,8 +7,10 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (42 added, 98% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (80 added, 77% complete)
 * [`flarum/mcp`](https://github.com/flarum/mcp) (14 added, 82% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (4 added, 83% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (2 added, 100% complete)
 * [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (6 added, 79% complete)
 
