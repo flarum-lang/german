@@ -77,6 +77,8 @@ flarum-oauth-provider:
     scope_unknown_message: 'Unbekannter Geltungsbereich: {scope}.'
     scopes_empty_message: 'Zulässige Bereiche dürfen keine leere Liste sein. Lasse das Feld leer, um alle Bereiche zuzulassen, oder widerrufe die Berechtigung des Clients, um einen Bereich zu sperren.'
   forum:
+    authorize_error:
+      title: 'Autorisierung fehlgeschlagen'
     connected_apps:
       connected: Verbunden
       empty: 'Du hast noch keine Anwendungen verbunden.'
@@ -93,6 +95,7 @@ flarum-oauth-provider:
       approve_button: Genehmigen
       deny_button: Abbrechen
       details_changed: 'Die Angaben zu dieser Anwendung haben sich geändert, während du sie überprüft hast. Bitte überprüfe sie, bevor du fortfährst.'
+      details_changed_to: 'Die Details dieser Anwendung haben sich geändert, während du sie überprüft hast. Du wirst nun zu {host} weitergeleitet – bitte überprüfe, ob dies korrekt ist, bevor du fortfährst.'
       from_host: 'von {host}'
       intro: 'Hallo {username}, {client} möchte auf dein Konto zugreifen.'
       redirect_host: 'Nach deiner Entscheidung wirst du zu {host} geschickt.'

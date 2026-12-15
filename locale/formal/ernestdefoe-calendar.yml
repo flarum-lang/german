@@ -10,12 +10,21 @@ ernestdefoe-bespoke:
     widget_pulse: Forum-Pulsschlag
 ernestdefoe-calendar:
   admin:
+    astrolabe_open: 'Einstellungen von Astrolabe öffnen'
     badges:
       category: Kalenderkategorie
       category_any: 'Jede Kategorie'
       category_help: 'Nur Veranstaltungen in dieser Kategorie zählen. Veranstaltungsteilnahmen zählen nur, wenn das Mitglied „Nehme teil“ ausgewählt hat und zwar nach Ende der Veranstaltung. Wiederkehrende Veranstaltungen zählen nur einmal.'
       events_attended: 'An Kalenderveranstaltungen teilgenommen'
       events_organized: 'Kalenderveranstaltungen organisiert'
+    calendar_buddhist: Buddhistisch
+    calendar_gregory: Gregorianisch
+    calendar_hebrew: Hebräisch
+    calendar_islamic_umalqura: 'Hidschri (Islamisch, Umm al-Qura)'
+    calendar_japanese: Japanisch
+    calendar_persian: 'Persisch (Solar Hidschri / Jalali)'
+    calendar_system: Kalendersystem
+    calendar_system_help: 'Der Kalender, der für die Monatsansicht, die einzelnen Termine und die Datumsauswahl verwendet wird. Die Termine werden unabhängig von deiner Auswahl immer auf dieselbe Weise gespeichert, und die .ics-Feeds sowie die Google-Kalender-Links bleiben im gregorianischen Kalenderformat, wie es Kalender-Apps erwarten. Wiederkehrende Termine wiederholen sich nach gregorianischen Tagen, Wochen, Monaten und Jahren.'
     categories: Veranstaltungskategorien
     categories_help: 'Mithilfe farbkodierter Kategorien können Mitglieder den Kalender filtern und jedem Termin einen farblichen Akzent verleihen. Pro Kategorie kannst du die RSVP-Schaltflächen umbenennen oder deaktivieren (beispielsweise für Veröffentlichungstermine). Änderungen werden zeilenweise gespeichert.'
     category_add: 'Kategorie hinzufügen'
@@ -53,6 +62,12 @@ ernestdefoe-calendar:
     location_off: 'Aus: Kein Feld für Ort'
     location_osm: 'Link auf OpenStreetMap'
     location_text: 'Einfacher Text, kein Kartenlink'
+    numerals: Ziffern
+    numerals_arab: 'Arabisch-Indisch (٠١٢٣٤٥٦٧٨٩)'
+    numerals_arabext: 'Persisch (۰۱۲۳۴۵۶۷۸۹)'
+    numerals_beng: 'Bengalisch (০১২৩৪৫৬৭৮৯)'
+    numerals_deva: 'Devanagari (०१२३४५६७८९)'
+    numerals_latn: 'Westlich (0123456789)'
     onthisday_exclude_tags: 'Diskussionen mit diesen Tags niemals in „An diesem Tag“ anzeigen'
     onthisday_exclude_tags_help: 'Nützlich für schreibgeschützte Tags, bei denen Mitglieder nicht auf den Speicher antworten konnten.'
     permission_create: 'Kalendereinträge erstellen'
@@ -61,6 +76,7 @@ ernestdefoe-calendar:
     pulse_exclude_groups_help: 'Markiere so viele, wie du möchtest. Bei automatisierten Konten würde ein Bot, der jeden Tag Beiträge veröffentlicht, stets die Rangliste anführen. Auch im Aktivitätsdiagramm werden deren Beiträge nicht berücksichtigt.'
     pulse_exclude_users: 'Diese Mitglieder aus der Forumaktivität ausschliessen'
     pulse_exclude_users_help: 'Nutzernamen, durch Kommas getrennt — so viele, wie du möchtest.'
+    second_calendar: 'Zweiter Kalender'
     settings_title: Kalender
     show_celebrations_widget: 'Widget „Heutige Feierlichkeiten“ auf der Startseite des Forums anzeigen'
     show_index_widget: 'Widget „Bevorstehende Veranstaltungen“ auf der Startseite des Forums anzeigen'
@@ -162,6 +178,11 @@ ernestdefoe-calendar:
     no_events_day: 'Nichts an diesem Tag.'
     organizer: 'Organisiert von'
     page_title: Kalender
+    picker_clear: Löschen
+    picker_empty: 'Datum wählen'
+    picker_next: 'Nächster Monat'
+    picker_previous: 'Vorheriger Monat'
+    picker_time: Zeit
     pulse_empty: 'Noch keine Aktivitäten.'
     pulse_title: Forum-Pulsschlag
     pulse_total: '{count} Beiträge (120 d)'
