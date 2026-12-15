@@ -7,19 +7,22 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) (42% complete)
+* [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) (78% complete)
 * [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) (21% complete)
 * [`ernestdefoe/studio`](https://github.com/ernestdefoe/studio) (53% complete)
 
 
 **Updated translations for extensions**:
 
-* [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (10 added, 2 changed, 94% complete)
+* [`ekumanov/flarum-ext-forum-widgets`](https://github.com/ekumanov/flarum-ext-forum-stats-widget) (6 added, 100% complete)
+* [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (30 added, 2 changed, 100% complete)
+* [`ernestdefoe/nameplate`](https://github.com/ernestdefoe/nameplate) (8 added, 100% complete)
 * [`ernestdefoe/velvet-rope`](https://github.com/ernestdefoe/velvet-rope) (18 added, 20% complete)
 * [`flarum/ai`](https://github.com/flarum/ai) (4 added, 69% complete)
-* [`flarum/messages`](https://github.com/flarum/messages) (50 added, 85% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (100 added, 100% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 added, 6 changed, 100% complete)
 * [`ianm/follow-users`](https://github.com/imorland/follow-users) (12 added, 100% complete)
+* [`ianm/gravatar`](https://github.com/imorland/gravatar) (10 added, 2 changed, 100% complete)
 * [`ianm/syndication`](https://github.com/imorland/syndication) (2 changed, 100% complete)
 * [`linkrobins/birdseye`](https://github.com/linkrobins/birdseye) (44 added, 100% complete)
 * [`linkrobins/wiki`](https://github.com/linkrobins/flarum-wiki) (20 added, 2 changed, 100% complete)
