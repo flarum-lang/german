@@ -20,6 +20,8 @@ CHANGELOG
 * [`ernestdefoe/velvet-rope`](https://github.com/ernestdefoe/velvet-rope) (18 added, 20% complete)
 * [`flarum/ai`](https://github.com/flarum/ai) (4 added, 69% complete)
 * [`flarum/messages`](https://github.com/flarum/messages) (100 added, 100% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (20 added, 81% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (2 changed, 100% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 added, 6 changed, 100% complete)
 * [`ianm/follow-users`](https://github.com/imorland/follow-users) (12 added, 100% complete)
 * [`ianm/gravatar`](https://github.com/imorland/gravatar) (10 added, 2 changed, 100% complete)
