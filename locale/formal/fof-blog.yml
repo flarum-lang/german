@@ -113,6 +113,7 @@ fof-blog:
       edit_article: 'Artikel bearbeiten'
       enable_comments: 'Kommentare aktivieren'
       hide_article: 'Artikel verbergen'
+      manage: Verwalten
       recover_article: 'Artikel wiederherstellen'
       rename_article: 'Artikel umbenennen'
       update_category: 'Kategorien aktualisieren'

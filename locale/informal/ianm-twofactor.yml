@@ -23,7 +23,7 @@ flarum-gdpr:
     data:
       twofactordata:
         delete_description: 'Löscht alle mit 2FA verbundenen Daten.'
-        export_description: 'Exportiert 2FA-Status und verschlüsselte Backup-Codes.'
+        export_description: 'Exportiert 2FA-Status und die Namen der Sicherheitsschlüssel.'
 ianm-twofactor:
   admin:
     edit_group:
@@ -54,7 +54,7 @@ ianm-twofactor:
         kill_inactive_tokens_help: 'Automatische Entfernung von Zugangstokens, die für einen bestimmten Zeitraum inaktiv waren.'
   email:
     body:
-      status_changed: "Hallo {recipient_display_name},\n\nDie Zwei-Faktor-Authentifizierung für dein Konto auf {forum_url} wurde {type}.\n\nWenn du diese Änderung vorgenommen hast, sind keine weiteren Schritte notwendig. Solltest du diese Umstellung nicht autorisiert haben, kontaktiere bitte umgehend die Forum-Administratoren.\n"
+      status_changed: "Die Zwei-Faktor-Authentifizierung für dein Konto auf {forum_url} wurde {type}.\n\nWenn du diese Änderung vorgenommen hast, sind keine weiteren Schritte notwendig. Solltest du diese Umstellung nicht autorisiert haben, kontaktiere bitte umgehend die Forum-Administratoren.\n"
     status_type:
       device_changed: 'Gerät geändert'
       disabled: deaktiviert
@@ -96,9 +96,15 @@ ianm-twofactor:
       ok_button: Ok
       qr_code_alt: 'QR-Code für Zwei-Faktor-Authentifizierung'
       qr_tab: 'QR-Code scannen'
+      regenerate_backup_codes_button: 'Codes neu erstellen'
+      regenerate_backup_codes_heading: 'Backup-Codes neu erstellen'
       saved_backup_codes_button: 'Ich habe diese Codes gespeichert'
       scan_new_device_qr: 'Scanne diesen QR-Code mit deinem neuen Authentifizierungsgerät.'
       scan_qr_instruction: 'Scanne den obigen QR-Code mit deiner Authentifizierungs-App und gib dann den generierten Sicherheitsschlüssel ein, um die Zwei-Faktor-Authentifizierung zu aktivieren.'
+      test_code_button: 'Code testen'
+      test_code_description: 'Überprüfe, ob die Codes deiner App akzeptiert werden'
+      test_code_heading: 'Teste deine Authentifizierungs-App'
+      test_code_title: Test-Code
       two_factor_apps: 'Apps wie {google}, {authy}, {microsoft} und mehr stehen kostenlos zu Verfügung.'
       two_factor_disabled: '2FA ist für dieses Konto deaktiviert.'
       two_factor_enabled: '2FA ist für dieses Konto aktiviert.'
@@ -109,6 +115,20 @@ ianm-twofactor:
       verify_button: Bestätigen
       verify_current_device_message: 'Gib bitte einen Token deines aktuellen Authentifizierungsgeräts ein, um deine Identität zu bestätigen.'
       verify_new_device_message: 'Gib jetzt einen Token von deinem neuen Gerät ein, um den Wechsel abzuschließen.'
+    security_keys:
+      add_button: 'Sicherheitsschlüssel hinzufügen'
+      add_modal_title: 'Einen Sicherheitsschlüssel hinzufügen'
+      added_confirmation: 'Dein Sicherheitsschlüssel wurde hinzugefügt.'
+      added_on: '{date} hinzugefügt'
+      heading: Sicherheitsschlüssel
+      last_used: '{date} zuletzt verwendet'
+      name_label: Name
+      name_placeholder: 'z. B. YubiKey in meinem Schlüsselbund'
+      never_used: 'Nie verwendet'
+      remove_button: Entfernen
+      removed_confirmation: 'Dein Sicherheitsschlüssel wurde entfernt.'
+      too_many: 'Du kannst nicht mehr als {count} Sicherheitsschlüssel hinzufügen.'
+      use_key_button: 'Sicherheitsschlüssel verwenden'
     user_2fa:
       alert_message: 'Du musst die Zwei-Faktor-Authentifizierung aktivieren, um weiterhin auf dein Konto zugreifen zu können.'
   lib:
