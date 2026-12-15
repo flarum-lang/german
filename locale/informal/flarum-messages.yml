@@ -11,12 +11,16 @@ flarum-audit:
   lib:
     browser:
       dialog:
+        group_added: 'Gruppe {group_id} wurde zu einer privaten Unterhaltung hinzugefügt'
         group_posted: 'Hat eine private Nachricht an die Gruppe {group_id} gesendet'
+        group_removed: 'Gruppe {group_id} von einer privaten Unterhaltung entfernt'
         group_started: 'Hat eine private Unterhaltung mit Gruppe {group_id} gestartet'
         member_added: 'Hat {username} zu einer privaten Unterhaltung hinzugefügt'
         member_removed: 'Hat {username} von einer privaten Unterhaltung entfernt'
         message_deleted: 'Hat eine private Nachricht von {username} endgültig gelöscht'
         message_edited: 'Hat eine private Nachricht von {username} bearbeitet'
+        message_flagged: 'Private Nachricht von {username} gemeldet'
+        message_flags_dismissed: 'Meldung einer privaten Nachricht von {username} verworfen'
         message_hidden: 'Hat eine private Nachricht von {username} gelöscht'
         message_restored: 'Hat eine private Nachricht von {username} wiederhergestellt'
         posted: 'Hat eine private Nachricht an {username} gesendet'
@@ -65,6 +69,7 @@ flarum-messages:
     add_members_modal:
       title: 'Leute zu dieser Unterhaltung hinzufügen'
     compose_link:
+      cannot_send_message_text: 'Du hast keine Berechtigung, Nachrichten zu senden.'
       more_recipients_text: '{count, plural, one {# anderer} other {# andere}}'
       recipients_skipped_text: '{count, plural, one {Dieser Empfänger konnte nicht hinzugefügt werden} other {Diese Empfänger konnten nicht hinzugefügt werden}}: {recipients}'
     composer:
@@ -100,6 +105,7 @@ flarum-messages:
         created_at: Erstellungsdatum
         recipients: Teilnehmer
         remove_button: '{name} entfernen'
+        remove_confirmation: '{name} aus dieser Unterhaltung entfernen? Die Person sieht diese Unterhaltung dann nicht mehr und wird auch nicht über neue Nachrichten darin benachrichtigt, es sei denn, jemand fügt sie erneut hinzu. Ihre bisherigen Beiträge bleiben erhalten.'
         title: Konversationsdetails
       leave_confirmation: 'Diese Unterhaltung verlassen? Dann wirst du sie nicht mehr sehen und auch nicht mehr über neue Nachrichten darin benachrichtigt. Was du geschrieben hast, bleibt für die anderen sichtbar.'
       members_button: '{count, plural, one {# Mitglied} other {# Mitglieder}}'
@@ -129,10 +135,13 @@ flarum-messages:
       report_button: Melden
       restore_button: '=> core.ref.restore'
     message_flag_modal:
+      dismiss_button: 'Meldungen verwerfen'
       edited_text: (bearbeitet)
+      privacy_text: 'Du kannst diese Unterhaltung nicht öffnen. Dies sind die Nachrichten, die die Meldenden ausgewählt haben, um sie zu teilen – so, wie sie sie beim Verfassen der Meldung gelesen haben.'
       reported_by_text: 'Gemeldet von {username} {time}'
       reported_by_with_reason_text: 'Gemeldet von {username} wegen {reason} {time}'
       reported_label: Gemeldet
+      show_copy_button: 'Zeige an, was sie geteilt haben ({count, plural, one {# Nachricht} other {# Nachrichten}})'
       title: 'Gemeldete Nachricht'
     message_flags:
       empty_text: 'Keine gemeldeten Nachrichten'
@@ -171,6 +180,7 @@ flarum-messages:
       cannot_reply_text: 'Kann nicht auf Nachrichten antworten'
       groups_heading: Gruppen
       groups_help: 'Aktuelle und zukünftige Mitglieder dieser Gruppen können die gesamte Unterhaltung lesen. Bis zu 10 Gruppen.'
+      refuses_new_messages_text: 'Nimmt keine neuen Nachrichten an'
       title: 'Wähle die Empfänger für diese Nachricht'
     rename_dialog_modal:
       help_text: 'Jeder in der Unterhaltung sieht diesen Namen. Lasse das Feld leer, um stattdessen anzuzeigen, wer daran teilnimmt.'
@@ -178,9 +188,14 @@ flarum-messages:
       submit_button: Speichern
       title: 'Unterhaltung umbenennen'
     report_message:
+      confirmation_message: 'Vielen Dank, dass du diese Nachricht gemeldet hast. Unsere Moderatoren werden sich darum kümmern.'
       dismiss_button: '=> core.ref.okay'
+      include_context_help: 'Moderatoren sehen außerdem bis zu {count} Nachrichten vor und nach dieser Nachricht, jedoch niemals den Rest der Unterhaltung.'
       include_context_label: 'Auch benachbarte Nachrichten teilen'
       message_only_help: 'Moderatoren sehen nur diese Nachricht. Sie können die Unterhaltung nicht öffnen.'
+      reason_inappropriate_text: 'Diese Nachricht ist beleidigend, verletzend oder verstößt gegen unsere <a>Community-Richtlinien</a>.'
+      reason_inappropriate_text_no_guidelines: 'Diese Nachricht ist beleidigend oder verletzend.'
+      reason_other_placeholder: 'Bitte teile unseren Moderatoren mit, was das Problem ist'
       reason_spam_text: 'Diese Nachricht enthält Werbung.'
       submit_button: 'Nachricht melden'
       title: 'Nachricht melden'
@@ -191,18 +206,28 @@ flarum-messages:
       notify_message_liked_label: 'Jemand liked eine meiner Nachrichten'
       notify_message_received_label: 'Jemand schickt mir eine Nachricht'
       privacy_disclose_read_receipts_label: 'Anderen anzeigen, wenn ich ihre Nachrichten gelesen habe (und sehen, wann sie meine gelesen haben)'
+      privacy_refuse_new_messages_help: 'Mitarbeiter des Forums können dir weiterhin Nachrichten senden, und die Unterhaltungen, an denen du bereits teilnimmst, laufen weiter.'
+      privacy_refuse_new_messages_label: 'Andere dürfen keine privaten Unterhaltungen mit mir beginnen'
     user_controls:
       cannot_reply_text: 'Dieser Benutzer kann nicht antworten'
+      refuses_new_messages_text: 'Diese Benutzer nimmt keine neuen Nachrichten an'
       send_message_button: 'Nachricht senden'
   lib:
+    add_yourself_message: 'Du kannst dich nicht selbst zu einer Unterhaltung hinzufügen.'
+    cannot_bring_back_message: 'Nur derjenige, der die Unterhaltung gestartet hat, oder ein Moderator kann jemanden zurückholen, der die Unterhaltung verlassen hat oder aus ihr entfernt wurde.'
+    cannot_remove_administrator_message: 'Nur ein Moderator kann Administratoren aus einer Unterhaltung entfernen.'
+    cannot_remove_member_message: 'Nur ein Moderator kann diese Änderung an den Mitgliedern in der Unterhaltung vornehmen.'
     dialog:
       group_title: '{names}{others, plural, =0 {} other { +#}}'
       private_group_title: 'Private Unterhaltung'
       title: 'Unterhaltung {username}'
     groups_unavailable_message: 'Diese Gruppen können keine Nachrichten empfangen.'
     no_other_members_message: 'Sonst ist niemand in dieser Unterhaltung.'
+    not_members_message: 'Nur diejenigen, die an der Unterhaltung beteiligt sind, können daraus ausgeschlossen werden.'
     recipient_cannot_reply_message: '{username} kann nicht auf Nachrichten antworten.'
+    recipient_refuses_message: '{username} nimmt keine neuen Nachrichten an.'
     recipient_unavailable_message: '{username} kann keine Nachrichten empfangen.'
+    remove_yourself_message: 'Verlasse die Unterhaltung, um dich zu entfernen.'
     too_many_groups_message: 'Eine Nachricht darf an maximal {count} Gruppen gehen.'
     too_many_recipients_message: '{count, plural, one {Eine Nachricht kann nur an ein Mitglied gesendet werden.} other {Eine Nachricht kann an höchstens # Mitglieder gesendet werden.}}'
 flarum-statistics:

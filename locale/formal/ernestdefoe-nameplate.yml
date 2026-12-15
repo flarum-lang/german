@@ -20,9 +20,13 @@ ernestdefoe-nameplate:
     show_rank_help: 'Die für das Mitglied sichtbaren Gruppen – einschließlich der Ränge bei Ladder, die ebenfalls Gruppen sind.'
     show_renown: Renown-Rang
     show_renown_help: 'Wenn „Renown“ installiert ist: Die Abzeichen, der Rang und die Stufe des Mitglieds (sowie das Prestige-Emblem) werden oben im Fenster angezeigt. Das eigene „Renown“-Abzeichen neben dem Namen wird auf breiten Bildschirmen zur Seite verschoben.'
+    show_social: 'Social Media-Links'
+    show_social_help: 'Erfordert FoF Social Profile. Die Links des Mitglieds werden nur den Lesern angezeigt, denen FoF den Zugriff darauf gestattet.'
     signature_once: 'Die Signatur eines Mitglieds einmal pro Diskussion anzeigen'
     signature_once_help: 'Ihr erster Beitrag auf der Seite enthält diese Signatur; spätere Antworten wiederholen sie nicht. Mitglieder können außerdem unter „Einstellungen“ → „Anzeige“ alle Signaturen für sich selbst ausblenden.'
     signatures_heading: 'Signaturen (FoF Signature)'
+    social_max: 'Maximale Anzahl anzuzeigender Social Media-Links'
+    social_max_help: 'Ein Mitglied mit mehr Links zeigt so viele an; die übrigen bleiben auf der Profilkarte.'
   forum:
     best_answers: 'Beste Antworten'
     discussions: Diskussionen

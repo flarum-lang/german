@@ -6,6 +6,9 @@ ernestdefoe-festoon:
   admin:
     edit:
       after_label: 'Tage danach'
+      area_label: 'Wo es fällt'
+      area_page: 'Ganze Seite'
+      area_sides: 'Nur an den Seiten'
       before_label: 'Tage vor'
       corner_label: Seitenornament
       dates_help: 'Monat und Tag. Ein Zeitraum kann sich über das Neujahrsfest erstrecken, beispielsweise vom 21. Dezember bis zum 19. März.'
@@ -14,12 +17,14 @@ ernestdefoe-festoon:
       effect_label: Effekt
       emoji_help: 'Wird an der Stelle verwendet, an der du oben „Dein Emoji“ ausgewählt hast. Füge ein Emoji wie 📷 oder ein Symbol wie π ein – maximal einige Zeichen.'
       emoji_label: 'Dein Emoji oder Symbol'
+      fall_help: 'Verringere die Stärke, um den fallenden Schnee, die Blätter und die übrigen Elemente blasser erscheinen zu lassen. Die Option „Nur an den Seiten“ sorgt dafür, dass sie im Bereich beiderseits der Diskussionsbeiträge angezeigt werden. Auf Bildschirmen, die schmaler als etwa 1200 Pixel sind und auf denen die Diskussionsbeiträge die gesamte Breite einnehmen, fällt daher nichts herunter.'
       from_label: Beginnt
       garland_label: 'Girlande in der Kopfzeile'
       hat_label: Hut
       intensity_label: Intensität
       intensity_normal: Normal
       intensity_strong: Stark
+      intensity_subtle: Dezent
       motion_drift: 'Von Seite zu Seite schaukeln'
       motion_float: 'Auf und ab schweben'
       motion_help: 'Wie sich dein Emoji oder SVG-Bild neben dem Namen des Forums, auf dem Willkommensbanner und in den Widgets bewegt. Es bleibt unbewegt, wenn Mitglieder ihr Gerät so einstellen, dass keine Bewegungen angezeigt werden und wenn die Option „Effekte“ deaktiviert ist.'
@@ -51,6 +56,11 @@ ernestdefoe-festoon:
       speed_label: Geschwindigkeit
       speed_normal: Normal
       speed_slow: Langsam
+      strength_label: Effektstärke
+      strength_s100: Voll
+      strength_s25: 25%
+      strength_s50: 50%
+      strength_s75: 75%
       svg_help: 'Fügen Sie den Code einer SVG-Datei (maximal 20 KB) ein. Er wird als Bild dargestellt, sodass darin enthaltene Skripte und Links niemals ausgeführt werden und alles außer Formen, Text und Farbverläufen entfernt wird. Verwenden Sie „currentColor“ für alle Elemente, die die Hauptfarbe dieses Designs annehmen sollen.'
       svg_label: 'Dein SVG-Bild'
       title: '{name} bearbeiten'

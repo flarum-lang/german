@@ -5,6 +5,13 @@
 ianm-gravatar:
   admin:
     settings:
+      allow-uploads:
+        helptext: 'Benutzer sollen einen Avatar im Forum hochladen können, anstatt ihren Gravatar zu verwenden. Bei Benutzern, die keinen Avatar hochgeladen haben oder ihren Avatar entfernt haben, wird ihr Gravatar angezeigt.'
+        title: 'Hochladen von Avataren erlauben'
+      base-url:
+        helptext: 'Lasse das Feld leer, um gravatar.com zu verwenden. Falls gravatar.com blockiert ist oder nur langsam lädt, gib die Avatar-URL eines Gravatar-kompatiblen Spiegelservers ein, z. B. https://gravatar.loli.net/avatar/. Auch über Proxy abgerufene Gravatar-Bilder werden von dort bezogen.'
+        invalid: 'Die Gravatar-Spiegel-URL muss eine https://-URL ohne Abfragezeichenfolge, Fragment oder Anmeldedaten sein.'
+        title: Gravatar-Spiegel-URL
       defaults:
         helptext: 'Was geschieht, wenn eine E-Mail-Adresse kein passendes Gravatar-Bild hat? Gravatar hat eine Reihe von eingebauten Optionen, die Du als Standard verwenden kannst. Die meisten davon funktionieren, indem sie den angeforderten E-Mail-Hash nehmen und ihn verwenden, um ein thematisches Bild zu generieren, das für diese E-Mail-Adresse einzigartig ist.'
         identicon_label: 'Identicon: Ein geometrisches Muster basierend auf einem E-Mail-Hash'
@@ -28,7 +35,7 @@ ianm-gravatar:
         title: Bewertung
         x_label: 'x: kann Hardcore-Sexbilder oder extrem verstörende Gewalt enthalten'
       replace-flarum-custom:
-        helptext: 'Benutzerdefinierte Avatare ersetzen, die bereits durch einen Gravatar in das Forum hochgeladen wurden'
+        helptext: 'Benutzerdefinierte Avatare ersetzen, die bereits durch einen Gravatar in das Forum hochgeladen wurden. Hat keine Auswirkung, solange das Hochladen von Avataren erlaubt ist.'
         title: 'Benutzerdefinierte Avatare ersetzen, die in das Forum hochgeladen wurden'
   forum:
     settings:

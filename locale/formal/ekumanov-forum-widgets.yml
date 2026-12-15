@@ -56,8 +56,11 @@ ekumanov-forum-widgets:
       widget_layout_classic: 'Seitenleiste (Klassisch)'
       widget_layout_full_width: 'Volle Breite (oberhalb der Diskussionen)'
       widget_layout_help: 'Klassisch: kompaktes Widget in der Seitenleiste. Volle Breite: einreihige Leiste oberhalb der Diskussionsliste.'
+      widget_layout_help_widgets_core: 'Klassisch: Kompaktes Widget in der Seitenleiste. Volle Breite: Einreihige Leiste oberhalb der Diskussionsliste. Widgets Core: Die Statistiken werden zu einem Widget, das du im Layout-Editor von FoF Widgets Core platzieren kannst (lade diese Seite nach dem Speichern neu, um es dort zu sehen); die unten aufgeführten Einstellungen zur Position der Leiste werden dann ignoriert. In den Vollbild-Reihen behält die Leiste ihr Vollbild-Aussehen bei; in den Seitenspalten wird das kompakte Seitenleisten-Aussehen verwendet.'
+      widget_layout_widgets_core: 'Widgets Core (in dessen Layout-Editor platziert)'
       widget_position: 'Position des Widgets in der Seitenleiste (Priorität)'
       widget_position_help: 'Legt fest, wo das Widget in der Seitenleiste angezeigt wird. Je niedriger (je negativer) der Wert, desto weiter unten wird es platziert. Standardwert: -10. Gilt nur für das Seitenleisten-Layout.'
+      widgets_core_tile_title: Forum-Statusleiste
   forum:
     aria:
       collapse_details: 'Forumdetails verbergen'
