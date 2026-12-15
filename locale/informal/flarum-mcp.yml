@@ -34,7 +34,10 @@ flarum-mcp:
     sections:
       capabilities:
         label: 'Worauf Assistenten zugreifen dürfen'
+      connect:
+        label: 'Einen Assistenten verbinden'
       server:
+        description: 'Assistenten, die das Model Context Protocol (MCP) unterstützen, stellen eine Verbindung zu dieser URL her. Wer eine Verbindung herstellen darf, wird durch die Berechtigung „KI-Assistenten verbinden“ auf der Registerkarte „Berechtigungen“ festgelegt: Erteile diese Berechtigung „Gästen“, um den Zugriff ohne Anmeldung zu ermöglichen.'
         label: Server
     tabs:
       capabilities: Fähigkeiten
@@ -42,6 +45,11 @@ flarum-mcp:
   api:
     fields_not_writable: '{fields} von {type} dürfen nicht mittels MCP geändert werden.'
     forbidden: 'Du hast keine Berechtigung dazu.'
+    forbidden_description: 'Dein Konto ist nicht berechtigt, den MCP-Server dieses Forums zu nutzen.'
     invalid: 'Die Anfrage war ungültig.'
+    invalid_token: 'Das Zugriffstoken fehlt, ist ungültig oder abgelaufen oder wurde nicht für diesen Server ausgestellt.'
     not_exposed: '{operation} auf {type} ist mittels MCP nicht verfügbar.'
     not_found: 'Nicht gefunden.'
+    requires_read_scope: 'Dieses Zugriffstoken gewährt keinen Zugriff auf den MCP-Server. Stelle die Verbindung erneut her und erteile Lesezugriff.'
+    requires_sign_in: 'Dazu musst du dich anmelden. Melde dich mit deinem Forum-Konto an und versuche es erneut.'
+    requires_write_scope: 'Dazu ist Schreibzugriff erforderlich. Stelle die Verbindung erneut her und erteile die Berechtigung zum Vornehmen von Änderungen.'

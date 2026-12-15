@@ -48,6 +48,8 @@ fof-pages:
       load_error: 'Seite konnte nicht geladen werden.'
       retry_button: '=> fof-pages.ref.retry'
       unloaded_label: 'Seite {id}'
+  api:
+    search_too_long_message: 'Die Suche ist zu lang.'
   ref:
     content: Inhalt
     create_page: 'Neue Seite erstellen'

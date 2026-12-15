@@ -49,6 +49,30 @@ ernestdefoe-marquee:
       status: Status
       writer: Drehbuch
       written_by: Drehbuch
+    genre:
+      adventure: Adventure
+      arcade: Arcade
+      card-and-board-game: 'Karten- & Brettspiele'
+      fighting: Kampfsport
+      hack-and-slash-beat-em-up: 'Hack and Slash/Beat ''em up'
+      indie: Indie
+      moba: MOBA
+      music: Musik
+      pinball: Flipper/Pinball
+      platform: Plattformer
+      point-and-click: Point-and-Click
+      puzzle: Puzzle
+      quiz-trivia: Quiz/Trivia
+      racing: Rennspiel
+      real-time-strategy-rts: 'Echtzeitstrategie (RTS)'
+      role-playing-rpg: 'Rollenspiel (RPG)'
+      shooter: Shooter
+      simulator: Simulation
+      sport: Sport
+      strategy: Strategie
+      tactical: Taktik
+      turn-based-strategy-tbs: 'Rundenbasierte Strategie (TBS)'
+      visual-novel: 'Visual Novel'
     hero:
       attribution_deezer: 'Albumdaten und Coverbilder von Deezer'
       attribution_igdb: 'Spieldaten von IGDB.com'
@@ -91,7 +115,18 @@ ernestdefoe-marquee:
       tv: Serie
     link:
       add: 'Titel verknüpfen'
+      backdrop_default: Standard
+      backdrop_delete: 'Bild löschen'
+      backdrop_deleted: 'Das Bild wurde gelöscht.'
+      backdrop_for: 'Hintergrund für'
+      backdrop_label: Hintergrund
+      backdrop_none: Keiner
+      backdrop_own: 'Dein eigenes Bild'
+      backdrop_replace: 'Bild ersetzen'
+      backdrop_upload: 'Ein Bild hochladen'
+      backdrop_uploaded: 'Der Hintergrund wurde hochgeladen.'
       change: 'Verknüpften Titel ändern'
+      edit_card: 'Diese Karte bearbeiten'
       none: 'Diese Diskussion ist nicht mit einem Titel verknüpft.'
       remove: Entfernen
       rename: 'Diese Diskussion in {title} umbenennen'
@@ -127,6 +162,13 @@ ernestdefoe-marquee:
       previous: Vorherige
       score: '{score} % auf TMDB'
       title: 'S{season} · F{episode}  {name}'
+    mode:
+      battle-royale: 'Battle Royale'
+      co-operative: Kooperativ
+      massively-multiplayer-online-mmo: 'Massively Multiplayer Online (MMO)'
+      multiplayer: Mehrspieler
+      single-player: Einzelspieler
+      split-screen: Splitscreen
     picker:
       escape_hint: '„Esc“ behält einen einfachen Titel bei'
       placeholder_book: 'Buch nach Titel, Autor oder ISBN suchen'

@@ -60,6 +60,8 @@ ianm-twofactor:
       disabled: deaktiviert
       enabled: aktiviert
     subject:
+      security_key_added: 'Ein Sicherheitsschlüssel würde zu deinem Konto hinzugefügt'
+      security_key_removed: 'Ein Sicherheitsschlüssel würde von deinem Konto entfernt'
       status_changed: 'Zwei-Faktor-Authentifizierung für dein Konto {type}'
   forum:
     log_in:
@@ -120,6 +122,7 @@ ianm-twofactor:
       add_modal_title: 'Einen Sicherheitsschlüssel hinzufügen'
       added_confirmation: 'Dein Sicherheitsschlüssel wurde hinzugefügt.'
       added_on: '{date} hinzugefügt'
+      already_registered: 'Dieser Sicherheitsschlüssel wurde bereits hinzugefügt.'
       heading: Sicherheitsschlüssel
       last_used: '{date} zuletzt verwendet'
       name_label: Name
