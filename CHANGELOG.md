@@ -2,6 +2,40 @@ CHANGELOG
 =========
 
 
+2.0.40 (2026-12-15)
+-------------------
+
+**Added support for new extensions**:
+
+* [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) (78% complete)
+* [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) (21% complete)
+* [`ernestdefoe/studio`](https://github.com/ernestdefoe/studio) (53% complete)
+
+
+**Updated translations for extensions**:
+
+* [`ekumanov/flarum-ext-forum-widgets`](https://github.com/ekumanov/flarum-ext-forum-stats-widget) (6 added, 100% complete)
+* [`ernestdefoe/festoon`](https://github.com/ernestdefoe/festoon) (30 added, 2 changed, 100% complete)
+* [`ernestdefoe/nameplate`](https://github.com/ernestdefoe/nameplate) (8 added, 100% complete)
+* [`ernestdefoe/velvet-rope`](https://github.com/ernestdefoe/velvet-rope) (18 added, 20% complete)
+* [`flarum/ai`](https://github.com/flarum/ai) (4 added, 69% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (100 added, 100% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (20 added, 81% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (2 changed, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (8 added, 6 changed, 100% complete)
+* [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (2 added, 100% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (12 added, 100% complete)
+* [`ianm/gravatar`](https://github.com/imorland/gravatar) (10 added, 2 changed, 100% complete)
+* [`ianm/syndication`](https://github.com/imorland/syndication) (2 changed, 100% complete)
+* [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (38 added, 4 changed, 76% complete)
+* [`linkrobins/birdseye`](https://github.com/linkrobins/birdseye) (44 added, 100% complete)
+* [`linkrobins/wiki`](https://github.com/linkrobins/flarum-wiki) (20 added, 2 changed, 100% complete)
+* [`ramon/guest-cta`](https://github.com/ram0ng1/guest-cta) (4 added, 100% complete)
+
+
+All changes: [2.0.39...2.0.40](https://github.com/flarum-lang/german/compare/2.0.39...2.0.40).
+
+
 2.0.39 (2026-12-09)
 -------------------
 
