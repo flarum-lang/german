@@ -80,7 +80,7 @@ flarum-tags:
           hint: 'name eines Themas, oder Kommagetrennte Liste aller Themen-Namen, oder "untagged"'
           key: thema
     tag_selection_modal:
-      bypass_requirements: 'Tag-Bedigungen umgehen'
+      bypass_requirements: 'Tag-Bedingungen umgehen'
       choose_primary_placeholder: '{count, plural, one {Wähle ein Haupt-Tag} other {Wähle # Haupt-Tags}}'
       choose_secondary_placeholder: '=> flarum-tags.ref.choose_tags_placeholder'
       choose_tags_placeholder: '=> flarum-tags.ref.choose_tags_placeholder'
