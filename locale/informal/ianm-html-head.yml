@@ -77,6 +77,11 @@ ianm-html-head:
         script: Script
         style: Stil
       type_label: Typ
+    sections:
+      foot:
+        label: Fußzeile
+      head:
+        label: Kopf
     table:
       active_label: Aktiv
       delete_button: Entfernen
@@ -89,3 +94,6 @@ ianm-html-head:
       location_label: Standort
       pages_label: Seiten
       type_label: Typ
+    tabs:
+      help: 'Wie es funktioniert'
+      items: Einträge

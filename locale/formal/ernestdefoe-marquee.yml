@@ -13,6 +13,7 @@ ernestdefoe-marquee:
     language_help: 'Die Sprachen der Film- und Fernsehtitel, Inhaltsangaben und Genres werden als Code wie z. B. „fr“, „de-DE“ oder „pt-BR“ angegeben. Lasse das Feld leer, um die Standardsprache des Forums zu verwenden. Die Spieldaten der IGDB sind auf Englisch (es gibt lediglich japanische und koreanische Namen), daher stammen die Spielbeschreibungen aus der entsprechenden Sprachversion von Wikipedia, sofern das Spiel dort aufgeführt ist, und der Rest wird übersetzt, wenn du einen DeepL-Schlüssel hinzufügst. Albumdaten sind direkt von den Künstlern selbst und Buchtitel, Umschlagbilder und Herausgeber folgen den Informationen von Open Library zur entsprechenden Auflage (Buchbeschreibungen liegen vornehmlich in Englisch vor. Bei bereits verlinkten Titeln wechselt die Sprache bei der nächsten Aktualisierung.'
     language_label: 'Sprache der Daten'
     language_placeholder: 'Die Forumsprache'
+    list_meta_year: 'Nur Jahr (2026)'
     list_posters_help: 'Ein kleines Poster neben jeder verlinkten Diskussion. Deaktiviere diese Funktion, wenn eine andere Erweiterung, wie beispielsweise „FoF Discussion Thumbnail“, dort bereits Miniaturansichten anzeigt.'
     list_posters_label: 'Poster in der Diskussionsliste anzeigen'
     source_book: 'Bücher (Open Library, kein Schlüssel nötig)'
@@ -49,6 +50,9 @@ ernestdefoe-marquee:
       status: Status
       writer: Drehbuch
       written_by: Drehbuch
+    dock:
+      details: 'Details anzeigen'
+      open: '{title}: Details und mehr'
     genre:
       adventure: Adventure
       arcade: Arcade
@@ -89,13 +93,18 @@ ernestdefoe-marquee:
       fans: '{count} Fans auf Deezer'
       from_wikipedia: 'Beschreibung von <a>Wikipedia</a> (<license>CC BY-SA</license>)'
       guest_stars: Gastdarsteller
+      hide_other: '{language} Beschreibung ausblenden'
       hours: '{count, plural, one {# Stunde} other {# Stunden}}'
       listen_on: 'Anhören auf {source}'
       member_rating: IGDB-Benutzerwertung
+      no_description: 'Keine Beschreibung in {language}.'
+      peek: 'Nur Hintergrundbild anzeigen'
       screenshots: Screenshots
       season_failed: 'Diese Staffel konnte gerade nicht geladen werden.'
       season_score: TMDB-Staffelwertung
       seasons: Staffeln
+      series: 'Titel in dieser Diskussion'
+      show_other: '{language} Beschreibung anzeigen'
       this_discussion: 'Diese Diskussion'
       time_to_beat: 'Wie lange dauert es, das Spiel zu meistern'
       tracklist: Trackliste
@@ -128,6 +137,9 @@ ernestdefoe-marquee:
       change: 'Verknüpften Titel ändern'
       edit_card: 'Diese Karte bearbeiten'
       none: 'Diese Diskussion ist nicht mit einem Titel verknüpft.'
+      related_label: 'Ähnliche Titel'
+      related_placeholder: 'Ähnlichen Titel hinzufügen…'
+      related_remove: '{title} entfernen'
       remove: Entfernen
       rename: 'Diese Diskussion in {title} umbenennen'
       save: Speichern
@@ -177,6 +189,16 @@ ernestdefoe-marquee:
       placeholder_music: 'Album oder Künstler suchen'
       placeholder_tv: 'Serie nach Titel suchen'
       results_from: 'Ergebnisse von {source}'
+      type:
+        bundle: Bundle
+        dlc: DLC
+        edition: Edition
+        expanded: 'Erweiterte Ausgabe'
+        expansion: Erweiterung
+        port: Portierung
+        remake: Remake
+        remaster: Remaster
+        standalone: 'Alleinstehende Erweiterung'
       unavailable: '{source} antwortet gerade nicht. Du kannst trotzdem mit einem einfachen Titel posten.'
     scope:
       episode_label: Folge
