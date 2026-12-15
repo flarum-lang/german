@@ -2,6 +2,20 @@ CHANGELOG
 =========
 
 
+2.0.41 (XXXX-XX-XX)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (80 added, 77% complete)
+* [`flarum/mcp`](https://github.com/flarum/mcp) (14 added, 82% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (2 added, 100% complete)
+* [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (6 added, 79% complete)
+
+
+All changes: [2.0.40...2.0.41](https://github.com/flarum-lang/german/compare/2.0.40...2.0.41).
+
+
 2.0.40 (2026-12-15)
 -------------------
 
