@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+1.25.41 (XXXX-XX-XX)
+--------------------
+
+**Updated translations for extensions**:
+
+* [`flarum/tags`](https://github.com/flarum/tags) (2 changed, 100% complete)
+
+
+All changes: [1.25.40...1.25.41](https://github.com/flarum-lang/german/compare/1.25.40...1.25.41).
+
+
 1.25.40 (2026-11-27)
 --------------------
 
