@@ -5,6 +5,13 @@ CHANGELOG
 2.0.41 (XXXX-XX-XX)
 -------------------
 
+**Added support for new extensions**:
+
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
+* [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (100% complete)
+
+
 **Updated translations for extensions**:
 
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (42 added, 98% complete)
