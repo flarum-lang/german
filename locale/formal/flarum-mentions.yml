@@ -68,6 +68,8 @@ flarum-mentions:
       notify_group_mentioned_label: 'Jemand erwähnt in einem Beitrag eine Gruppe, in der Sie Mitglied sind'
       notify_post_mentioned_label: 'Jemand hat auf Ihren Beitrag geantwortet'
       notify_user_mentioned_label: 'Jemand hat Sie in einem Beitrag erwähnt'
+    tag_mention:
+      unavailable_text: '[nicht verfügbar]'
     user:
       mentions_link: Erwähnungen
   lib:

@@ -851,6 +851,7 @@ core:
       token_item_title: '{title} - {token}'
       token_revoked: 'Token widerrufen.'
       token_title_placeholder: /
+      unknown_device: 'Unbekanntes Gerät'
     settings:
       account_heading: Konto
       change_email_button: '=> core.ref.change_email'
@@ -1257,3 +1258,5 @@ core:
       return_to_forum: 'Zurück zu {forumTitle}'
       success_message: 'Du hast dich erfolgreich von den Benachrichtigungen zu „{type}“ aus {forumTitle} abgemeldet. Wenn du diese wieder erhalten möchtest, aktualisiere bitte deine Einstellungen ({settingsLink}).'
       title: 'Bestätigung der Abmeldung'
+    unsubscribe_email_error:
+      title: 'Ungültiger Abmeldelink'

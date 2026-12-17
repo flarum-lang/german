@@ -67,6 +67,7 @@ fof-byobu:
     confirm:
       make_public: 'Dadurch wird diese private Diskussion für alle sichtbar. Überlege, ob dies die richtige Handlung ist, bevor du fortfährst.'
     hero:
+      moved_to_messages: 'Private Unterhaltungen sind nun schreibgeschützt. Setze deine Unterhaltungen unter <a>Nachrichten</a> fort.'
       title: '=> fof-byobu.forum.nav.nav_item'
     input:
       search_recipients: 'Empfänger durch Eingabe {count, plural, one {des ersten Zeichens} other {der ersten # Zeichen}} suchen…'

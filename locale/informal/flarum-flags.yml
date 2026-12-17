@@ -21,6 +21,7 @@ flarum-flags:
     flag_post:
       confirmation_message: 'Danke für das Melden des Beitrags. Unsere Moderatoren werden sich darum kümmern.'
       dismiss_button: '=> core.ref.okay'
+      reason_details_label: Details
       reason_details_placeholder: 'Zusätzliche Informationen (optional)'
       reason_inappropriate_label: Unangebracht
       reason_inappropriate_text: 'Dieser Beitrag ist anstößig, beleidigend oder verstößt gegen unsere <a>Community-Richtlinien</a>.'

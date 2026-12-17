@@ -104,6 +104,7 @@ flarum-gdpr:
     delete_user:
       delete_button: Löschen
       modal_delete_button: 'Mit Standardaktion löschen'
+      no_method_enabled: 'Keine Löschmethode aktiviert.'
       text: "Bist du sicher, dass du {username}s Konto löschen möchtest?\n\nDieser Vorgang kann nicht rückgängig gemacht werden.\n"
       title: '{username}s Konto löschen'
     erasure_request_confirmed: 'Du hast deinen Antrag auf Löschung deines Kontos bestätigt. Wie in der DSGVO vorgeschrieben, werden innerhalb von 30 Tagen Maßnahmen ergriffen.'
@@ -117,6 +118,7 @@ flarum-gdpr:
       export-ready: 'Dein Datenexport für {username} ist bereit zum Download.'
     process_erasure:
       anonymization_button: 'Benutzer anonymisieren'
+      auto_processing_failed: 'Die automatische Verarbeitung ist trotz wiederholter Versuche fehlgeschlagen und erfordert nun einen manuellen Eingriff.'
       comments_label: 'Kommentare (optional)'
       confirm: 'Bist du sicher, dass du das Konto von {name} unter dem {mode}-Modus löschen möchtest?'
       confirmed_at: 'Bestätigt: {date}'
@@ -133,6 +135,7 @@ flarum-gdpr:
       request_button: 'Löschung beantragen'
       status:
         awaiting_user_confirmation: "Du solltest eine E-Mail zur Bestätigung deiner Löschanfrage erhalten haben.\n"
+        processing: "Dein Antrag auf Löschung deines Kontos wird derzeit bearbeitet.\n"
         user_confirmed: "Du hast deinen Antrag zur Löschung deines Kontos bestätigt. Wie in der DSGVO vorgeschrieben, werden innerhalb von 30 Tagen Maßnahmen ergriffen.\n"
       text: 'Nach Erhalt und Bestätigung wird ein Administrator deine Anfrage innerhalb von 30 Tagen prüfen, wie in der DSGVO vorgeschrieben.'
       title: 'Kontolöschung beantragen'

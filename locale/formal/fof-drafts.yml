@@ -25,7 +25,10 @@ fof-drafts:
       title: 'FoF Entwürfe'
   api:
     empty_draft_message: 'Dieser Entwurf ist leer und es gibt nichts zu speichern.'
+    scheduled_in_past_error: 'Ein Entwurf kann nicht für einen Zeitpunkt in der Vergangenheit geplant werden.'
   console:
+    cannot_reply_error: 'Entwurf übersprungen: Du kannst auf diese Diskussion nicht mehr antworten.'
+    cannot_start_discussion_error: 'Entwurf übersprungen: Du hast keine, Diskussionen zu starten.'
     no_title_error: 'Entwurf übersprungen: Titel der Diskussion fehlt.'
     scheduled_drafts_disabled: 'Geplante Entwürfe sind derzeit in den Einstellungen deaktiviert.'
   forum:

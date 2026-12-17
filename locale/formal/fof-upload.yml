@@ -218,6 +218,7 @@ fof-upload:
       no_files_made_it_to_upload: 'Bitte lade keine Dateien hoch, die größer als {max} kb sind.'
       no_upload_tmp_folder: 'Kein tmp-Ordner zum Hochladen von Dateien.'
       partial_upload: 'Teilweiser Upload.'
+      storage_failed: 'Die Datei konnte nicht im Speicher abgelegt werden. Bitte versuche es erneut und wende dich an einen Administrator, falls das Problem weiterhin auftritt.'
       unsupported_type: 'Upload-Adapter unterstützt den angegebenen MIME-Type nicht: {mime}.'
       upload_blocked_by_php_extension: 'Eine php-Erweiterung hat den Upload blockiert.'
   forum:
