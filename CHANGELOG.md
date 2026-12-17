@@ -5,6 +5,11 @@ CHANGELOG
 2.0.41 (XXXX-XX-XX)
 -------------------
 
+**General changes**:
+
+* Updated Flarum core translations (4 added).
+
+
 **Added support for new extensions**:
 
 * [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
@@ -16,9 +21,17 @@ CHANGELOG
 
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (50 added, 93% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (120 added, 86% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
+* [`flarum/flags`](https://github.com/flarum/flags) (2 added, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (6 added, 98% complete)
 * [`flarum/mcp`](https://github.com/flarum/mcp) (14 added, 82% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (2 added, 100% complete)
 * [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (28 added, 95% complete)
+* [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (2 added, 100% complete)
+* [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) (6 added, 80% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (2 added, 100% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (4 changed, 100% complete)
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (2 added, 100% complete)
 * [`ianm/html-head`](https://github.com/imorland/html-head) (8 added, 93% complete)
 * [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (6 added, 79% complete)
 
