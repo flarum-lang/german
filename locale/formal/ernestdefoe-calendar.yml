@@ -10,6 +10,7 @@ ernestdefoe-bespoke:
     widget_pulse: Forum-Pulsschlag
 ernestdefoe-calendar:
   admin:
+    astrolabe_notice: 'Das Kalendersystem, die Ziffern und der zweite Kalender werden in Astrolabe festgelegt, solange es aktiviert ist – und zwar für das gesamte Forum – und der Kalender richtet sich danach. Die hier gewählten Werte werden gespeichert und wiederhergestellt, wenn Astrolabe deaktiviert wird.'
     astrolabe_open: 'Einstellungen von Astrolabe öffnen'
     badges:
       category: Kalenderkategorie
@@ -67,6 +68,7 @@ ernestdefoe-calendar:
     numerals_arabext: 'Persisch (۰۱۲۳۴۵۶۷۸۹)'
     numerals_beng: 'Bengalisch (০১২৩৪৫৬৭৮৯)'
     numerals_deva: 'Devanagari (०१२३४५६७८९)'
+    numerals_help: 'Die Ziffern für Datumsangaben, Uhrzeiten und Zahlen im Kalender werden unabhängig vom jeweiligen Kalender auf diese Weise geschrieben.'
     numerals_latn: 'Westlich (0123456789)'
     onthisday_exclude_tags: 'Diskussionen mit diesen Tags niemals in „An diesem Tag“ anzeigen'
     onthisday_exclude_tags_help: 'Nützlich für schreibgeschützte Tags, bei denen Mitglieder nicht auf den Speicher antworten konnten.'
@@ -77,6 +79,8 @@ ernestdefoe-calendar:
     pulse_exclude_users: 'Diese Mitglieder aus der Forumaktivität ausschliessen'
     pulse_exclude_users_help: 'Nutzernamen, durch Kommas getrennt — so viele, wie du möchtest.'
     second_calendar: 'Zweiter Kalender'
+    second_calendar_help: 'Wird neben Monatsbezeichnungen und Veranstaltungsdaten angezeigt, wie beispielsweise „29. Aban 1406 | 20. November 2027“.'
+    second_calendar_none: Keiner
     settings_title: Kalender
     show_celebrations_widget: 'Widget „Heutige Feierlichkeiten“ auf der Startseite des Forums anzeigen'
     show_index_widget: 'Widget „Bevorstehende Veranstaltungen“ auf der Startseite des Forums anzeigen'

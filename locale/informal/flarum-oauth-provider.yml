@@ -2,11 +2,21 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-oauth-provider/de/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      user:
+        oauth_connected: '{client} wurde mit dem Konto von {username} verbunden'
+        oauth_disconnected: '{client} von dem Konto von {username} getrennt'
+        oauth_disconnected_all: 'Alle Anwendungen vom Konto von {username} getrennt{cause, select, logout_everywhere { durch Abmeldung an allen Orten} password_change { durch Ändern des Passworts} other {}}'
+        oauth_signed_in: 'Bei {client} mit dem Konto von {username} angemeldet'
 flarum-gdpr:
   lib:
     data:
       connectedapplications:
         anonymize_description: '=> flarum-gdpr.lib.data.connectedapplications.delete_description'
+        delete_description: 'Die von dir verbundenen Anwendungen wurden getrennt, und ihr Zugriff auf dein Konto wurde aufgehoben.'
+        export_description: 'Die Anwendungen, die du mit deinem Konto verknüpft hast, sowie welche Zugriffsrechte du ihnen gewährt hast und wann.'
 flarum-oauth-provider:
   admin:
     clients:
@@ -78,6 +88,10 @@ flarum-oauth-provider:
     scopes_empty_message: 'Zulässige Bereiche dürfen keine leere Liste sein. Lasse das Feld leer, um alle Bereiche zuzulassen, oder widerrufe die Berechtigung des Clients, um einen Bereich zu sperren.'
   forum:
     authorize_error:
+      error_code: 'Fehler:'
+      intro: '{client} konnte nicht autorisiert werden.'
+      intro_unknown: 'Die Anwendung konnte nicht autorisiert werden.'
+      not_redirected: 'Zu deiner Sicherheit wurdest du nicht an {host} weitergeleitet.'
       title: 'Autorisierung fehlgeschlagen'
     connected_apps:
       connected: Verbunden
@@ -88,9 +102,11 @@ flarum-oauth-provider:
       last_used: 'Zuletzt verwendet'
       never_used: Nie
       revoke_all_button: 'Alle widerrufen'
+      revoke_all_confirm: 'Zugriff für alle verbundenen Anwendungen widerrufen? Jede Anwendung wird abgemeldet und muss erneut um Erlaubnis bitten.'
       revoke_button: Widerrufen
       revoke_confirm: 'Zugriff für {client} widerrufen? Er wird abgemeldet und muss erneut um Erlaubnis bitten.'
       revoked: '{client} hat keinen Zugriff auf dein Konto mehr.'
+      revoked_all: 'Keine Anwendung hat mehr Zugriff auf dein Konto.'
     consent:
       approve_button: Genehmigen
       deny_button: Abbrechen
