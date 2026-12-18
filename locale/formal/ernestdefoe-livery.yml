@@ -4,5 +4,15 @@
 
 ernestdefoe-livery:
   admin:
+    palette:
+      base_bespoke: 'Bespoke Markenfarbe ({hex})'
+      base_custom: 'Eine von mir gewählte Farbe'
+      base_label: 'Beginne bei'
+      base_primary: 'Primärfarbe des Forums ({hex})'
+      base_secondary: 'Sekundärfarbe des Forums ({hex})'
     settings:
+      dark_auto: 'Automatisch anpassen'
+      dark_help: 'Genau wie im hellen Modus Flarum Tags darstellt. Die Option „Automatisch anpassen“ behält den Farbton jedes Tags bei, mildert ihn jedoch etwas ab, damit er sich gut in eine dunkle Seite einfügt. Die Einstellung kann im Dialogfeld „Tag bearbeiten“ für jedes Tag individuell festgelegt werden.'
+      dark_label: 'Tag-Farben im dunklen Modus'
+      dark_same: 'Wie im hellen Modus'
       heading: Forenweit
