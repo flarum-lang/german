@@ -6,6 +6,8 @@ ernestdefoe-livery:
   admin:
     palette:
       applied: '{count, plural, one {# Tag neu eingefärbt.} other {# Tags neu eingefärbt.}}'
+      apply: '{count, plural, =0 {Nichts anzuwenden} one {Auf # Tag anwenden} other {Auf # Tags anwenden}}'
+      apply_help: 'Gesperrte Tags behalten ihre Farben. Neu eingefärbte Tags erhalten wieder die automatischen Textfarben. Die letzten Änderungen können rückgängig gemacht werden, wobei die neuesten Änderungen zuerst angezeigt werden.'
       base_bespoke: 'Bespoke Markenfarbe ({hex})'
       base_custom: 'Eine von mir gewählte Farbe'
       base_label: 'Beginne bei'
@@ -13,15 +15,28 @@ ernestdefoe-livery:
       base_secondary: 'Sekundärfarbe des Forums ({hex})'
       heading: 'Jedes Tag einfärben'
       intro: 'Wähle eine Startfarbe und ein Farbschema aus. Es wird erst gespeichert, wenn du auf „Übernehmen“ klickst, und der Vorgang „Übernehmen“ kann rückgängig gemacht werden.'
+      only_uncolored: 'Nur Tags ohne Farbe'
       scheme_analogous: Analog
+      scheme_complementary: Komplementär
       scheme_label: Schema
       scheme_random: Zufällig
       scheme_spread: 'Gestreut (am deutlichsten)'
+      scheme_tonal: 'Ein Farbton'
+      scheme_triadic: Triadisch
+      shade_children: 'Untertags als Schattierung des Übertags'
+      shuffle: Mischen
+      undo: '{count, plural, one {Letzte Änderung rückgängig machen (# Tag, {time})} other {Letzte Änderung rückgängig machen (# Tags, {time})}}'
       undone: 'Letzte Änderung wurde rückgängig gemacht.'
     preview:
       dark: Dunkel
+      hard_to_read: 'Schwer lesbar (unter 4,5:1)'
       light: Hell
+      locked: Gesperrt
+      none: keine
       now: Aktuell
+      readable: 'Lesbar (4,5:1 oder höher)'
+      summary: '{changed, plural, one {# Tag wird geändert} other {# Tags werden geändert}}, {locked} gesperrt.'
+      summary_ok: 'Jeder Beschriftungstext weist einen Kontrast von mindestens 4,5:1 auf.'
       tag: Tag
     settings:
       auto_text_help: 'Wählt für jede Tag-Farbe anhand des tatsächlichen Kontrasts (WCAG) schwarzen oder weißen Text aus, da die von Flarum standardmäßig gewählte Einstellung den Text auf Mitteltönen wie Rot, Grün und Blau zu blass erscheinen lassen kann. Die Textfarbe des jeweiligen Tags hat immer Vorrang.'
