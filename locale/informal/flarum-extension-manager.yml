@@ -179,6 +179,7 @@ flarum-extension-manager:
     minor_update_confirmation:
       content: 'Dadurch werden auch alle anderen Erweiterungen/Pakete mit verfügbaren Updates aktualisiert.'
     page:
+      load_failed: 'Der Extension Manager konnte nicht geladen werden. Seine API hat nicht geantwortet – überprüfe die Browserkonsole und das Fehlerprotokoll deines Forums, um festzustellen, was schiefgelaufen ist.'
       try_again: 'Erneut versuchen'
     release_notes:
       title: '{name}: was ist neu seit {from}'
@@ -352,6 +353,7 @@ flarum-extension-manager:
         hours: 'vor {count, plural, one {# Stunde} other {# Stunden}}'
         minutes: 'vor {count, plural, one {# Minute} other {# Minuten}}'
       banner:
+        details: 'Das bedeutet jedoch nicht immer, dass du es installieren kannst – was sich sonst noch ändern muss und ob etwas die Installation verhindert, wird bei deiner Installationsanfrage geklärt.{checked, select, yes { Zuletzt geprüft {when}.} other {}}{uncheckable, plural, =0 {} one { # Paket konnte überhaupt nicht geprüft werden.} other { # Pakete konnten überhaupt nicht geprüft werden.}}'
         dismiss: 'Nicht jetzt'
         more: 'und {count} weitere'
         open: 'Näher ansehen'
@@ -362,12 +364,27 @@ flarum-extension-manager:
       check_overdue: 'Suche nach Aktualisierungen, um die neuesten Sicherheitskorrekturen und Funktionen für deine Erweiterungen zu erhalten.'
       checking: 'Wird geprüft…'
       core:
+        blocked: '{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} keine Version, die mit Flarum {version} kompatibel ist, sodass das Upgrade abgelehnt würde. Diese sind unten aufgeführt.'
         checking: '{count, plural, one {# weitere Erweiterung} other {# weitere Erweiterungen}} werden geprüft…'
         clear: 'Für jede installierte Erweiterung gibt es eine Version, die mit Flarum {version} kompatibel ist.'
+        confirm: 'Flarum von {from} auf {to} aktualisieren?{count, plural, =0 {} one { # unten aufgeführte Erweiterung wird dabei aktualisiert, da ihre aktuelle Version das neue Flarum nicht unterstützt.} other { # unten aufgeführten Erweiterungen werden dabei aktualisiert, da ihre aktuellen Versionen das neue Flarum nicht unterstützen.}} Sollte die Website danach nicht funktionieren, wird alles wieder zurückgesetzt.'
         current: 'Keine neuere Flarum-Version seit der letzten Überprüfung veröffentlicht.'
+        failed: 'Der Extension Manager konnte nicht ermitteln, was ein Upgrade von Flarum mit sich bringen würde. Es hat sich nichts geändert.'
         loading: 'Flarum wird geprüft…'
+        nightly:
+          button: 'Nightly Build ausprobieren'
+          confirm: 'Flarum und die darin enthaltenen Erweiterungen in den nächtlichen Entwicklungs-Build verschieben? Die Datenbankänderungen werden protokolliert, und mit „Aktualisierung rückgängig machen“ wird das Forum auf die aktuelle Version zurückgesetzt.'
+          help: 'Um zu testen, wie die nächste Version aussehen wird: Flarum und die darin enthaltenen Erweiterungen werden gemeinsam in den Entwicklungszweig verschoben. Nicht für ein Live-Forum geeignet.'
+          title: 'Nightly build.'
+        overrides: '{count, plural, one {Diese Erweiterung ersetzt einen Teil von Flarum selbst, daher reicht es nicht aus, zu sagen, dass sie Flarum {version} unterstützt: Ihre Version ist auf die Flarum-Version eingefroren, für die sie geschrieben wurde.} other {Diese Erweiterungen ersetzen Teile von Flarum selbst, daher reicht es nicht aus, zu sagen, dass sie Flarum {version} unterstützen: Ihre Versionen sind auf die Flarum-Version eingefroren, für die sie geschrieben wurden.}} Sollte die Aktualisierung die Website lahmlegen, wird die ursprüngliche Version wiederhergestellt. Wende dich zunächst an {count, plural, one {den Autor} other {die Autoren}} oder entferne {count, plural, one {es} other {sie}} für die Aktualisierung; eine Deaktivierung reicht nicht aus, da Composer die Kopie weiterhin lädt.'
+        preflight: 'Es wird geprüft, welche deiner Erweiterungen mit Flarum {version} kompatibel sind…'
+        row_blocked: 'keine Version für dieses Flarum — benötigt {requires}'
+        row_overrides: 'ersetzt {classes}'
+        row_unknown: 'konnte nicht geprüft werden'
+        row_updating: 'wird auf {version} aktualisieren'
         running: 'Dieses Forum verwendet Flarum {version}.'
         update_to: 'Flarum auf {version} aktualisieren'
+        updating_too: '{count, plural, one {# Erweiterung} other {# Erweiterungen}} werden gleichzeitig aktualisiert, da ihre aktuelle Version das neue Flarum nicht unterstützt.'
       core_newer: 'Von Flarum selbst gibt es eine neuere Version.'
       flarum: 'Flarum Core'
       global_update_successful: 'Alle Pakete erfolgreich aktualisiert.'
