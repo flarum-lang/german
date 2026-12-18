@@ -56,7 +56,7 @@ fof-drafts:
       schedule_time_preview: 'Dieser Entwurf wird automatisch am <b>{datetime}</b> veröffentlicht.'
       schedule_time_preview_formatter: LLLL
       schedule_time_preview_invalid: 'Ungültiges Datum und/oder ungültige Zeit'
-      scheduled_error: 'Konnte Beitrag nicht veröffentlichen wegen: {error}.'
+      scheduled_error: 'Veröffentlichung des Beitrags konnte nicht geplant werden: {error}'
       scheduled_text: 'Beitrag wird am {datetime} veröffentlicht.'
       text: 'Plane die automatische Veröffentlichung deines Entwurfs!'
       title: 'Entwurf planen'

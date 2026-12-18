@@ -182,6 +182,9 @@ flarum-extension-manager:
       load_failed: 'Der Extension Manager konnte nicht geladen werden. Seine API hat nicht geantwortet – überprüfe die Browserkonsole und das Fehlerprotokoll deines Forums, um festzustellen, was schiefgelaufen ist.'
       try_again: 'Erneut versuchen'
     release_notes:
+      empty_release: 'Zu dieser Version wurden keine Anmerkungen verfasst.'
+      none: 'Für diese Versionen wurden auf GitHub keine Versionshinweise veröffentlicht.'
+      on_github: 'Versionen auf GitHub anzeigen'
       title: '{name}: was ist neu seit {from}'
     required_php_functions: "Der Erweiterungsmanager erfordert, dass die folgenden PHP-Funktionen aktiviert sind: <code>{functions}</code>. Wenn du keinen Zugriff auf die PHP-Konfiguration hast, wende dich bitte an deinen Hosting-Anbieter.\n"
     run:

@@ -6,3 +6,23 @@ ernestdefoe-pacer:
   admin:
     permissions:
       bypass: 'Diskussionen ohne Beitragslimit starten'
+    rules:
+      add_group_button: 'Gruppe hinzufügen'
+      delete_button: 'Limit löschen'
+      empty: 'Noch keine Limits.'
+      group_placeholder: 'Gruppe auswählen'
+      max_label: Diskussionen
+      no_limit: 'Ohne Limit'
+      remove_button: Entfernen
+      save_button: Speichern
+      saved: Gespeichert.
+      tag_label: Tag
+      tag_placeholder: 'Tag auswählen'
+      unit_days: Tage
+      unit_hours: Stunden
+  api:
+    unknown_group: 'Es gibt keine Gruppe mit der ID {id}.'
+  lib:
+    in_days: '{count, plural, one {in # Tag} other {in # Tagen}}'
+    in_hours: '{count, plural, one {in # Stunde} other {in # Stunden}}'
+    in_minutes: '{count, plural, one {in # Minute} other {in # Minuten}}'
