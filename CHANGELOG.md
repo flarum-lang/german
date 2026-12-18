@@ -23,6 +23,7 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`ernestdefoe/bingo`](https://github.com/ernestdefoe/bingo) (84 added, 31% complete)
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (50 added, 93% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (120 added, 86% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
@@ -33,7 +34,7 @@ CHANGELOG
 * [`flarum/mentions`](https://github.com/flarum/mentions) (2 added, 100% complete)
 * [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (28 added, 95% complete)
 * [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (2 added, 100% complete)
-* [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) (6 added, 2 changed, 80% complete)
+* [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) (12 added, 2 changed, 85% complete)
 * [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (12 added, 100% complete)
 * [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (2 added, 100% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (2 added, 100% complete)
