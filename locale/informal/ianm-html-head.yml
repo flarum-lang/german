@@ -6,11 +6,14 @@ ianm-html-head:
   admin:
     create_button: Hinzufügen
     help:
-      cache: 'Das gerenderte HTML wird beim Speichern zwischengespeichert. Änderungen werden sofort wirksam, ohne dass der gesamte Forum-Cache geleert werden muss.'
+      cache: 'Der HTML-Code wird beim Speichern erstellt und zwischengespeichert, sodass beim Laden der Seite keine zusätzlichen Datenbankabfragen erforderlich sind. Änderungen werden sofort übernommen, ohne dass der Cache des Forums geleert werden muss.'
+      cache_title: Zwischenspeicherung
       intro: 'Füge benutzerdefinierte Tags hinzu, die in den HTML-Code deines Forums eingebunden werden sollen. Die Elemente werden zwischengespeichert und effizient bereitgestellt – beim Laden der Seite sind keine Datenbankabfragen erforderlich.'
       location: 'Elemente können am Kopf oder am Ende des Seiten-Bodys eingefügt werden.'
-      pages: 'Jeder Eintrag kann sich auf das Forum-Frontend, das Admin-Panel oder beides beziehen.'
-      preconnect: 'Für Link- und Script-Tags, die auf externe Quellen verweisen, werden automatisch „preconnect“- und „dns-prefetch“-Hinweise generiert, wodurch die Verbindung bereits aufgebaut wird, bevor der Browser sie benötigt.'
+      pages: 'Jeder Eintrag kann im Forum, im Admin-Bereich oder in beiden Bereichen hinzugefügt werden.'
+      pages_title: 'Forum und Admin-Bereich'
+      preconnect: 'Links und Skripte von anderen Domänen erhalten automatisch „preconnect“- und „dns-prefetch“-Hinweise, sodass der Browser die Verbindung herstellt, bevor er sie benötigt. Jede Domäne erhält einen Satz von Hinweisen im „head“-Bereich, unabhängig davon, wie viele Elemente darauf zugreifen. Um die Hinweise für eine Domäne selbst zu steuern, füge ein eigenes „preconnect“- oder „dns-prefetch“-Tag dafür hinzu: Die automatischen Hinweise werden dann ignoriert.'
+      preconnect_title: Ressourcen-Hinweise
     modal:
       create_title: 'Erstelle ein Kopf-Element'
       description_help: 'Eine Beschriftung zu deiner Orientierung – wird nicht in die Seite eingebunden.'
@@ -51,7 +54,7 @@ ianm-html-head:
       preview_label: Vorschau
       raw:
         content_label: HTML
-        help_text: 'Gib reinen HTML-Code ein. Für alle hier gefundenen Cross-Origin-Links oder Skript-Tags werden automatisch Preconnect-Hinweise generiert. Die Sortierreihenfolge und die Umschaltfunktion funktionieren wie gewohnt, aber typspezifische Funktionen (fetchpriority, defer usw.) sind nicht verfügbar – verwende einen strukturierten Typ, wenn diese benötigt werden.'
+        help_text: 'Gib reinen HTML-Code ein. Links und Skripte von anderen Domains erhalten automatisch „Preconnect“-Hinweise. Die Sortierreihenfolge und die Umschaltfunktion funktionieren wie gewohnt, aber typspezifische Funktionen (fetchpriority, defer usw.) sind nicht verfügbar – verwende einen strukturierten Typ, wenn du diese benötigst.'
       save_button: Speichern
       script:
         async_help: 'Das Skript wird sofort nach dem Herunterladen ausgeführt, ohne dass die Reihenfolge beachtet wird. Am besten geeignet für eigenständige Skripte wie beispielsweise Analyse-Skripte.'
@@ -79,8 +82,10 @@ ianm-html-head:
       type_label: Typ
     sections:
       foot:
+        description: 'Wird am Ende des Hauptteils, nach dem Seiteninhalt, eingefügt. Am besten geeignet für Skripte, die warten können, sowie für Anzeigen- oder Widget-Code, der eigenes HTML enthält.'
         label: Fußzeile
       head:
+        description: 'Wird im Kopfbereich eingefügt, bevor die Seite gerendert wird. Am besten geeignet für Meta-Tags, Stile und Skripte, die frühzeitig ausgeführt werden müssen. HTML-Code, der etwas auf der Seite anzeigt, wie beispielsweise ein „div“-Element, gehört in die Fußzeile.'
         label: Kopf
     table:
       active_label: Aktiv
@@ -89,7 +94,7 @@ ianm-html-head:
       description_label: Beschreibung
       drag_handle: 'Zum Neuanordnen ziehen'
       edit_button: Bearbeiten
-      empty_text: 'Noch keine Einträge. Klicke auf „Hinzufügen“, um deinen ersten Eintrag hinzuzufügen.'
+      empty_text: 'Noch keine Einträge.'
       header_label: Header-Element
       location_label: Standort
       pages_label: Seiten

@@ -81,6 +81,12 @@ fof-geoip:
       test_status_label: 'Status:'
       test_timestamp_label: 'Zeitstempel:'
       testing: 'Wird getestet...'
+      tile_attribution_help: 'Gib den von deinem Kartenanbieter geforderten Verweis als einfachen Text ein. Maps verweist außerdem auf OpenStreetMap als Quelle für die Geokodierung.'
+      tile_attribution_invalid: 'Gib die Quellenangabe für die Kartenkacheln als einfachen Text ein.'
+      tile_attribution_label: 'Attribution der Kartenkacheln'
+      tile_url_help: 'Verwende eine öffentliche URL für eine Rasterkachel oder einen Pfad auf dieser Website, z. B. <code>{example}</code>. Lasse das Feld leer, um OpenStreetMap zu verwenden. Personen, die IP-Details einsehen können, können diese URL und alle darin enthaltenen Schlüssel sehen.'
+      tile_url_invalid: 'Gib eine HTTP(S)-Kachel-URL oder einen Pfad ein, der mit „/“ beginnt, und verwende dabei die im Beispiel gezeigten Koordinatenplatzhalter.'
+      tile_url_label: 'URL-Vorlage für Kartenkacheln'
   forum:
     alerts:
       ip_copied: 'Kopierte IP-Adresse'

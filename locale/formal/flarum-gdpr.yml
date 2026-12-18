@@ -124,6 +124,8 @@ flarum-gdpr:
       confirmed_at: 'Bestätigt: {date}'
       deletion_button: 'Benutzer löschen'
       eligible_at: 'Für die automatische Verarbeitung geeignet: {date}'
+      kept_anonymization: '{username} wollte den Nutzer anonymisieren, was jedoch fehlgeschlagen ist. Bei der automatischen Verarbeitung wird diese Methode erneut angewendet.'
+      kept_deletion: '{username} wollte den Nutzer löschen, was jedoch fehlgeschlagen ist. Bei der automatischen Verarbeitung wird diese Methode erneut angewendet.'
       requested_at: 'Angefordert: {date}'
       text: '{name} hat die Löschung seines Kontos beantragt.'
       title: 'Löschantrag bearbeiten'

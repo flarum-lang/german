@@ -9,6 +9,7 @@ fof-online-users-widget:
     settings:
       cache_ttl: 'Dauer des Zwischenspeicherns der Benutzerliste (in Sekunden)'
       last_seen_interval: 'Zeitintervall nach letzter Aktivität, während dessen ein Benutzer als online gilt (in Minuten)'
+      last_seen_interval_help: 'Mindestens 4, was auch dann gilt, wenn dieser Wert niedriger ist. Flarum speichert den Zeitpunkt, zu dem jemand zuletzt gesehen wurde, höchstens alle 3 Minuten; bei einem kürzeren Intervall würden aktive Nutzer daher ständig kommen und gehen.'
       max_users: 'Maximal angezeigte Benutzer'
   forum:
     widget:
