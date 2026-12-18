@@ -13,7 +13,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`ernestdefoe/livery`](https://github.com/ernestdefoe/livery) (1% complete)
+* [`ernestdefoe/livery`](https://github.com/ernestdefoe/livery) (15% complete)
 * [`ernestdefoe/pacer`](https://github.com/ernestdefoe/pacer) (2% complete)
 * [`fof/pinned-posts`](https://github.com/FriendsOfFlarum/pinned-posts) (70% complete)
 * [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
