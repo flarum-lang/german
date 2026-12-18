@@ -2,6 +2,12 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-pinned-posts/de/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      post:
+        pinned: '{post} von {postuser} in {discussion} angeheftet'
+        unpinned: '{post} von {postuser} in {discussion} nicht mehr angeheftet'
 fof-pinned-posts:
   admin:
     permissions:
@@ -23,3 +29,8 @@ fof-pinned-posts:
     post:
       pinned: Angeheftet
       pinned_by: 'Angeheftet von {username}'
+    post_controls:
+      pin_button: 'Oben anheften'
+      unpin_button: 'Nicht mehr anheften'
+    settings:
+      notify_post_pinned_label: 'Jemand heftet einen meiner Beiträge an'

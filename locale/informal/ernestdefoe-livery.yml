@@ -5,12 +5,27 @@
 ernestdefoe-livery:
   admin:
     palette:
+      applied: '{count, plural, one {# Tag neu eingefärbt.} other {# Tags neu eingefärbt.}}'
       base_bespoke: 'Bespoke Markenfarbe ({hex})'
       base_custom: 'Eine von mir gewählte Farbe'
       base_label: 'Beginne bei'
       base_primary: 'Primärfarbe des Forums ({hex})'
       base_secondary: 'Sekundärfarbe des Forums ({hex})'
+      heading: 'Jedes Tag einfärben'
+      intro: 'Wähle eine Startfarbe und ein Farbschema aus. Es wird erst gespeichert, wenn du auf „Übernehmen“ klickst, und der Vorgang „Übernehmen“ kann rückgängig gemacht werden.'
+      scheme_analogous: Analog
+      scheme_label: Schema
+      scheme_random: Zufällig
+      scheme_spread: 'Gestreut (am deutlichsten)'
+      undone: 'Letzte Änderung wurde rückgängig gemacht.'
+    preview:
+      dark: Dunkel
+      light: Hell
+      now: Aktuell
+      tag: Tag
     settings:
+      auto_text_help: 'Wählt für jede Tag-Farbe anhand des tatsächlichen Kontrasts (WCAG) schwarzen oder weißen Text aus, da die von Flarum standardmäßig gewählte Einstellung den Text auf Mitteltönen wie Rot, Grün und Blau zu blass erscheinen lassen kann. Die Textfarbe des jeweiligen Tags hat immer Vorrang.'
+      auto_text_label: 'Barrierefreiheit des Tag-Textes'
       dark_auto: 'Automatisch anpassen'
       dark_help: 'Genau wie im hellen Modus Flarum Tags darstellt. Die Option „Automatisch anpassen“ behält den Farbton jedes Tags bei, mildert ihn jedoch etwas ab, damit er sich gut in eine dunkle Seite einfügt. Die Einstellung kann im Dialogfeld „Tag bearbeiten“ für jedes Tag individuell festgelegt werden.'
       dark_label: 'Tag-Farben im dunklen Modus'
