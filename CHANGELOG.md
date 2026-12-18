@@ -26,7 +26,7 @@ CHANGELOG
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (50 added, 93% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (120 added, 86% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
-* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (14 added, 2 changed, 56% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (46 added, 2 changed, 59% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (2 added, 100% complete)
 * [`flarum/gdpr`](https://github.com/flarum/gdpr) (10 added, 100% complete)
 * [`flarum/mcp`](https://github.com/flarum/mcp) (14 added, 82% complete)
