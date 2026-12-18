@@ -7,9 +7,27 @@ ernestdefoe-bingo:
     permissions:
       create: 'Bingo-Spiele organisieren'
       play: 'Bingo spielen'
+      view: 'Bingospiele ansehen'
     settings:
       nav: '„Bingo“ in der Seitenleiste des Forums anzeigen'
   forum:
+    calls:
+      accept: Annehmen
+      accepted: Zählt
+      dispute: Anfechten
+      dispute_title: 'Dieses Bingo anfechten'
+      pending: 'Warte auf den Spielleiter'
+      reject: Ablehnen
+      reject_title: 'Dieses Bingo ablehnen'
+      rejected: Abgewiesen
+      uphold: Behalten
+    card:
+      bingo: Bingo!
+      free: Kostenlos
+      label: 'Deine Bingokarte'
+      open_page: 'Spielseite öffnen'
+      over: 'Das Spiel ist vorbei.'
+      won: 'Du wurdest {place}! 🎉'
     clock:
       ended: 'Endete {time}'
       ends_in: 'Endet in {time}'
@@ -22,7 +40,39 @@ ernestdefoe-bingo:
       board: Gewinner
       board_medal: '{place} ×{count}'
       create: 'Neues Spiel'
+      live: 'Jetzt live'
+      load_error: 'Bingo konnte nicht geladen werden. Bitte versuche es erneut.'
+      mine_bingo: 'Du hast ein Bingo!'
+      more: 'Mehr anzeigen'
+      past: Abgeschlossen
       title: Bingo
+      upcoming: Anstehend
+    join:
+      button: 'Erhalte meine Karte'
+      log_in: 'Anmelden, um zu spielen'
+      over: 'Das Spiel ist vorbei.'
+      title: 'Erhalte deine Karte'
+    leaders:
+      away: '{count} übrig'
+      away_one: 'Einen davor'
+      one_away: '{count} Spieler sind einen davor!'
+    line:
+      column: 'die Spalte {letter}'
+      diagonal: 'eine Diagonale'
+      row: 'Zeile {n}'
     manage:
+      delete: Löschen
       edit: Bearbeiten
+      end: 'Jetzt aufhören'
+      start: 'Jetzt beginnen'
     nav: Bingo
+    place:
+      1: '1. Platz'
+      2: '2. Platz'
+      3: '3. Platz'
+    reason:
+      send: Absenden
+    status:
+      finished: Abgeschlossen
+      live: Live
+      upcoming: Anstehend

@@ -35,6 +35,7 @@ fof-drafts:
     composer:
       discard_empty_draft_alert: 'Leeren Entwurf verwerfen?'
       exit_alert: 'Änderungen am Entwurf verwerfen?'
+      keep_empty_draft_button: 'Entwurf behalten'
       saved: Gespeichert!
       saving: 'Wird gespeichert…'
       title: 'Entwurf speichern'
@@ -49,6 +50,9 @@ fof-drafts:
       scheduled_icon_tooltip_formatter: 'L [at] LT'
       title: Entwürfe
       tooltip: '=> fof-drafts.forum.dropdown.title'
+    reply_draft_preview:
+      content_label: Entwurfstext
+      title: 'Gespeicherte Antwort'
     schedule_draft_modal:
       no_title_error: 'Für die Planung einer Veröffentlichung muss ein Diskussionstitel angegeben werden.'
       reschedule_button: 'Plan aktualisieren'
