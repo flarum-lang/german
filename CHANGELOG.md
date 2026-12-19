@@ -13,7 +13,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`ernestdefoe/livery`](https://github.com/ernestdefoe/livery) (56% complete)
+* [`ernestdefoe/livery`](https://github.com/ernestdefoe/livery) (100% complete)
 * [`ernestdefoe/pacer`](https://github.com/ernestdefoe/pacer) (47% complete)
 * [`fof/pinned-posts`](https://github.com/FriendsOfFlarum/pinned-posts) (100% complete)
 * [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
@@ -27,21 +27,22 @@ CHANGELOG
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (50 added, 93% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (120 added, 86% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
-* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (52 added, 2 changed, 59% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (76 added, 2 changed, 61% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (2 added, 100% complete)
 * [`flarum/gdpr`](https://github.com/flarum/gdpr) (10 added, 100% complete)
 * [`flarum/mcp`](https://github.com/flarum/mcp) (14 added, 82% complete)
 * [`flarum/mentions`](https://github.com/flarum/mentions) (2 added, 100% complete)
-* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (28 added, 95% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (36 added, 100% complete)
 * [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (2 added, 100% complete)
-* [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) (12 added, 2 changed, 85% complete)
+* [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) (30 added, 6 changed, 100% complete)
 * [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (12 added, 100% complete)
 * [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (2 added, 100% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (2 added, 100% complete)
 * [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (4 changed, 100% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (2 added, 1 changed, 100% complete)
+* [`forumaker/yandex-smartcaptcha`](https://github.com/forumaker/Yandex-SmartCaptcha) (8 added, 100% complete)
 * [`ianm/html-head`](https://github.com/imorland/html-head) (18 added, 10 changed, 100% complete)
-* [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (6 added, 79% complete)
+* [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (36 added, 89% complete)
 
 
 All changes: [2.0.40...2.0.41](https://github.com/flarum-lang/german/compare/2.0.40...2.0.41).
