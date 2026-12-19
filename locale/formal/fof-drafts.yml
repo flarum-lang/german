@@ -12,7 +12,9 @@ fof-default-user-preferences:
   admin:
     settings:
       draftAutosaveEnable: 'Automatisches Speichern von Entwürfen standardmäßig aktivieren'
+      draftAutosaveEnable-help: 'Wenn aktiviert, werden die Entwürfe neuer Nutzer während des Schreibens automatisch gespeichert. Benutzer können dies in ihren Einstellungen ändern.'
       draftAutosaveInterval: 'Standardmäßiges Intervall für automatisches Speichern (Sekunden)'
+      draftAutosaveInterval-help: 'Wie oft (in Sekunden) der Entwurf eines neuen Nutzers gespeichert wird, wenn die automatische Speicherung aktiviert ist. Benutzer können dies in ihren Einstellungen ändern.'
 fof-drafts:
   admin:
     permissions:
@@ -28,8 +30,12 @@ fof-drafts:
     scheduled_in_past_error: 'Ein Entwurf kann nicht für einen Zeitpunkt in der Vergangenheit geplant werden.'
   console:
     cannot_reply_error: 'Entwurf übersprungen: Du kannst auf diese Diskussion nicht mehr antworten.'
+    cannot_schedule_error: 'Entwurf übersprungen: Du hast keine Berechtigung mehr, Entwürfe zu planen.'
     cannot_start_discussion_error: 'Entwurf übersprungen: Du hast keine, Diskussionen zu starten.'
     no_title_error: 'Entwurf übersprungen: Titel der Diskussion fehlt.'
+    not_found_error: 'Entwurf übersprungen: Das, worauf er sich bezieht – beispielsweise ein Tag –, existiert nicht mehr.'
+    permission_denied_error: 'Entwurf übersprungen: Du hast keine Berechtigung, ihn zu veröffentlichen.'
+    publish_failed_error: 'Entwurf übersprungen: er konnte nicht veröffentlicht werden.'
     scheduled_drafts_disabled: 'Geplante Entwürfe sind derzeit in den Einstellungen deaktiviert.'
   forum:
     composer:
@@ -45,17 +51,20 @@ fof-drafts:
       delete_all_button: 'Alle Entwürfe löschen'
       delete_button: 'Entwurf löschen'
       empty_text: 'Sie haben keine Entwürfe gespeichert'
-      schedule_button: 'Entwurf planen'
+      schedule_button: '=> fof-drafts.ref.schedule_draft'
       scheduled_icon_tooltip: 'Geplant für {datetime}'
       scheduled_icon_tooltip_formatter: 'L [at] LT'
       title: Entwürfe
       tooltip: '=> fof-drafts.forum.dropdown.title'
     reply_draft_preview:
+      cannot_reply: 'Du kannst auf diese Diskussion nicht mehr antworten. Du kannst deinen Entwurf unten jedoch weiterhin kopieren.'
       content_label: Entwurfstext
+      discussion_unavailable: 'Die ursprüngliche Diskussion ist nicht mehr verfügbar. Du kannst deinen Entwurf jedoch weiterhin unten kopieren.'
       title: 'Gespeicherte Antwort'
     schedule_draft_modal:
       no_title_error: 'Für die Planung einer Veröffentlichung muss ein Diskussionstitel angegeben werden.'
       reschedule_button: 'Plan aktualisieren'
+      reschedule_hint: 'Neu planen, um es erneut zu versuchen.'
       schedule_button: Planen
       schedule_time_preview: 'Dieser Entwurf wird automatisch am <b>{datetime}</b> veröffentlicht.'
       schedule_time_preview_formatter: LLLL
@@ -63,7 +72,7 @@ fof-drafts:
       scheduled_error: 'Veröffentlichung des Beitrags konnte nicht geplant werden: {error}'
       scheduled_text: 'Beitrag wird am {datetime} veröffentlicht.'
       text: 'Plane die automatische Veröffentlichung deines Entwurfs!'
-      title: 'Entwurf planen'
+      title: '=> fof-drafts.ref.schedule_draft'
       unschedule_button: 'Plan entfernen'
       unschedule_warning: 'Bist du sicher, dass du die Planung dieses Entwurfes aufheben willst?'
     user:

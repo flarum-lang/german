@@ -4,6 +4,25 @@
 
 ernestdefoe-livery:
   admin:
+    edit_tag:
+      dark_custom: 'Eine Farbe meiner Wahl'
+      dark_default: 'Forumeinstellung ({choice})'
+      dark_label: 'Farbe im dunklen Modus'
+      dark_placeholder: 'Im dunklen Modus'
+      fix_contrast: 'Passe die Farbe an, um das Problem zu beheben'
+      light_placeholder: 'Im hellen Modus'
+      lock_help: 'Bei „Jedes Tag einfärben“ wird ein gesperrtes Tag übersprungen.'
+      lock_label: 'Die Farbe dieses Tages sperren'
+      low_contrast: 'Der Text erreicht nur einen Kontrast von {ratio}:1; 4,5:1 ist das Minimum für lesbaren Text.'
+      on_dark: Dunkel
+      on_light: Hell
+      preview_needs_color: 'Wähle eine Farbe aus, um eine Vorschau anzuzeigen.'
+      random: Zufällig
+      random_dark: Dunkel
+      random_light: Hell
+      text_auto: Automatisch
+      text_custom: 'Meine eigenen Farben'
+      text_label: Textfarbe
     palette:
       applied: '{count, plural, one {# Tag neu eingefärbt.} other {# Tags neu eingefärbt.}}'
       apply: '{count, plural, =0 {Nichts anzuwenden} one {Auf # Tag anwenden} other {Auf # Tags anwenden}}'
@@ -14,7 +33,7 @@ ernestdefoe-livery:
       base_primary: 'Primärfarbe des Forums ({hex})'
       base_secondary: 'Sekundärfarbe des Forums ({hex})'
       heading: 'Jedes Tag einfärben'
-      intro: 'Wähle eine Startfarbe und ein Farbschema aus. Es wird erst gespeichert, wenn du auf „Übernehmen“ klickst, und der Vorgang „Übernehmen“ kann rückgängig gemacht werden.'
+      intro: 'Wähle eine Startfarbe und ein Farbschema aus. Die Farben werden erst gespeichert, wenn du auf „Übernehmen“ klickst, und der Vorgang „Übernehmen“ kann rückgängig gemacht werden. Mit dem Vorhängeschloss neben einem Tag kannst du dieses sofort sperren oder entsperren: Ein gesperrtes Tag behält seine Farben bei.'
       only_uncolored: 'Nur Tags ohne Farbe'
       scheme_analogous: Analog
       scheme_complementary: Komplementär
@@ -31,13 +50,16 @@ ernestdefoe-livery:
       dark: Dunkel
       hard_to_read: 'Schwer lesbar (unter 4,5:1)'
       light: Hell
+      lock: '{name} sperren: Behält bei "Jedes Tag einfärben" seine Farbe'
       locked: Gesperrt
       none: keine
       now: Aktuell
       readable: 'Lesbar (4,5:1 oder höher)'
       summary: '{changed, plural, one {# Tag wird geändert} other {# Tags werden geändert}}, {locked} gesperrt.'
+      summary_low: '{count, plural, one {# Bezeichnung hat} other {# Bezeichnungen haben}} ein Kontrastverhältnis unter 4,5:1; aktiviere die Option „Barrierefreiheit des Tag-Textes“ oder weise diesen Tags eine eigene Textfarbe zu.'
       summary_ok: 'Jeder Beschriftungstext weist einen Kontrast von mindestens 4,5:1 auf.'
       tag: Tag
+      unlock: '{name} freigeben: "Jedes Tag einfärben" kann es einfärben'
     settings:
       auto_text_help: 'Wählt für jede Tag-Farbe anhand des tatsächlichen Kontrasts (WCAG) schwarzen oder weißen Text aus, da die von Flarum standardmäßig gewählte Einstellung den Text auf Mitteltönen wie Rot, Grün und Blau zu blass erscheinen lassen kann. Die Textfarbe des jeweiligen Tags hat immer Vorrang.'
       auto_text_label: 'Barrierefreiheit des Tag-Textes'
@@ -46,3 +68,12 @@ ernestdefoe-livery:
       dark_label: 'Tag-Farben im dunklen Modus'
       dark_same: 'Wie im hellen Modus'
       heading: Forenweit
+  api:
+    already_undone: 'Die Änderung wurde bereits rückgängig gemacht.'
+    bad_color: 'Jede Farbe muss ein sechsstelliger Hex-Farbcode sein, wie beispielsweise #3a7bd5.'
+    busy: 'Eine weitere Farbänderung wird gerade gespeichert. Versuche es in einem Moment erneut.'
+    locked_tag: 'Eines der Tags ist gesperrt. Lade die Seite neu und versuche es erneut.'
+    nothing_to_apply: 'Es sind keine Tag-Farben zuzuweisen.'
+    too_many: 'Mit „Livery“ lassen sich bis zu {max} Tags in einem Schritt neu einfärben. Sperre einige Tags oder aktiviere die Option „Nur Tags ohne Farbe“ und wende die Änderung erneut an.'
+    undo_newest_first: 'Es kann nur die zuletzt vorgenommene Änderung rückgängig gemacht werden. Mache zuerst die jüngste Änderung rückgängig.'
+    unknown_tag: 'Eines der Tags existiert nicht mehr. Lade die Seite neu und versuche es erneut.'

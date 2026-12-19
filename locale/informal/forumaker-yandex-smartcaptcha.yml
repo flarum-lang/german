@@ -10,15 +10,19 @@ forumaker-yandex-smart-captcha:
     settings:
       create_here: 'Erstelle ein Captcha {link}, um deine Schlüssel zu erhalten'
       here: hier
+      invisible_help: 'Kein Kontrollkästchen: Die Überprüfung erfolgt beim Absenden des Formulars, und nur verdächtige Besucher erhalten eine Sicherheitsabfrage. Stattdessen zeigt Yandex in der Ecke der Seite einen kleinen Hinweis zur Datenverarbeitung an.'
       server_key: Serverschlüssel
       server_key_help: 'Geheimer Schlüssel'
       signin: 'Bei der Anmeldung anzeigen'
       signin_help: 'Bei der Anmeldung Captcha anfordern'
+      signin_invisible: 'Unsichtbares Captcha bei der Anmeldung'
       signup: 'Bei der Registrierung anzeigen'
       signup_help: 'Bei der Registrierung eines Kontos Captcha anfordern'
+      signup_invisible: 'Unsichtbares Captcha bei der Registrierung'
       site_key: Seitenschlüssel
       site_key_help: 'Öffentlicher Schlüssel'
   forum:
     validation:
+      captcha_failed: 'Das Captcha konnte nicht geladen werden. Bitte überprüfe deine Internetverbindung und versuche es erneut.'
       captcha_invalid: 'Bitte bestätige, dass du kein Roboter bist'
       captcha_required: 'Bitte bestätige, dass du kein Roboter bist'

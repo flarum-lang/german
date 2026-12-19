@@ -180,14 +180,20 @@ flarum-extension-manager:
       content: 'Dadurch werden auch alle anderen Erweiterungen/Pakete mit verfügbaren Updates aktualisiert.'
     page:
       load_failed: 'Der Extension Manager konnte nicht geladen werden. Seine API hat nicht geantwortet – überprüfe die Browserkonsole und das Fehlerprotokoll deines Forums, um festzustellen, was schiefgelaufen ist.'
+      load_timeout: 'Die Seite des Extension Managers wurde nicht vollständig geladen. An deiner Website oder deinen Erweiterungen liegt kein Fehler vor; irgendetwas verhindert, dass diese Seite mit dem Forum kommunizieren kann. In der Browserkonsole kannst du nachsehen, woran das liegt.'
       try_again: 'Erneut versuchen'
     release_notes:
       empty_release: 'Zu dieser Version wurden keine Anmerkungen verfasst.'
+      failed: 'Die Versionshinweise konnten gerade nicht von GitHub geladen werden.'
       none: 'Für diese Versionen wurden auf GitHub keine Versionshinweise veröffentlicht.'
       on_github: 'Versionen auf GitHub anzeigen'
       title: '{name}: was ist neu seit {from}'
     required_php_functions: "Der Erweiterungsmanager erfordert, dass die folgenden PHP-Funktionen aktiviert sind: <code>{functions}</code>. Wenn du keinen Zugriff auf die PHP-Konfiguration hast, wende dich bitte an deinen Hosting-Anbieter.\n"
     run:
+      abandoned:
+        intro: '{count, plural, one {Ein Paket} other {# Pakete}} in dieser {mode, select, install {Installation} other {Aktualisierung}} {count, plural, one {wurde} other {wurden}} verworfen.'
+        no_replacement: '{package}: Es wurde kein Ersatz angegeben'
+        replaced: '{package}: verwende stattdessen {replacement}'
       another_driver: 'Ein Hintergrundprozess führt gerade den nächsten Schritt aus, daher überwacht diese Seite lediglich.'
       details: 'Details zur Aktualisierung'
       dismiss: Verwerfen
@@ -195,6 +201,7 @@ flarum-extension-manager:
       failed: 'Aktualisierung abgebrochen'
       failed_at: 'Abgebrochen während: {step}'
       failed_at_step: 'Abgebrochen während: {phase} → {step}'
+      nothing_moved: 'Seit ein paar Minuten hat sich nichts getan. Das ist normal, während Composer gerade etwas ausarbeitet; sollte es so bleiben, solltest du einen Blick auf das untenstehende Protokoll werfen.'
       phases:
         apply: 'Dateien werden ausgetauscht'
         fetch: 'Wird heruntergeladen'
@@ -202,6 +209,7 @@ flarum-extension-manager:
         plan: 'Ermitteln, was sich ändern wird'
       phases_label: Fortschritt
       reload_page: 'Seite neu laden'
+      reload_page_why: 'Auf dieser Seite werden bis zum Neuladen weiterhin der Code und die Versionsnummern der vorherigen Versionen angezeigt.'
       roll_back: 'Diese Aktualisierung rückgängig machen'
       rolled_back: 'Aktualisierung rückgängig gemacht'
       rolling_back: 'Wird rückgängig gemacht…'
@@ -214,9 +222,11 @@ flarum-extension-manager:
         check_the_site_again: 'Erneute Überprüfung der Website'
         code_cache: 'PHP Code-Cache leeren'
         migrations: 'Datenbank-Migration ausführen'
+        put_the_new_files_in_place: 'Neue Dateien an ihren Platz verschieben'
         register: 'Composer-Einträge aktualisieren'
         tidy_the_trash: 'Aufräumen alter Kopien'
         work_out_what_changes: 'Ermitteln, was sich ändern wird'
+      stop: 'Aktualisierung stoppen'
       target:
         install: '{packages} wird installiert'
         more: '{shown} und {count} weitere'
@@ -430,7 +440,10 @@ flarum-extension-manager:
       plan_unreadable: 'Der Plan für diese Aktualisierung unter {path} konnte nicht gelesen werden, sodass die Aktualisierung an dieser Stelle abgebrochen wurde. Möglicherweise ist die Festplatte voll: Schaffe etwas Speicherplatz, mache dann die Änderungen rückgängig und beginne erneut.'
       plan_unwritable: 'Der Plan konnte nicht unter {path} gespeichert werden. Bitte überprüfe, ob der Speicherplatz nicht erschöpft ist und ob das Verzeichnis beschreibbar ist. Es wurden keine Änderungen vorgenommen.'
       registered: 'Composer ist nun über die Änderung informiert'
+      reread_done: 'Der Webserver hat die neuen Dateien erneut eingelesen.'
+      resolve_failed: 'Composer konnte eine Aktualisierung nicht durchführen:'
       save_before_resolve_failed: 'Eine Kopie von {file} konnte vor der Auflösung nicht gespeichert werden, daher wurde nichts gestartet.'
+      swapped: '{count, plural, one {# Paket wurde} other {# Pakete wurden}} eingerichtet'
       the_error_was: 'Der Fehler war: {error}'
       tidy_rest_tonight: 'Der Rest wird heute nacht aufgeräumt.'
       wait_too_long: 'Die Dateien wurden aktualisiert. Dieser Host liest sie erst {seconds, plural, one {in einer Sekunde} other { alle # Sekunden}} erneut ein, was hier zu lange dauert – starte PHP-FPM neu, damit die Aktualisierung sofort wirksam wird.'

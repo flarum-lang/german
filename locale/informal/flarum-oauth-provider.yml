@@ -5,6 +5,11 @@
 flarum-audit:
   lib:
     browser:
+      oauth_client:
+        created: 'OAuth-Client {client} hinzugefügt'
+        deleted: 'OAuth-Client {client} gelöscht'
+        secret_rotated: 'Secret des OAuth-Clients {client} wurde aktualisiert'
+        updated: 'OAuth-Client {client} bearbeitet'
       user:
         oauth_connected: '{client} wurde mit dem Konto von {username} verbunden'
         oauth_disconnected: '{client} von dem Konto von {username} getrennt'
