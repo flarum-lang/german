@@ -18,5 +18,8 @@ andrexdd-read-time:
       read_time_hours_minutes_label: '{hours} h {minutes} min lesen'
       read_time_label: '{count, plural, one {# m lesen} other {# m lesen}}'
     hero:
+      read_time_days_hours_label: '{days, plural, one {# Tag} other {# Tage}} {hours, plural, one {# Stunde} other {# Stunden}} lesen'
+      read_time_days_label: '{days, plural, one {# Tag} other {# Tage}} lesen'
       read_time_hours_label: '{hours, plural, one {# Stunde} other {# Stunden}} lesen'
+      read_time_hours_minutes_label: '{hours, plural, one {# Stunde} other {# Stunden}} {minutes, plural, one {# Minute} other {# Minuten}} lesen'
       read_time_label: '{count, plural, one {# Minute Lesezeit} other {# Minuten Lesezeit}}'

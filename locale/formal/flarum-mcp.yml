@@ -26,15 +26,20 @@ flarum-mcp:
       server_url_label: Server-URL
       sub_path_apache: 'Bei Apache in der .htaccess-Datei im Stammverzeichnis der Website:'
       sub_path_nginx: 'Bei nginx im Server-Block:'
+      sub_path_warning: 'Dieses Forum ist unter {path} installiert und kann daher nicht im Stammverzeichnis von {origin} antworten, wo die Assistenten nach den Dokumenten suchen, die ihnen mitteilen, wie sie sich anmelden sollen. Richte eine Weiterleitung für diese beiden Adressen auf das Forum ein:'
+      token_steps: 'Andere Clients, wie beispielsweise Cursor oder deine eigenen Skripte, können anstelle der Anmeldung ein Entwickler-Token verwenden. Erstelle eines auf deiner <a>Sicherheitsseite</a> und sende es im {header}-Header.'
       token_title: 'Cursor und andere Clients'
+      vscode_steps: 'Füge den Server zur Datei {file} in deinem Projekt (oder zu deiner Benutzerkonfiguration) hinzu. VS Code fordert dich bei der ersten Verbindung auf, dich im Forum anzumelden.'
       vscode_title: 'VS Code'
     permissions:
       heading: MCP
       use_label: 'KI-Assistenten verbinden (MCP)'
     sections:
       capabilities:
+        description: 'Alles, was der Server bietet, aus der Sicht eines Administrators. Jedes Mitglied sieht nur das, wozu es berechtigt ist, und jede Aktion wird mit den jeweiligen Berechtigungen ausgeführt.'
         label: 'Worauf Assistenten zugreifen dürfen'
       connect:
+        description: 'Mitglieder verbinden ihre eigenen Assistenten. Jeder meldet sich mit dem Forum-Konto des Mitglieds an und handelt mit genau den Berechtigungen dieses Mitglieds.'
         label: 'Einen Assistenten verbinden'
       server:
         description: 'Assistenten, die das Model Context Protocol (MCP) unterstützen, stellen eine Verbindung zu dieser URL her. Wer eine Verbindung herstellen darf, wird durch die Berechtigung „KI-Assistenten verbinden“ auf der Registerkarte „Berechtigungen“ festgelegt: Erteile diese Berechtigung „Gästen“, um den Zugriff ohne Anmeldung zu ermöglichen.'
@@ -53,3 +58,5 @@ flarum-mcp:
     requires_read_scope: 'Dieses Zugriffstoken gewährt keinen Zugriff auf den MCP-Server. Stelle die Verbindung erneut her und erteile Lesezugriff.'
     requires_sign_in: 'Dazu musst du dich anmelden. Melde dich mit deinem Forum-Konto an und versuche es erneut.'
     requires_write_scope: 'Dazu ist Schreibzugriff erforderlich. Stelle die Verbindung erneut her und erteile die Berechtigung zum Vornehmen von Änderungen.'
+    throttled: 'Das machst du zu oft; warte erst einmal, bevor du es erneut versuchst.'
+    unknown_filters: '{type} kann nicht nach {filters} gefiltert werden. Mit „describe_api“ werden die verfügbaren Filter aufgelistet.'

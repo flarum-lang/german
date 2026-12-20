@@ -32,6 +32,7 @@ ernestdefoe-ladder:
       help: 'Die Anzahl der Beiträge umfasst jede Antwort und jede Diskussion, die ein Mitglied verfasst.'
       help_money: 'Money bezeichnet das Guthaben jedes Mitglieds aus der Erweiterung „Money“. Die Ränge ändern sich, sobald sich das Guthaben verändert. Daher kann alles, was Geld hinzufügt oder abzieht (Belohnungen, eine Bearbeitung durch einen Administrator, ein Shop), dazu führen, dass ein Mitglied im Rang aufsteigt. Aktiviere unten die Option „Mitglieder herabstufen“, wenn Ausgaben zum Verlust des Rangs führen sollen.'
       help_points: 'Ranglistenpunkte greifen auf die Gesamtpunkte der Leaderboard-Erweiterung zu, so dass Likes, Reaktionen, Beste Antworten und Ähnliches in die Summe einbezogen wird.'
+      help_renown: 'Der Renown-Stufe ist der Level (1 bis 100) jedes Mitglieds aus der Erweiterung „Renown“. Der Rang ändert sich, sobald ein Mitglied eine Stufe aufsteigt. Bei einer Prestige-Stufe beginnt der Aufstieg wieder bei Stufe 1. Aktiviere daher unten die Option „Mitglieder herabstufen“, wenn dies auch zum Verlust des Ranges führen soll.'
       help_votes: 'Gamification-Punkte sind die Upvotes und Downvotes, die Beiträge des Benutzers erhalten haben und kommen von der FoF Gamification-Erweiterung. Der Rang wird in dem Moment angepasst, in dem ein Vote abgegeben wird.'
       label: 'Mitglieder einstufen mittels'
       money: Money
@@ -61,9 +62,11 @@ ernestdefoe-ladder:
       image_remove: 'Bild entfernen'
       image_replace: 'Bild ersetzen'
       min_posts_help: 'Ein Mitglied erreicht diesen Rang, sobald es diese Anzahl an Beiträgen verfasst hat, und verbleibt dort, bis es den nächsten Rang erreicht.'
+      min_posts_help_level: 'Ein Mitglied erreicht diese Stufe bei dieser Renown-Stufe und verbleibt dort, bis es die nächste Stufe erreicht.'
       min_posts_help_money: 'Ein Mitglied erreicht diese Stufe, sobald sein Guthaben diesen Betrag erreicht hat, und verbleibt dort, bis es die nächste Stufe erreicht.'
       min_posts_help_points: 'Ein Mitglied erreicht diesen Rang bei dieser Punktzahl und verbleibt dort, bis es den nächsten Rang erreicht.'
       min_posts_label: 'Nötige Beiträge'
+      min_posts_label_level: 'Renown-Stufe wird benötigt'
       min_posts_label_money: 'Money erforderlich'
       min_posts_label_points: 'Nötige Punkte'
       name_label: Rangname
@@ -110,8 +113,10 @@ ernestdefoe-ladder:
     profile:
       heading: Rang
       next: '{count, plural, one {# weiteren Beitrag} other {# mehr Beiträge}} bis {name} den Rang {rank} erreicht.'
+      next_level: '{count, plural, one {# weitere Stufe} other {# weitere Stufen}}, bis {name} {rank} erreicht.'
       next_money: '{amount} mehr, bis {name} {rank} erreicht.'
       next_own: '{count, plural, one {# weiteren Beitrag} other {# mehr Beiträge}} um den Rang {rank} zu erreichen.'
+      next_own_level: '{count, plural, one {# weitere Stufe} other {# weitere Stufen}}, um {rank} zu erreichen.'
       next_own_money: '{amount} mehr, um {rank} zu erreichen.'
       next_own_points: '{count, plural, one {# weiteren Punkt} other {# mehr Punkte}} um den Rang {rank} zu erreichen.'
       next_points: '{count, plural, one {# weiteren Punkt} other {# mehr Punkte}} bis {name} den Rang {rank} erreicht.'
@@ -127,6 +132,7 @@ ernestdefoe-ladder:
       exempt: 'Deine Gruppe wird nicht in der Rangliste geführt, daher hast du keinen Rang.'
       guest: 'Melde dich an und fange an, Beiträge zu verfassen, um die Rangliste zu erklimmen.'
       intro: 'Mit jedem Beitrag, den du verfasst, steigst du in der Rangliste auf. Hier findest du alle Ränge und die Voraussetzungen, um sie zu erreichen.'
+      intro_level: 'Mit jeder Stufe, die du in „Renown“ aufsteigst, kletterst du auf der Rangliste nach oben. Hier findest du alle Ränge und die Voraussetzungen, um sie zu erreichen.'
       intro_money: 'Je mehr Money man hat, desto höher steigt man auf. Hier findest du alle Ränge und was man braucht, um sie zu erreichen.'
       intro_points: 'Alles, wofür du Punkte sammelst, bringt dich in der Rangliste nach oben. Hier findest du alle Ränge und die Voraussetzungen, um sie zu erreichen.'
       members: '{count, plural, one {# Mitglied} other {# Mitglieder}}'
@@ -148,6 +154,7 @@ ernestdefoe-ladder:
       unranked_points: '{count, plural, one {# weiteren Punkt} other {# mehr Punkte}} um deinen ersten Rang zu erreichen, {rank}.'
       you_are_here: 'Du bist hier'
       your_rank: 'Du bist {rank}, mit {count, plural, one {# Beitrag} other {# Beiträgen}}.'
+      your_rank_level: 'Du bist ein {rank} mit einer Ruhm-Stufe von {count}.'
       your_rank_money: 'Du bist {rank} mit {amount}.'
       your_rank_points: 'Du bist {rank}, mit {count, plural, one {# Punkt} other {# Punkten}}.'
     settings:
@@ -163,6 +170,8 @@ ernestdefoe-ladder:
       image_missing: 'Bild zum Hochladen auswählen.'
       image_too_large: 'Das Bild ist größer als 8 MB.'
       image_type: 'Diese Datei ist kein PNG, JPEG, WebP oder GIF Bild.'
+      min_level_invalid: 'Die erforderliche Renown-Stufe muss eine ganze Zahl zwischen 0 und 100 sein.'
+      min_level_taken: 'Eine weitere Stufe beginnt bereits bei der Renown-Stufe {count}. Jede Stufe benötigt eine eigene Schwelle.'
       min_money_invalid: 'Der benötigte Money-Betrag muss eine ganze Zahl sein, die größer oder gleich 0 ist.'
       min_money_taken: 'Eine weitere Stufe beginnt bereits bei {count} Money. Jede Stufe benötigt eine eigene Schwelle.'
       min_points_invalid: 'Die erforderliche Punktzahl muss eine ganze Zahl sein, die größer oder gleich 0 ist.'

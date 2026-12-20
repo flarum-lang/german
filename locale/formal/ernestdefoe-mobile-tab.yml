@@ -15,6 +15,10 @@ ernestdefoe-mobile-tab:
     field_visibility: 'Angezeigt für'
     label_placeholder: optional
     label_placeholder_profile: 'Profil oder ''{username}'', um den Benutzernamen anzuzeigen'
+    pinned_box_help: 'Ein Chat- oder Nachrichtenfeld, das von einer anderen Erweiterung am unteren Bildschirmrand fixiert wird, befindet sich unterhalb der Leiste, wo es nicht angetippt werden kann. Blende die Leiste aus, solange das Feld dort ist, oder verschiebe das Feld über die Leiste (besser bei einem Chat-Feld, das auf jeder Seite angezeigt wird). In beiden Fällen wird die Leiste ausgeblendet, solange die Tastatur eingeblendet ist.'
+    pinned_box_hide: 'Leiste verbergen'
+    pinned_box_label: 'Wenn ein Nachrichtensfeld unter der Leiste angeheftet ist'
+    pinned_box_lift: 'Feld oberhalb der Leiste verschieben'
     preview_caption: 'Live-Vorschau (Handy) – Reihenfolge mit den Pfeilen verschieben'
     raised: 'Erhöht (mittig)'
     remove: 'Registerkarte entfernen'
