@@ -23,14 +23,18 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) (6 added, 100% complete)
 * [`ernestdefoe/bingo`](https://github.com/ernestdefoe/bingo) (84 added, 31% complete)
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (50 added, 93% complete)
+* [`ernestdefoe/ladder`](https://github.com/ernestdefoe/ladder) (18 added, 100% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (120 added, 86% complete)
+* [`ernestdefoe/mobile-tab`](https://github.com/ernestdefoe/mobiletab) (8 added, 100% complete)
+* [`ernestdefoe/secret-santa`](https://github.com/ernestdefoe/secret-santa) (12 added, 39% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (76 added, 2 changed, 61% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (2 added, 100% complete)
 * [`flarum/gdpr`](https://github.com/flarum/gdpr) (10 added, 100% complete)
-* [`flarum/mcp`](https://github.com/flarum/mcp) (14 added, 82% complete)
+* [`flarum/mcp`](https://github.com/flarum/mcp) (28 added, 96% complete)
 * [`flarum/mentions`](https://github.com/flarum/mentions) (2 added, 100% complete)
 * [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (36 added, 100% complete)
 * [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (2 added, 100% complete)
