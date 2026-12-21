@@ -37,7 +37,7 @@ CHANGELOG
 * [`kbexit/support`](https://linkrobins.com/Karl/flarum-support.git) (79% complete)
 * [`kbexit/toc`](https://linkrobins.com/Karl/flarum-toc.git) (100% complete)
 * [`kbexit/warble`](https://linkrobins.com/Karl/flarum-warble.git) (100% complete)
-* [`kbexit/wiki`](https://linkrobins.com/Karl/flarum-wiki.git) (99% complete)
+* [`kbexit/wiki`](https://linkrobins.com/Karl/flarum-wiki.git) (100% complete)
 
 
 **Updated translations for extensions**:
