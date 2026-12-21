@@ -112,6 +112,7 @@ linkrobins-wiki:
     article_not_found: 'Artikel nicht gefunden.'
     article_required: 'Ein Artikel ist erforderlich.'
     article_soft_delete_first: 'Ein Artikel muss erst gelöscht werden, bevor er endgültig entfernt werden kann.'
+    category_slug_taken: 'Dieser Slug ist bereits vergeben.'
     comment_required: 'Kommentarinhalt ist erforderlich.'
     comment_soft_delete_first: 'Ein Kommentar muss erst gelöscht werden, bevor er endgültig entfernt werden kann.'
     content_required: 'Artikelinhalt ist erforderlich.'
