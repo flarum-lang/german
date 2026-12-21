@@ -2,6 +2,40 @@ CHANGELOG
 =========
 
 
+2.0.42 (2026-12-21)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (7 changed).
+
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (14 added, 2 changed, 96% complete)
+* [`ernestdefoe/secret-santa`](https://github.com/ernestdefoe/secret-santa) (30 added, 46% complete)
+* [`flarum/ai`](https://github.com/flarum/ai) (8 added, 71% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (2 changed, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (10 added, 66 changed, 56% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (4 changed, 100% complete)
+* [`flarum/mcp`](https://github.com/flarum/mcp) (4 added, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (4 changed, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (9 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (2 added, 100% complete)
+* [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (10 changed, 100% complete)
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (1 changed, 100% complete)
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (14 added, 100% complete)
+* [`forumaker/magicslider`](https://github.com/forumaker/magicslider) (14 added, 100% complete)
+* [`forumaker/yandex-smartcaptcha`](https://github.com/forumaker/Yandex-SmartCaptcha) (1 changed, 100% complete)
+* [`forumfortress/flarum`](https://github.com/Forum-Fortress/flarum) (4 changed, 96% complete)
+* [`huseyinfiliz/theme-transitions`](https://github.com/huseyinfiliz/theme-transitions) (102 added, 66% complete)
+* [`ianm/syndication`](https://github.com/imorland/syndication) (4 added, 100% complete)
+* [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (28 added, 100% complete)
+
+
+All changes: [2.0.41...2.0.42](https://github.com/flarum-lang/german/compare/2.0.41...2.0.42).
+
+
 2.0.41 (2026-12-21)
 -------------------
 
