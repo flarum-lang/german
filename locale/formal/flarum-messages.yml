@@ -137,7 +137,7 @@ flarum-messages:
     message_flag_modal:
       dismiss_button: 'Meldungen verwerfen'
       edited_text: (bearbeitet)
-      privacy_text: 'Du kannst diese Unterhaltung nicht öffnen. Dies sind die Nachrichten, die die Meldenden ausgewählt haben, um sie zu teilen – so, wie sie sie beim Verfassen der Meldung gelesen haben.'
+      privacy_text: 'Sie können diese Unterhaltung nicht öffnen. Dies sind die Nachrichten, die die Meldenden ausgewählt haben, um sie zu teilen – so, wie sie sie beim Verfassen der Meldung gelesen haben.'
       reported_by_text: 'Gemeldet von {username} {time}'
       reported_by_with_reason_text: 'Gemeldet von {username} wegen {reason} {time}'
       reported_label: Gemeldet

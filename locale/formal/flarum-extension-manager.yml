@@ -94,7 +94,7 @@ flarum-extension-manager:
           url: URL
         duplicate: 'Dieses Repository wurde bereits eingetragen.'
         filter: 'Repositorys filtern'
-        help: "Fügen sie zusätzliche Repositories hinzu, um Pakete daraus zu installieren. Dies ist eine fortgeschrittene Funktion, fügen sie keine Repositories hinzu, denen sie nicht vertrauen, da sie genutzt werden können, um schädlichen Code auf ihrem Server auszuführen.\n"
+        help: 'Erweiterungen, die nicht auf Packagist zu finden sind – also in Ihren eigenen privaten Repositorys oder auf einem kostenpflichtigen Marktplatz –, müssen hier aufgeführt werden, damit Composer sie finden kann.'
         label: 'Wo Composer nachschaut'
         no_match: 'Kein Repository gefunden, das mit „{query}“ übereinstimmt.'
         none: 'Nur Packagist. Es können keine privaten oder kostenpflichtigen Pakete installiert werden.'
@@ -391,7 +391,7 @@ flarum-extension-manager:
           button: 'Nightly Build ausprobieren'
           confirm: 'Flarum und die darin enthaltenen Erweiterungen in den nächtlichen Entwicklungs-Build verschieben? Die Datenbankänderungen werden protokolliert, und mit „Aktualisierung rückgängig machen“ wird das Forum auf die aktuelle Version zurückgesetzt.'
           help: 'Um zu testen, wie die nächste Version aussehen wird: Flarum und die darin enthaltenen Erweiterungen werden gemeinsam in den Entwicklungszweig verschoben. Nicht für ein Live-Forum geeignet.'
-          title: 'Nightly build.'
+          title: 'Nightly Build.'
         overrides: '{count, plural, one {Diese Erweiterung ersetzt einen Teil von Flarum selbst, daher reicht es nicht aus, zu sagen, dass sie Flarum {version} unterstützt: Ihre Version ist auf die Flarum-Version eingefroren, für die sie geschrieben wurde.} other {Diese Erweiterungen ersetzen Teile von Flarum selbst, daher reicht es nicht aus, zu sagen, dass sie Flarum {version} unterstützen: Ihre Versionen sind auf die Flarum-Version eingefroren, für die sie geschrieben wurden.}} Sollte die Aktualisierung die Website lahmlegen, wird die ursprüngliche Version wiederhergestellt. Wende dich zunächst an {count, plural, one {den Autor} other {die Autoren}} oder entferne {count, plural, one {es} other {sie}} für die Aktualisierung; eine Deaktivierung reicht nicht aus, da Composer die Kopie weiterhin lädt.'
         preflight: 'Es wird geprüft, welche deiner Erweiterungen mit Flarum {version} kompatibel sind…'
         row_blocked: 'keine Version für dieses Flarum — benötigt {requires}'

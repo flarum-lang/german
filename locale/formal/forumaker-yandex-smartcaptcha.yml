@@ -23,6 +23,6 @@ forumaker-yandex-smart-captcha:
       site_key_help: 'Öffentlicher Schlüssel'
   forum:
     validation:
-      captcha_failed: 'Das Captcha konnte nicht geladen werden. Bitte überprüfe deine Internetverbindung und versuche es erneut.'
+      captcha_failed: 'Das Captcha konnte nicht geladen werden. Bitte überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.'
       captcha_invalid: 'Bitte bestätige, dass du kein Roboter bist'
       captcha_required: 'Bitte bestätige, dass du kein Roboter bist'

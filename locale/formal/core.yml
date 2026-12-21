@@ -399,7 +399,7 @@ core:
       about: 'Von deinem E-Mail-Anbieter gemeldete Rückläufer und Spam-Beschwerden, gezählt pro Zeitraum. Umfasst auch Ereignisse bei Nutzern, die ihre Adresse inzwischen korrigiert haben.'
       affected: '{count, plural, =0 {Derzeit sind keine Adressen betroffen} one {# derzeit betroffene Adresse} other {# derzeit betroffene Adressen}}'
       load_error: 'Rückläufer-Statistiken konnten nicht geladen werden. Bitte versuche es später erneut.'
-      not_configured: 'Die Bearbeitung von Rückläufern ist noch nicht vollständig eingerichtet, daher werden keine Rückläufer empfangen. <a>Überprüfe deine E-Mail-Einstellungen</a>.'
+      not_configured: 'Die Bearbeitung von Rückläufern ist noch nicht vollständig eingerichtet, daher werden keine Rückläufer empfangen. <a>Überprüfen Sie Ihre E-Mail-Einstellungen</a>.'
       period_hour: 'Letzte Stunde'
       period_month: 'Letzter Monat'
       period_total: Allzeit
