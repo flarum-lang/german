@@ -2,6 +2,18 @@ CHANGELOG
 =========
 
 
+2.0.43 (XXXX-XX-XX)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (6 added, 100% complete)
+* [`forumfortress/flarum`](https://github.com/Forum-Fortress/flarum) (6 added, 100% complete)
+
+
+All changes: [2.0.42...2.0.43](https://github.com/flarum-lang/german/compare/2.0.42...2.0.43).
+
+
 2.0.42 (2026-12-21)
 -------------------
 
