@@ -15,15 +15,18 @@ flarum-audit:
         nickname_request_approved: 'Hat die Änderung des Spitznamens für {username} von {old_nickname} zu {new_nickname} genehmigt'
         nickname_request_rejected: 'Hat die Änderung des Spitznamens von {username} abgelehnt'
         nickname_requested: 'Hat neuen Spitznamen {new_nickname} für Benutzer {username} beantragt'
+        username_history_cleared: 'Namensverlauf von {username} gelöscht'
         username_request_approved: 'Hat die Änderung des Benutzernamens für {username} von {old_username} zu {new_username} genehmigt'
         username_request_rejected: 'Hat die Änderung des Benutzernamens für {username} abgelehnt'
         username_requested: 'Hat neuen Benutzernamen {new_username} für Benutzer {username} beantragt'
 fof-username-request:
   admin:
     permissions:
+      clear_history: 'Namensverlauf löschen'
       moderate_requests: 'Benutzernamen/Spitznamen Änderungen bewilligen'
       request_nickname: 'Änderung des Spitznamens anfordern'
       request_username: 'Änderung des Benutzernamens anfordern'
+      view_history: 'Namensverlauf ansehen'
   email:
     body:
       approved: "Deine Anfrage, um deinen Benutzernamen in „{new_username}” zu ändern, wurde von {actor_display_name} genehmigt.\n\nDu kannst dich nun mit deinem neuen Benutzernamen anmelden: {login_url}\n"
@@ -52,6 +55,7 @@ fof-username-request:
         dismiss_button: '=> core.ref.okay'
         submit_button: 'Anfrage absenden'
         title: 'Änderung des Spitznamens beantragen'
+        unchanged_message: 'Das ist bereits dein Spitzname. Gib einen neuen ein, um eine Änderung zu beantragen.'
       results:
         approved: 'Deine gewünschte Änderung des Spitznamens wurde genehmigt'
         dismiss_button: '=> core.ref.okay'
@@ -73,6 +77,8 @@ fof-username-request:
       nickname_request_button: 'Spitznamen ändern'
       username_request_button: 'Benutzernamen ändern'
     user:
+      clear_history_button: 'Verlauf löschen'
+      clear_history_confirmation: 'Den Namensverlauf von {username} löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.'
       name_history_link: 'Alte Namen'
     username_modals:
       action:
@@ -93,6 +99,7 @@ fof-username-request:
         dismiss_button: '=> core.ref.okay'
         submit_button: 'Anfrage absenden'
         title: 'Änderung des Benutzernamens beantragen'
+        unchanged_message: 'Das ist bereits dein Benutzername. Gib einen neuen ein, um eine Änderung zu beantragen.'
       results:
         approved: 'Deine gewünschte Änderung des Benutzernamens wurde genehmigt'
         dismiss_button: '=> core.ref.okay'

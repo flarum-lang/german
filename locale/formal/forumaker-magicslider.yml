@@ -62,6 +62,13 @@ forumaker-magicslider:
       section_desktop: Desktop
       section_mobile: Mobil
       section_slides: Slides
+      theme_clear: 'Diese Variante entfernen'
+      theme_dark: 'Dunkles Design'
+      theme_dark_placeholder: 'Bild-URL für das dunkle Design'
+      theme_help: 'Optional. Diese Bilder ersetzen das Hauptbild im entsprechenden Design'
+      theme_light: 'Helles Design'
+      theme_light_placeholder: 'Bild-URL für das helle Design'
+      theme_versions: 'Helle und dunkle Designvarianten'
       upload: Datei
       upload_error: 'Bild konnte nicht hochgeladen werden'
       uploading: 'Wird hochgeladen...'

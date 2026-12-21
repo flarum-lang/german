@@ -6,6 +6,9 @@ ianm-syndication:
   admin:
     settings:
       entries-count: 'Wie viele Einträge pro Feed?'
+      entry-images:
+        help: 'Fügt das erste Bild jedes Beitrags als separates Feld zum Feed hinzu (Media-RSS und einen Enclosure-Link in Atom), damit Feed-Reader und Automatisierungstools wie Zapier oder IFTTT bei jedem Eintrag ein Bild anzeigen oder veröffentlichen können.'
+        label: 'Bilder von Einträgen'
       forum-icons:
         help: 'Symbole in Alle Diskussionen, Tags und Diskussionen für einfachen Zugriff auf die Feeds anzeigen.'
         label: 'Atom / RSS Feed-Links im Forum anzeigen'

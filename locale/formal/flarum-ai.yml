@@ -59,10 +59,14 @@ flarum-ai:
       xai: xAI
     edit_connection:
       add_title: 'Verbindung hinzufügen'
+      aws_sdk_text: 'Amazon Bedrock kann hinzugefügt werden, sobald das AWS-SDK installiert ist: composer require aws/aws-sdk-php'
       driver_label: Anbieter
       edit_title: '{name} bearbeiten'
+      guardrail_help: 'Eine Bedrock-Guardrail überprüft jede Antwort, die ein Agent über diese Verbindung verfasst – jedoch nicht bei Einbettungen oder Bildern. Für „keine“ bitte leer lassen. Die Version ist eine Zahl oder leer für den Arbeitsentwurf.'
+      guardrail_id_placeholder: 'Guardrail-ID oder ARN'
       guardrail_label: Guardrail
       guardrail_version_label: Guardrail-Version
+      key_bedrock_help: 'Ein Bedrock-API-Schlüssel. Zugriffsschlüssel und zu übernehmende Rollen werden in der Datei „config.php“ festgelegt. Dort kann auch festgelegt werden, dass Verbindungen die server-eigenen AWS-Anmeldedaten verwenden, wenn das Feld für den Schlüssel leer gelassen wird.'
       key_label: API-Schlüssel
       key_link: 'Hole einen API-Schlüssel bei {provider}'
       key_optional_help: 'Dieser Anbieter kann ohne Schlüssel genutzt werden.'

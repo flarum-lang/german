@@ -641,10 +641,10 @@ core:
     notification:
       default_title: Benachrichtigung
       footer:
-        main_text: 'Diese E-Mail wurde an {email} gesendet, da du Benachrichtigungen vom Typ „{type}” auf [{forumTitle}]({forumUrl}) abonniert hast.'
+        main_text: 'Diese E-Mail wurde an {email} gesendet, da du E-Mail-Benachrichtigungen für „{type}“ für dein Konto auf [{forumTitle}]({forumUrl}) aktiviert hast.'
         main_text_generic: 'Diese E-Mail wurde an {email} gesendet, da für dein Konto auf [{forumTitle}]({forumUrl}) E-Mail-Benachrichtigungen aktiviert sind.'
         main_text_generic_plain: 'Diese E-Mail wurde an {email} gesendet, da für dein Konto auf {forumTitle} E-Mail-Benachrichtigungen aktiviert sind.'
-        main_text_plain: 'Diese E-Mail wurde an {email} gesendet, da du Benachrichtigungen vom Typ „{type}” auf {forumTitle} abonniert hast.'
+        main_text_plain: 'Diese E-Mail wurde an {email} gesendet, da du E-Mail-Benachrichtigungen für „{type}“ auf {forumTitle} aktiviert hast.'
         settings_text: 'Verwalten Sie Ihre Benachrichtigungseinstellungen [hier]({settingsLink}).'
         settings_text_plain: 'Verwalten Sie Ihre Benachrichtigungseinstellungen hier: {settingsLink}'
         unsubscribe_text: 'Wenn du diese Art von Benachrichtigungen nicht mehr erhalten möchtest, [melde dich hier ab]({unsubscribeLink}).'

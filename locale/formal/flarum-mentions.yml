@@ -19,7 +19,7 @@ flarum-mentions:
         label: 'Format für Erwähnungen'
     settings:
       allow_username_format_label: 'Format für die Erwähnung des Benutzernamens (@Benutzername) zulassen'
-      allow_username_format_text: "Das aktuelle Format für Benutzernamen-Erwähnungen ist @\"Anzeigename\"#ID.\nDiese Einstellung erlaubt die Verwendung des alten @Nutzername-Formats, wird beim speichern aber trotzdem in das neue Format konvertiert.\n"
+      allow_username_format_text: "Das aktuelle Format für Benutzernamen-Erwähnungen ist @\"Anzeigename\"#ID.\nDiese Einstellung erlaubt die Verwendung des alten @Nutzername-Formats, wird beim Speichern aber trotzdem in das neue Format konvertiert.\nWenn Sie einen Vorschlag auswählen, wird immer das aktuelle Format eingefügt.\n"
   email:
     group_mentioned:
       html:
@@ -44,7 +44,7 @@ flarum-mentions:
       mention_tooltip: 'Benutzer, Gruppe oder Beitrag erwähnen'
       reply_to_post_text: 'Antwort auf #{number}'
     group_mention:
-      deleted_text: '[unbekannte Gruppe]'
+      deleted_text: '[nicht verfügbar]'
     mentioned_by:
       load_more_button: '=> core.ref.load_more'
       title: 'Antworten auf diesen Beitrag'

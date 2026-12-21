@@ -72,6 +72,7 @@ flarum-tags:
       settings_heading: Einstellungen
   api:
     cannot_change_is_primary_message: 'Ein Tag wird durch Ändern der Tag-Reihenfolge als primäres oder sekundäres Tag festgelegt.'
+    parent_must_be_primary_message: 'Das übergeordnete Tag muss ein Haupttag sein, das selbst kein untergeordnetes Tag ist.'
   forum:
     all_tags:
       meta_description_text: 'Alle Tags'

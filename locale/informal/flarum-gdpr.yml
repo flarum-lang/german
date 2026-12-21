@@ -32,7 +32,7 @@ flarum-gdpr:
       user_table_data:
         column: Spalte
         extension: Erweiterung
-        help_text: "In den meisten Fällen werden alle Spalten, die der <code>Benutzer</code>-Tabelle hinzugefügt werden, automatisch behandelt, sowohl für den Export von Daten als auch für das Löschen.\nEs gibt jedoch einige Sonderfälle, die im Folgenden aufgeführt sind.\n"
+        help_text: "Spalten, die der Tabelle <code>user</code> hinzugefügt wurden, werden automatisch exportiert, und Spalten, die Nullwerte zulassen, werden automatisch gelöscht, wenn ein Benutzer anonymisiert wird.\nSpalten, die keine Nullwerte zulassen, behalten ihren Wert bei, wenn ein Benutzer anonymisiert wird. Daher muss eine Erweiterung, die personenbezogene Daten in einer solchen Spalte speichert, diese mit ihrem eigenen Datentyp anonymisieren.\nEs gibt jedoch einige Sonderfälle, die im Folgenden aufgeführt sind.\n"
         'no': Nein
         not_yet_implemented: 'Noch nicht implementiert'
         nullable: Nullbar
@@ -171,7 +171,7 @@ flarum-gdpr:
         delete_description: 'Löscht alle vom Benutzer erstellten Token.'
         export_description: 'Exportiert alle Token, die der Benutzer erstellt hat. Die Daten sind auf das Erstellungsdatum und den Token-Typ beschränkt.'
       user:
-        anonymize_description: 'Setzt alle Spalten in der Benutzertabelle auf null. Spalten, die dies nicht zulassen, werden auf ihre Standardwerte oder spezielle Werte gesetzt. Das Passwort wird geändert, Einstellungen auf Standard zurückgesetzt und alle Gruppenzugehörigkeiten werden entfernt.'
+        anonymize_description: 'Setzt alle Spalten der Benutzertabelle, die Nullwerte zulassen, auf Null. Benutzername und E-Mail-Adresse werden ersetzt, Passwort wird geändert, Einstellungen werden auf die Standardwerte zurückgesetzt, die Flags für Beitrittsdatum und Avatar werden zurückgesetzt und alle Gruppen werden entfernt. Andere Spalten, die keine Nullwerte zulassen, wie beispielsweise die Anzahl der Beiträge und von Erweiterungen hinzugefügte Spalten, behalten ihren Wert bei.'
         delete_description: 'Löscht den Nutzer aus der Datenbank.'
         export_description: 'Exportiert Daten aus der Benutzertabelle. Alle Spalten außer ID und Passwort.'
     request_data:

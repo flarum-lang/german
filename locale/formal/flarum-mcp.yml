@@ -9,7 +9,9 @@ flarum-mcp:
       access_read: Lesen
       access_write: Schreiben
       capabilities_failed: 'Die Liste konnte nicht geladen werden.'
+      chatgpt_steps: 'Öffne in den Einstellungen von ChatGPT den Bereich „Connectors“ (der Entwicklermodus muss aktiviert sein), erstelle einen Connector, füge die Server-URL ein und wähle „OAuth“ aus. ChatGPT fordert dich anschließend auf, dich im Forum anzumelden.'
       chatgpt_title: ChatGPT
+      claude_steps: 'Öffne in Claude „Einstellungen“ > „Anpassen“ > „Konnektoren“ (oder „Plugins“ bei Konten, die über die neuere Plugins-Seite verfügen), wähle „Hinzufügen“ > „Benutzerdefinierten Konnektor hinzufügen“ und füge die Server-URL ein. Claude fordert dich anschließend auf, dich im Forum anzumelden.'
       claude_title: Claude
       column_access: Zugang
       column_kind: Art

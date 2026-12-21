@@ -82,7 +82,7 @@ core:
         timeout_help: 'Maximaldauer, die ein einzelner Job ausgeführt werden kann. Der Standardwert beträgt 60 Sekunden.'
         timeout_label: 'Zeitlimit für Jobs (Sekunden)'
       search:
-        cjk_mode_help: 'Aktiviere diese Option, wenn dein Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative.'
+        cjk_mode_help: 'Aktiviere diese Option, wenn dein Forum hauptsächlich auf Chinesisch, Japanisch oder Koreanisch verwendet wird. Die wortbasierte Suche der Datenbank kann keine Teilzeichenfolgen in CJK-Texten finden, daher wird hier auf eine Teilzeichenfolgen-Suche umgeschaltet, die dies ermöglicht. Bei sehr großen Foren ist dieser Vorgang langsamer; in diesem Fall ist die Konfiguration eines CJK-fähigen Volltext-Parsers auf Datenbankebene (wie beispielsweise der ngram-Parser von MySQL/MariaDB) eine schnellere Alternative. Ein einzelnes CJK-Zeichen entspricht oft einem ganzen Wort, daher empfiehlt es sich möglicherweise, die minimale Suchlänge zu verringern.'
         cjk_mode_label: 'Suche für CJK-Sprachen optimieren'
         driver_heading: 'Treiber suchen: {model}'
         driver_options:
@@ -173,7 +173,7 @@ core:
       email_logo_text: 'Lade ein Bild hoch, das am Anfang von E-Mails angezeigt werden soll. Es wird in einem Format gespeichert, das jeder E-Mail-Client anzeigen kann. Wenn du kein Bild hochlädst, wird in den E-Mails eine Kopie deines Logos verwendet. Falls in deinen E-Mails statt deines Logos der Forumtitel angezeigt wird, lade dein Logo erneut hoch.'
       enter_hex_message: 'Gib eine Farbe im Hexadezimalformat ein.'
       favicon_heading: Favicon
-      favicon_text: 'Lade ein Bild hoch, welches als Favicon für das Forum verwendet wird.'
+      favicon_text: 'Lade ein Bild hoch, das als Favicon-Symbol des Forums in Browser-Registerkarten und Lesezeichen angezeigt werden soll. Ein quadratisches Bild mit einer Breite von mindestens 48 Pixeln funktioniert am besten; eine .ico-Datei ebenfalls.'
       logo_dark_mode_heading: 'Logo für dunklen Modus'
       logo_dark_mode_text: 'Lade ein alternatives Logo hoch, das angezeigt werden soll, wenn der Dunkle Modus aktiviert ist.'
       logo_heading: Logo
@@ -641,10 +641,10 @@ core:
     notification:
       default_title: Benachrichtigung
       footer:
-        main_text: 'Diese E-Mail wurde an {email} gesendet, da du Benachrichtigungen vom Typ „{type}” auf [{forumTitle}]({forumUrl}) abonniert hast.'
+        main_text: 'Diese E-Mail wurde an {email} gesendet, da du E-Mail-Benachrichtigungen für „{type}“ für dein Konto auf [{forumTitle}]({forumUrl}) aktiviert hast.'
         main_text_generic: 'Diese E-Mail wurde an {email} gesendet, da für dein Konto auf [{forumTitle}]({forumUrl}) E-Mail-Benachrichtigungen aktiviert sind.'
         main_text_generic_plain: 'Diese E-Mail wurde an {email} gesendet, da für dein Konto auf {forumTitle} E-Mail-Benachrichtigungen aktiviert sind.'
-        main_text_plain: 'Diese E-Mail wurde an {email} gesendet, da du Benachrichtigungen vom Typ „{type}” auf {forumTitle} abonniert hast.'
+        main_text_plain: 'Diese E-Mail wurde an {email} gesendet, da du E-Mail-Benachrichtigungen für „{type}“ auf {forumTitle} aktiviert hast.'
         settings_text: 'Verwalte deine Benachrichtigungseinstellungen [hier]({settingsLink}).'
         settings_text_plain: 'Verwalte deine Benachrichtigungseinstellungen hier: {settingsLink}'
         unsubscribe_text: 'Wenn du diese Art von Benachrichtigungen nicht mehr erhalten möchtest, [melde dich hier ab]({unsubscribeLink}).'

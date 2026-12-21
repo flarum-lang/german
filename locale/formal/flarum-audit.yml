@@ -83,7 +83,7 @@ flarum-audit:
         actor: 'Wer hat die Aktion ausgeführt? Verwende „actor:guest“ für Systemaktionen oder Aktionen von nicht authentifizierten Benutzern.'
         client: 'Wie die Anfrage gestellt wurde.'
         discussion: 'Aktionen, die eine bestimmte Diskussion betreffen, nach ID.'
-        ip: 'Die IP-Adresse, von der die Aktion ausging.'
+        ip: 'Die IP-Adresse, von der die Aktion ausging. Es werden auch Teiladressen und Adressbereiche akzeptiert, z. B. ip:192.168, ip:10.0.0.0/8 oder ip:2a02:390:9e5c:beef::/64.'
         user: 'Der von der Aktion betroffene Benutzer, nach Benutzername.'
       filtersHint: 'Filter:'
       fof_ban_ips:
