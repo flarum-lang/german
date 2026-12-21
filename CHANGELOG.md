@@ -2,6 +2,75 @@ CHANGELOG
 =========
 
 
+2.0.41 (2026-12-21)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (4 added).
+* Updated validation translations (2 added).
+
+
+**Added support for new extensions**:
+
+* [`ernestdefoe/livery`](https://github.com/ernestdefoe/livery) (100% complete)
+* [`ernestdefoe/pacer`](https://github.com/ernestdefoe/pacer) (47% complete)
+* [`fof/pinned-posts`](https://github.com/FriendsOfFlarum/pinned-posts) (100% complete)
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
+* [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (100% complete)
+* [`kbexit/auto-lock`](https://linkrobins.com/Karl/flarum-auto-lock.git) (100% complete)
+* [`kbexit/auto-verify`](https://linkrobins.com/Karl/flarum-auto-verify.git) (100% complete)
+* [`kbexit/badge-labels`](https://linkrobins.com/Karl/flarum-badge-labels.git) (100% complete)
+* [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) (100% complete)
+* [`kbexit/clipboard`](https://linkrobins.com/Karl/flarum-clipboard.git) (100% complete)
+* [`kbexit/countdown-widget`](https://linkrobins.com/Karl/flarum-countdown-widget.git) (100% complete)
+* [`kbexit/discussion-banners`](https://linkrobins.com/Karl/flarum-discussion-banners.git) (100% complete)
+* [`kbexit/font-sizer`](https://linkrobins.com/Karl/flarum-font-sizer.git) (100% complete)
+* [`kbexit/html-widget`](https://linkrobins.com/Karl/flarum-html-widget.git) (100% complete)
+* [`kbexit/link-gate`](https://linkrobins.com/Karl/flarum-link-gate.git) (100% complete)
+* [`kbexit/markdown-widget`](https://linkrobins.com/Karl/flarum-markdown-widget.git) (100% complete)
+* [`kbexit/mobile-logo`](https://linkrobins.com/Karl/flarum-mobile-logo.git) (100% complete)
+* [`kbexit/op`](https://linkrobins.com/Karl/flarum-op.git) (100% complete)
+* [`kbexit/referral`](https://linkrobins.com/Karl/flarum-referral.git) (100% complete)
+* [`kbexit/shoutbox`](https://linkrobins.com/Karl/flarum-shoutbox.git) (100% complete)
+* [`kbexit/support`](https://linkrobins.com/Karl/flarum-support.git) (79% complete)
+* [`kbexit/toc`](https://linkrobins.com/Karl/flarum-toc.git) (100% complete)
+* [`kbexit/warble`](https://linkrobins.com/Karl/flarum-warble.git) (100% complete)
+* [`kbexit/wiki`](https://linkrobins.com/Karl/flarum-wiki.git) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) (6 added, 100% complete)
+* [`ernestdefoe/bingo`](https://github.com/ernestdefoe/bingo) (84 added, 31% complete)
+* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (50 added, 93% complete)
+* [`ernestdefoe/ladder`](https://github.com/ernestdefoe/ladder) (18 added, 100% complete)
+* [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (120 added, 86% complete)
+* [`ernestdefoe/mobile-tab`](https://github.com/ernestdefoe/mobiletab) (8 added, 100% complete)
+* [`ernestdefoe/secret-santa`](https://github.com/ernestdefoe/secret-santa) (18 added, 40% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (76 added, 2 changed, 55% complete)
+* [`flarum/flags`](https://github.com/flarum/flags) (2 added, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (10 added, 100% complete)
+* [`flarum/mcp`](https://github.com/flarum/mcp) (28 added, 96% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (2 added, 100% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (36 added, 100% complete)
+* [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (2 added, 100% complete)
+* [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) (30 added, 6 changed, 100% complete)
+* [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (12 added, 100% complete)
+* [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (2 added, 100% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (2 added, 100% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (4 changed, 100% complete)
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (2 added, 1 changed, 100% complete)
+* [`forumaker/yandex-smartcaptcha`](https://github.com/forumaker/Yandex-SmartCaptcha) (8 added, 100% complete)
+* [`ianm/html-head`](https://github.com/imorland/html-head) (18 added, 10 changed, 100% complete)
+* [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (36 added, 89% complete)
+
+
+All changes: [2.0.40...2.0.41](https://github.com/flarum-lang/german/compare/2.0.40...2.0.41).
+
+
 2.0.40 (2026-12-15)
 -------------------
 
