@@ -27,7 +27,7 @@ CHANGELOG
 * [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (14 added, 100% complete)
 * [`forumaker/magicslider`](https://github.com/forumaker/magicslider) (14 added, 100% complete)
 * [`forumaker/yandex-smartcaptcha`](https://github.com/forumaker/Yandex-SmartCaptcha) (1 changed, 100% complete)
-* [`forumfortress/flarum`](https://github.com/Forum-Fortress/flarum) (4 changed, 100% complete)
+* [`forumfortress/flarum`](https://github.com/Forum-Fortress/flarum) (4 changed, 96% complete)
 * [`huseyinfiliz/theme-transitions`](https://github.com/huseyinfiliz/theme-transitions) (102 added, 66% complete)
 * [`ianm/syndication`](https://github.com/imorland/syndication) (4 added, 100% complete)
 * [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (28 added, 100% complete)
