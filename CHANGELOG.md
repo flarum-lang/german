@@ -50,7 +50,7 @@ CHANGELOG
 * [`ernestdefoe/mobile-tab`](https://github.com/ernestdefoe/mobiletab) (8 added, 100% complete)
 * [`ernestdefoe/secret-santa`](https://github.com/ernestdefoe/secret-santa) (18 added, 40% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
-* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (76 added, 2 changed, 61% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (76 added, 2 changed, 55% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (2 added, 100% complete)
 * [`flarum/gdpr`](https://github.com/flarum/gdpr) (10 added, 100% complete)
 * [`flarum/mcp`](https://github.com/flarum/mcp) (28 added, 96% complete)
