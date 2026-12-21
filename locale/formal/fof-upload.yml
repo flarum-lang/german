@@ -22,7 +22,7 @@ fof-upload:
       mime_order: "Regeln werden von oben nach unten abgeglichen, und die erste Übereinstimmung hat Vorrang. Platzieren Sie daher spezifischere Regeln vor allgemeinen.\n"
       mime_types: "Legen Sie fest, welche Dateien Mitglieder hochladen dürfen, wo die einzelnen Dateitypen gespeichert werden und wie sie in einem Beitrag angezeigt werden.\n"
       resize: "Wählen Sie aus, ob Sie die Größe Ihrer Bilder ändern möchten, bevor sie hochgeladen werden. Sie können eine maximale Breite und Höhe in Pixeln wählen. Bei der Größenänderung wird das Seitenverhältnis der Bilder beibehalten.\n"
-      s3_acl: "Wird auf jedes hochgeladene Objekt angewendet. Lassen Sie das Feld leer, um die Standardeinstellung des Anbieters zu verwenden (in der Regel „private“).\nVerwenden Sie <code>public-read</code>, wenn Dateien direkt aus dem Bucket gelesen werden können müssen.\n"
+      s3_acl: "Wird mit jedem hochgeladenen Objekt gesendet. Lassen Sie das Feld leer, um nichts zu senden: Es gilt die Standardeinstellung des Anbieters oder des Buckets (in der Regel „privat“).\nLassen Sie das Feld bei Amazon S3-Buckets mit deaktivierten ACLs leer; dies ist seit April 2023 die Standardeinstellung.\nVerwenden Sie <code>public-read</code>, wenn Dateien direkt aus dem Bucket lesbar sein müssen.\n"
       s3_acl_unsupported: "{provider} unterstützt keine ACLs. Steuern Sie den öffentlichen Zugriff stattdessen über das Dashboard des Anbieters.\n"
       s3_compatible_storage: "Die folgenden Einstellungen sind nur erforderlich, wenn du S3 kompatiblen Speicher verwendest. Wenn du AWS verwendest, kannst du sie leer lassen.\n"
       s3_endpoint: "Die S3-API-URL des Anbieters – nicht die öffentliche URL deines Buckets. Amazon S3 benötigt keine solche URL.\n"

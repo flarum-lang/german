@@ -85,8 +85,10 @@ ernestdefoe-calendar:
     show_celebrations_widget: 'Widget „Heutige Feierlichkeiten“ auf der Startseite des Forums anzeigen'
     show_index_widget: 'Widget „Bevorstehende Veranstaltungen“ auf der Startseite des Forums anzeigen'
     show_memories_widget: 'Widget „An diesem Tag“ auf der Startseite des Forums anzeigen'
+    show_profile_heatmap: 'Aktivitätsübersicht in Mitgliederprofilen anzeigen'
     show_pulse_widget: 'Widget „Forum-Pulsschlag“ auf der Startseite des Forums anzeigen'
-    show_pulse_widget_help: 'Eine Aktivitäts-Heatmap und eine Rangliste der aktivsten Mitglieder, die zeigen, dass die Community lebendig ist. (Ein Beitragsdiagramm wird außerdem im Profil jedes Mitglieds angezeigt.)'
+    show_pulse_widget_help: 'Eine Aktivitäts-Heatmap und eine Rangliste der aktivsten Mitglieder, die zeigen, dass die Community lebendig ist. (Ein Beitragsdiagramm wird außerdem im Profil jedes Mitglieds angezeigt, es sei denn, du deaktivierst es weiter unten.)'
+    show_subscribe: 'Zeige die Schaltfläche „Abonnieren (iCal-Feed)“ auf der Kalenderseite an'
     view_day_opt: Tag
     view_list_opt: 'Bevorstehende Veranstaltungen'
     view_month_opt: Monatsübersicht
@@ -146,6 +148,7 @@ ernestdefoe-calendar:
     cover_uploading: 'Wird hochgeladen…'
     delete_confirm: 'Diese Veranstaltung löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.'
     delete_event: 'Veranstaltung löschen'
+    description_formatted: 'Die Darstellung entspricht der eines Beitrags, sodass Links und die Formatierung des Forums hier funktionieren.'
     download_ics: '.ICS herunterladen'
     edit_event: 'Veranstaltung bearbeiten'
     ends: Endet
@@ -157,11 +160,15 @@ ernestdefoe-calendar:
     field_description: Beschreibung
     field_end: Ende
     field_location: 'Ort (optional)'
+    field_organizer: Veranstalter
+    field_organizer_help: 'Wird bei der Veranstaltung und in deren Diskussion als „Veranstalter“ angezeigt. Lasse das Feld leer, um das Mitglied anzuzeigen, das die Veranstaltung erstellt hat.'
+    field_organizer_placeholder: 'Das Mitglied, das diese Veranstaltung erstellt hat'
     field_repeat: Wiederholen
     field_start: Start
     field_timezone: Zeitzone
     field_title: Titel
     field_url: 'Link (optional)'
+    filter_all: 'Alle Veranstaltungen'
     happening_now: 'Findet gerade statt'
     heat_active_days: 'Aktive Tage'
     heat_cell: '{count} am {date}'

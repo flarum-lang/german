@@ -12,32 +12,91 @@ huseyinfiliz-theme-transitions:
       circle-blur:
         name: Kreis-Weichzeichner
       circle-shrink:
+        description: 'Schrumpft das vorherige Design nach innen in Richtung des Auslösepunkts zusammen.'
         name: Kreis-Verkleinerung
       circle:
+        description: 'Erweitert das neue Design von der angeklickten Schaltfläche aus in einem scharfen Kreis nach außen.'
         name: 'Kreis-Erscheinen (Telegram)'
+      flip:
+        description: 'Dreht den Ansichtsbereich in der 3D-Perspektive zwischen den Designs.'
+        name: 3D-Kartendreher
     integrations:
       simple_dark_mode:
+        active_note: 'In diesem Forum erkannt und aktiv. Klicks auf die Kopfzeilen-Umschaltfunktion lösen automatisch den von dir ausgewählten Übergangseffekt aus.'
         copied_command: Kopiert
         copy_command: Kopieren
+        description: 'Fügt direkt in der Kopfzeile des Forums eine Schaltfläche hinzu, mit der Gäste und Mitglieder per Mausklick zwischen einem dunklen und einem hellen Design wechseln können. Durch Klicken auf die Schaltfläche wird die von dir konfigurierte „Theme Transitions“-Animation direkt von der Position der Schaltfläche aus ausgelöst.'
+        disabled_note: 'In diesem Forum installiert, aber derzeit deaktiviert. Aktiviere es, um eine Ein-Klick-Umschaltfunktion für das Header-Theme in Verbindung mit „Theme Transitions“ hinzuzufügen.'
         discuss: 'Flarum Discuss'
         github: GitHub
+        install_note: 'Noch nicht installiert. Installiere die Erweiterung über Composer, um Gästen und Mitgliedern eine schnelle Umschaltfunktion für die Kopfzeile zu bieten, die mit Theme Transitions animiert wird.'
         open_extension: 'Erweiterung öffnen'
         open_settings: 'Einstellungen öffnen'
         package: huseyinfiliz/simple-dark-mode
+        title: 'Simple Dark Mode'
       status_active: Aktiv
       status_disabled: 'Installiert (Deaktiviert)'
       status_not_installed: 'Nicht installiert'
+    navigation: 'Abschnitte der Design-Übergänge'
+    options:
+      direction:
+        bottom-to-top: 'Von unten nach oben'
+        left-to-right: 'Von links nach rechts'
+        right-to-left: 'Von rechts nach links'
+        top-to-bottom: 'Von oben nach unten'
+      easing:
+        linear: Linear
+        telegram: 'Telegram-Kurve (Standard)'
+      origin:
+        bottom-left: 'Untere linke Ecke'
+        bottom-right: 'Untere rechte Ecke'
+        center: 'Mitte des Fensters'
+        top-left: 'Obere linke Ecke'
+        top-right: 'Obere rechte Ecke'
+      reverse_mode:
+        alternate: 'Bei jedem Umschalten wechseln'
+        none: 'Niemals umkehren'
+        on-dark: 'Beim Umschalten zu Dunkel umkehren'
+        on-light: 'Beim Umschalten zu Hell umkehren'
     preview:
       button: 'Vorschau des Übergangs'
       card_button: 'Vorschau für {effect}'
+      help: 'Testet deinen aktuellen Konfigurationsentwurf direkt auf dieser Seite, ohne deine gespeicherten Benutzereinstellungen für das Design zu ändern.'
+      title: 'Live-Vorschau des Übergangs'
     sections:
       behavior: 'Verhalten & Kompatibilität'
       effect_options: Effektanpassung
       timing: 'Timing & Auslaufphase'
+    settings:
+      custom_easing_label: 'Benutzerdefinierte CSS-Zeitverlaufsfunktion'
+      disable_on_mobile_help: 'Überspringt die Ansichtsübergänge auf Geräten mit Touch-Steuerung oder kleinen Bildschirmen für einen sofortigen Wechsel.'
+      disable_on_mobile_label: 'Animationen auf Mobilgeräten deaktivieren'
+      duration_help: 'Gesamtdauer der Übergangsanimation zwischen 100 ms und 2000 ms.'
+      duration_label: 'Dauer (ms)'
+      easing_help: 'Steuert das Beschleunigungsprofil des Übergangs.'
+      easing_label: 'Zeitverlaufskurve (Easing)'
+      effect_help: 'Nur der JavaScript-Code des aktiven Effekts wird von den Besuchern verzögert geladen.'
+      effect_label: Übergangseffekt
+      enable_admin_help: 'Animiert auch die Farbwechsel im Flarum-Admin-Dashboard.'
+      enable_admin_label: 'Übergänge im Adminbereich aktivieren'
+      enabled_help: 'Animiert vom Benutzer ausgelöste Designwechsel im gesamten Forum mithilfe der „View Transitions“-API.'
+      enabled_label: 'Übergangsanimationen für Designs aktivieren'
+      respect_reduced_motion_help: 'Animationen für Besucher, die auf Betriebssystem- oder Browserebene weniger Bewegung bevorzugen, automatisch deaktivieren.'
+      respect_reduced_motion_label: '„prefer-reduced-motion“ berücksichtigen'
     tab_descriptions:
+      customization: 'Passe die Animationsdauer, die Zeitverläufe und die effektspezifischen Bewegungsparameter genau an.'
       customization_info: 'Es wird gerade {effect} angepasst: {description}'
+      effects: 'Wähle die visuelle Animation aus, die angezeigt wird, wenn Besucher zwischen dem hellen und dem dunklen Design wechseln.'
+      effects_info: 'Nur der JavaScript-Code des aktiven Effekts wird von den Besuchern verzögert geladen. Klicke auf eine beliebige Karte, um ihn auszuwählen, oder drücke die Wiedergabetaste, um eine Live-Vorschau anzuzeigen.'
+      integrations: 'Läuft nahtlos mit dem integrierten Schema-Umschalter von Flarum 2, den Einstellungen unter „Erscheinungsbild“ und den zugehörigen Design-Erweiterungen zusammen.'
+      integrations_info: 'Jede Erweiterung, die über die Funktion `app.setColorScheme()` von Flarum 2 das Design wechselt, übernimmt automatisch den von dir konfigurierten Übergangseffekt und die Auslösekoordinaten.'
+      settings: 'Lege fest, wo Übergänge ausgeführt werden und wie Barrierefreiheit und mobile Einstellungen behandelt werden.'
+      settings_info: 'Theme Transitions klinken sich in die Benutzerinteraktionen der Funktion `app.setColorScheme()` von Flarum 2ein, während das Laden der Seiten und Änderungen der vom Betriebssystem bevorzugten Farbschemas weiterhin sofort erfolgen. Nicht unterstützte Browser werden nahtlos umgeleitet.'
     tabs:
       customization: Anpassung
       effects: Effekte
       integrations: Integrationen
       settings: Einstellungen
+    validation:
+      invalid_easing: 'Ungültige Kurve (Telegram wird als Rückfalloption verwendet)'
+      valid_easing: 'Gültige Zeitverlaufskurve'
