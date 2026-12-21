@@ -24,10 +24,12 @@ forumfortress-flarum:
       deprovision_pending: 'Die Fernbereinigung nach einer früheren Deinstallation steht noch aus.'
       deprovision_site: 'Verbindung trennen und Seite entfernen'
       deprovision_success: 'Die „Forum Fortress“-Website wurde entfernt und der automatische Bootstrap-Vorgang wurde angehalten. Aktiviere die Erweiterung erneut oder installiere sie neu, wenn du die Verbindung wiederherstellen möchten.'
+      disabled: Deaktiviert
       disconnected: 'Nicht verbunden'
       dismiss: Verwerfen
       enable_attack_mode: 'Angriffsmodus aktivieren'
       end_attack_mode: 'Angriffsmodus beenden'
+      limited: Eingeschränkt
       maintenance: 'Wartung und Wiederherstellung'
       maintenance_help: 'Weniger häufige Konto- und Diagnosemaßnahmen'
       not_available: 'Nicht verfügbar'
@@ -46,6 +48,7 @@ forumfortress-flarum:
       registration_help: 'Verwende „Seite registrieren“ nur, wenn du dieses Forum mit einem Konto verknüpfst. Im Normalbetrieb erfolgt die Initialisierung automatisch, und die Portalregistrierung bleibt weiterhin verfügbar.'
       request_failed: 'Forum Fortress konnte die Anfrage nicht ausführen. Überprüfe die Verbindung und versuche es erneut.'
       request_timeout: 'Die Anfrage lief ab, bevor Forum Fortress antwortete.'
+      setup_required: 'Einrichtung erforderlich'
       site_id: Seiten-ID
       site_status: Seitenstatus
       status_summary: 'Echtzeit-Verbindung und Nutzungsübersicht'

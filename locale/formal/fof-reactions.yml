@@ -65,10 +65,12 @@ fof-reactions:
         save_settings: 'Einstellungen speichern'
     permissions:
       delete_post_reactions_label: 'Reaktionen auf Beiträge löschen'
+      react_messages_label: 'Auf Nachrichten reagieren'
       react_posts_label: 'Auf Beiträge reagieren'
       see_reactions_label: 'Sehen, wer auf Beiträge reagiert hat'
   forum:
     disabled-reaction: 'Du kannst diese Reaktion im Moment nicht verwenden, bitte aktualisiere die Seite'
+    message_notification: '{username} hat mit {reaction} auf deine Nachricht reagiert'
     mod_item: 'Reaktionen anzeigen'
     modal:
       anonymous_count: '{count, plural, one {# anonymer Benutzer} other {# anonyme Benutzer}}'
@@ -86,6 +88,7 @@ fof-reactions:
     reacting-own-post: 'Du kannst nicht auf deinen eigenen Beitrag reagieren'
     reaction_button_label: 'Mit {reaction} reagieren'
     settings:
+      notify_message_reacted_label: 'Jemand reagiert auf eine meiner Nachrichten'
       notify_post_reacted_label: 'Jemand reagiert auf einen meiner Beiträge'
     unreact_button_label: 'Reaktion entfernen'
     warning: 'Ihre Reaktion wurde umgewandelt'
