@@ -7,7 +7,9 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
-* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (6 added, 100% complete)
+* [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (4 added, 100% complete)
+* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (6 added, 2 changed, 100% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (32 added, 22 changed, 90% complete)
 * [`forumfortress/flarum`](https://github.com/Forum-Fortress/flarum) (6 added, 100% complete)
 
 
