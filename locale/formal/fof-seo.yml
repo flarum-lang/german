@@ -82,7 +82,7 @@ fof-seo:
           ssl:
             button: 'So richtest du SSL ein'
             label: 'Prüft, ob Ihre Website über eine sichere Verbindung (SSL/TLS) verfügt'
-            reason: 'Ihr Forum erzwingt keine SSL/TLS-Verbindung (eine sichere Verbindung zu Ihrer Website). Die meisten Suchmaschinen indexieren Ihre Website nicht oder stufen ihr Ranking herab, wenn keine sichere Verbindung verfügbar ist.'
+            reason: 'Die Adresse Ihres Forums beginnt nicht mit https://. Suchmaschinen stufen Websites ohne sichere Verbindung niedriger ein, und Browser kennzeichnen sie als unsicher. Die meisten Hosting-Anbieter können in ihrem Control Panel ein kostenloses Zertifikat hinzufügen, beispielsweise von <a>Let''s Encrypt</a>. Ändern Sie anschließend die <code>URL</code> in der Datei config.php Ihres Forums so, dass sie mit https:// beginnt.'
         default_button: 'Einstellungen aktualisieren'
         legend: 'Um optimale Suchmaschinenergebnisse zu erzielen, stelle sicher, dass alle Häkchen grün sind.'
         status:

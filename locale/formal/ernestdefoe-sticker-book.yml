@@ -67,6 +67,9 @@ ernestdefoe-sticker-book:
         spares: Doppelte
       no_sets: 'Es gibt noch keine sammelbaren Aufkleber.'
       progress_label: '{have} von {total} gesammelt'
+      window_ended: 'Nicht mehr in Paketen seit {date}; Sticker können weiterhin getauscht werden'
+      window_open: 'Limited: in Paketen bis {date}'
+      window_upcoming: 'In Paketen ab {date}'
     board:
       count: '{count} von {total}'
     header:

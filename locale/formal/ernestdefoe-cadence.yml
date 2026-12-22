@@ -48,6 +48,8 @@ ernestdefoe-cadence:
       days_count: '{count, plural, one {# Tag} other {# Tage}}'
       days_to_tier: '{count, plural, one {# Tag bis {tier}} other {# Tage bis {tier}}}'
       days_unit: '{count, plural, one {Tag} other {Tage}}'
+      embers_body: 'Veröffentliche irgendetwas, um {share} davon zurückzubekommen. {left}.'
+      embers_title: 'Deine {count}-Tages-Serie ist bis auf die Glut erloschen'
       flame_out_short: 'Flamme erloschen'
       how:
         embers: 'Eine Flamme die {count}+ Tage brannte und erlosch wird {hours} Stunden Glut hinterlassen. Schreibe etwas, um {share} davon zu retten.'
