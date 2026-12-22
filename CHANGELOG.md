@@ -8,8 +8,9 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (4 added, 100% complete)
+* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (6 added, 97% complete)
 * [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (6 added, 2 changed, 100% complete)
-* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (32 added, 22 changed, 90% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (58 added, 22 changed, 100% complete)
 * [`forumfortress/flarum`](https://github.com/Forum-Fortress/flarum) (6 added, 100% complete)
 
 
