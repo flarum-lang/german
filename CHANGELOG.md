@@ -12,6 +12,9 @@ CHANGELOG
 
 **Added support for new extensions**:
 
+* [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (50% complete)
+* [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (50% complete)
+* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (33% complete)
 * [`ernestdefoe/quote-to-message`](https://github.com/ernestdefoe/quote-to-message) (100% complete)
 
 
