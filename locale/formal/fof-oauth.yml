@@ -78,6 +78,7 @@ fof-oauth:
       title: 'Konto verknüpft'
     error:
       already_linked: 'Dieses Konto ist bereits mit einem anderen Benutzer verknüpft.'
+      back_button: Zurück
       bad_verification_code: 'Ungültiges oder abgelaufenes Verifizierungs-Token. Bitte versuche es erneut.'
       invalid_state: 'Ungültiger Zustand. Bitte versuche es erneut.'
       provider_misconfigured: 'Diese Anmeldemethode ist nicht korrekt eingerichtet. Bitte wende dich an die Administratoren des Forums.'

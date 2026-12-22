@@ -67,9 +67,11 @@ flarum-ai:
       guardrail_label: Guardrail
       guardrail_version_label: Guardrail-Version
       key_bedrock_help: 'Ein Bedrock-API-Schlüssel. Zugriffsschlüssel und zu übernehmende Rollen werden in der Datei „config.php“ festgelegt. Dort kann auch festgelegt werden, dass Verbindungen die server-eigenen AWS-Anmeldedaten verwenden, wenn das Feld für den Schlüssel leer gelassen wird.'
+      key_dropped_text: 'Ein gespeicherter Schlüssel wird nur mit dem Anbieter und der API-URL verwendet, für die er gespeichert wurde. Gib ihn erneut ein, um ihn hier zu verwenden.'
       key_label: API-Schlüssel
       key_link: 'Hole einen API-Schlüssel bei {provider}'
       key_optional_help: 'Dieser Anbieter kann ohne Schlüssel genutzt werden.'
+      key_removed_text: 'Der gespeicherte Schlüssel wird gelöscht, sobald du deine Änderungen speicherst.'
       model_label: Standardmodell
       monthly_tokens_label: 'Token pro Monat'
       name_help: 'Beginnt mit einem Buchstaben, gefolgt von Buchstaben, Zahlen, Bindestrichen und Unterstrichen. Funktionen, die KI nutzen, bezeichnen eine Verbindung anhand ihres Namens.'

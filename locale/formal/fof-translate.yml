@@ -20,6 +20,10 @@ flarum-gdpr:
         anonymize_description: 'Keine Aktion. Die Inhalte des Benutzers bleiben erhalten, daher bleiben auch deren Übersetzungen erhalten.'
         delete_description: 'Löscht die Übersetzungen der Beiträge, Diskussionen und Umfragen, die zusammen mit den Inhalten des Nutzers entfernt wurden.'
         export_description: 'Exportiert die Übersetzungen der Beiträge und Diskussionstitel des Benutzers, wobei für jeden Beitrag die jeweilige Sprache ermittelt wird.'
+flarum-statistics:
+  admin:
+    statistics:
+      post_translations_heading: Beitragsübersetzungen
 fof-translate:
   admin:
     ai:
@@ -59,6 +63,8 @@ fof-translate:
       requests:
         description: 'Was aus Übersetzungen weggelassen wird und wie oft Leser eine Übersetzung anfordern dürfen.'
         label: Anfragen
+      usage:
+        label: Nutzung
     settings:
       ai:
         de_variant_help: 'Welche Art von Deutsch die KI verwendet, wenn sie ins Deutsche übersetzt.'
@@ -133,6 +139,9 @@ fof-translate:
         remove_button: '{term} entfernen'
       google:
         intro: 'Nutzt den kostenlosen Web-Endpunkt von Google Translate, sodass kein Konto und kein API-Schlüssel erforderlich sind. Es handelt sich um eine inoffizielle Lösung, die nach bestem Wissen und Gewissen bereitgestellt wird: Google kann stark ausgelastete Server drosseln oder sperren, und die Qualität liegt unter der der KI-basierten Übersetzer. Die Formatierung wird nach jeder Übersetzung überprüft, und eine Übersetzung, die nicht verifiziert werden kann, wird nicht gespeichert. Empfohlen zum Ausprobieren der Erweiterung oder für kleine Foren.'
+      offered_languages_label: 'Sprachen, die Lesern angeboten werden'
+      offered_languages_options:
+        forum: Forumsprachen
       ollama:
         api_key_help: 'Optionales Bearer-Token für einen Ollama-Server hinter einem authentifizierenden Reverse-Proxy. Kann auch über die Umgebungsvariable {env} festgelegt werden.'
         api_key_label: API-Token
@@ -179,6 +188,7 @@ fof-translate:
     tabs:
       detection: Sprachenerkennung
       translation: Übersetzung
+      usage: Nutzung
     test:
       button: 'Übersetzung testen'
       detected_text: 'Erkannte Ausgangssprache: {language}'
@@ -189,6 +199,25 @@ fof-translate:
       source_label: Beispiel
       success_text: 'Übersetzt von {source} in {target} innerhalb von {seconds} s'
       translation_label: Übersetzung
+    usage:
+      cached_label: 'Aus dem Cache bereitgestellt'
+      chart_label: '{total, plural, one {# Anfrage} other {# Anfragen}} in diesem Zeitraum. Die meisten waren {peak} am {date}.'
+      chart_month_label: '{total, plural, one {# Anfrage} other {# Anfragen}} in diesem Zeitraum. Die meisten waren {peak} am {date}.'
+      discussions_heading: 'Meistübersetzte Diskussionen'
+      languages_heading: 'Am häufigsten angefragte Sprachen'
+      load_failed_text: 'Nutzungsstatistiken konnten nicht geladen werden.'
+      name_column: Name
+      new_label: 'Neue Übersetzungen'
+      period_label: Zeitraum
+      period_options:
+        month: 'Letzte 30 Tage'
+        week: 'Letzte 7 Tage'
+        year: 'Letzte 12 Monate'
+      post_text: '{title} (Beitrag #{number})'
+      posts_heading: 'Meistgefragter Beitrag'
+      requests_column: Anfragen
+      requests_label: Anfragen
+      retry_button: 'Erneut versuchen'
   api:
     already_in_language: 'Dieser Inhalt ist bereits in der ausgewählten Sprache verfügbar.'
     glossaries_failed: 'Die DeepL-Glossare konnten nicht geladen werden. Bitte überprüfe den API-Schlüssel.'

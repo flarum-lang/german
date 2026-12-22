@@ -199,16 +199,23 @@ fof-anti-spam:
         checks_heading: 'Was geprüft wird'
         confidence_help: 'Der Konfidenzwert ist ein recht guter Indikator dafür, dass das untersuchte Feld zu unerwünschten Aktivitäten führen würde. Lege den Konfidenz-Schwellwert als Prozentwert fest. Wenn das Feld gleich oder über diesem Wert liegt, wird die Registrierung blockiert, unabhängig vom „Frequenz“-Test weiter oben.'
         confidence_label: Konfidenz
+        domain_label: 'Spamprüfung für E-Mail-Domains'
         email_hash_help: 'Es wird ein MD5-Hash der E-Mail-Adresse weiter gegeben, wenn du nicht die E-Mail-Adresse weitergeben möchtest. Diese Methode umgeht alle Tests auf Blockierlisten, Normalisierung und Verschleierungsprüfungen.'
         email_hash_label: 'Gehashte E-Mail-Adresse verwenden'
         email_label: E-Mail-Spam-Prüfung
         frequency_help: "Die Anzahl der Spam-Meldungen aus allen aktivierten Prüfungen, die den Spamfilter auslösen.\nBeispiel: Wenn die E-Mail-Adresse 1 Treffer und die IP-Adresse 2 Treffer liefert, ergibt das insgesamt 3 Treffer. Ist der Schwellenwert auf 3 oder weniger festgelegt, wird die Registrierung abgelehnt.\n"
         frequency_label: Schwellenwert
-        introduction: "Prüft neue Benutzerregistrierungen anhand der <a>StopForumSpam</a>-Datenbank. Wenn entweder der Schwellenwert für die <code>Zuverlässigkeit</code> oder der Schwellenwert für die <code>Häufigkeit</code> erreicht ist, wird der Benutzer daran gehindert, seine Registrierung in Ihrem Forum abzuschließen.\n\nSSO-Registrierung über <code>fof/oauth</code> und <code>fof/passport</code> wird ebenfalls unterstützt. Andere SSO-Anbieter sollten funktionieren, wurden jedoch nicht getestet.\n"
+        introduction: "Wähle aus, wie neue Registrierungen anhand von <a>StopForumSpam</a> überprüft werden sollen. Durch Deaktivieren der Integration werden sowohl die Überprüfungen als auch die Berichte deaktiviert.\n\nDie SSO-Registrierung über <code>fof/oauth</code> und <code>fof/passport</code> wird ebenfalls unterstützt. Andere SSO-Anbieter sollten ebenfalls funktionieren, wurden jedoch nicht getestet.\n"
         ip_label: IP-Adressen-Spam-Prüfung
+        lists_refresh: 'Status aktualisieren'
+        lists_updated: 'Blockierliste zuletzt aktualisiert {when}.'
         lookup_failed: 'StopForumSpam konnte nicht erreicht werden (erster Fehler {when}). Registrierungen werden bis zur Wiederherstellung ungeprüft zugelassen.'
         max_listing_age_help: 'Eine Sichtung von vor Jahren sagt wenig darüber aus, wer heute eine Registrierung vornimmt. 0 behält jeden Eintrag bei, egal wie alt er ist. Auf der schwarzen Liste stehende Domains und Netzwerke werden davon unberührt stets berücksichtigt.'
         max_listing_age_label: 'Einträge ignorieren, die älter sind (in Tagen)'
+        mode_disabled: Deaktiviert
+        mode_label: Modus
+        mode_offline: Offline-Blockierlisten
+        mode_online: Online-API
         region_closest_label: 'Am nächsten'
         region_europe_label: Europa
         region_us_label: 'Vereinigte Staaten'

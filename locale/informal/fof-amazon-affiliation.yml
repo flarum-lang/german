@@ -6,6 +6,8 @@ fof-amazon-affiliation:
   admin:
     settings:
       field:
+        disable-locale-redirect: 'Verhindern, dass Amazon Besucher auf seinen lokalen Marktplatz weiterleitet'
+        disable-locale-redirect-help: 'Fügt <code>creatorsDisableRedirect=true</code> zu Links und Produktkarten für die unten aufgeführten Marktplätze hinzu, sodass beispielsweise ein Link zu amazon.com auf amazon.com verbleibt, anstatt Besucher aus Deutschland auf amazon.de weiterzuleiten.'
         help-mediaembed: 'Produktkarten verwenden immer das von dir konfigurierte Tag, daher gilt die Einstellung „Vorhandene Tags beibehalten“ nur für einfache Links.'
         keep-existing-tag: 'Behalte Amazon Affiliate-Tags von Originallinks, anstatt sie zu ersetzen'
         keep-existing-tag-help: 'Standardmäßig wird jedes vorhandene Tag in der ursprünglichen URL durch das unten definierte Tag ersetzt.'
