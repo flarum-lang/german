@@ -16,6 +16,9 @@ ernestdefoe-marquee:
     list_meta_year: 'Nur Jahr (2026)'
     list_posters_help: 'Ein kleines Poster neben jeder verlinkten Diskussion. Deaktiviere diese Funktion, wenn eine andere Erweiterung, wie beispielsweise „FoF Discussion Thumbnail“, dort bereits Miniaturansichten anzeigt.'
     list_posters_label: 'Poster in der Diskussionsliste anzeigen'
+    permissions:
+      link_any: 'Verlinkten Titel aller Diskussionen ändern'
+      link_own: 'Verlinkten Titel eigener Diskussionen ändern'
     source_book: 'Bücher (Open Library, kein Schlüssel nötig)'
     source_game: 'Spiele (IGDB)'
     source_movie: 'Filme (TMDB)'
