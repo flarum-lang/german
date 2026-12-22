@@ -64,6 +64,7 @@ fof-translate:
         description: 'Was aus Übersetzungen weggelassen wird und wie oft Leser eine Übersetzung anfordern dürfen.'
         label: Anfragen
       usage:
+        description: 'Wie oft Leser nach Übersetzungen fragen und was sie am häufigsten anfragen.'
         label: Nutzung
     settings:
       ai:

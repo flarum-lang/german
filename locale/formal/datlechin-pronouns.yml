@@ -5,9 +5,20 @@
 datlechin-pronouns:
   admin:
     settings:
+      icon_help: 'Symbol anstatt Präfix anzeigen.'
       icon_label: Pronomen-Symbol
+      prefix_help: 'Wenn aktiviert, wird dieser Text vor den Pronomen des Nutzers angezeigt.'
       prefix_label: 'Pronomen Präfix'
   forum:
     change_pronouns:
       help: 'Deine Pronomen werden auf Deinem Profil und Deiner Benutzerkarte angezeigt. <a>Was sind Personalpronomen und weshalb sind sie wichtig?</a>'
+      pronouns_label: '=> datlechin-pronouns.ref.pronouns'
       submit_button: '=> core.ref.save_changes'
+      title: '=> datlechin-pronouns.ref.change_pronouns'
+    edit_user:
+      pronouns_heading: '=> datlechin-pronouns.ref.pronouns'
+    settings:
+      change_pronouns_button: '=> datlechin-pronouns.ref.change_pronouns'
+  ref:
+    change_pronouns: 'Pronomen ändern'
+    pronouns: Pronomen
