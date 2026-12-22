@@ -89,6 +89,9 @@ ernestdefoe-calendar:
     show_pulse_widget: 'Widget „Forum-Pulsschlag“ auf der Startseite des Forums anzeigen'
     show_pulse_widget_help: 'Eine Aktivitäts-Heatmap und eine Rangliste der aktivsten Mitglieder, die zeigen, dass die Community lebendig ist. (Ein Beitragsdiagramm wird außerdem im Profil jedes Mitglieds angezeigt, es sei denn, du deaktivierst es weiter unten.)'
     show_subscribe: 'Zeige die Schaltfläche „Abonnieren (iCal-Feed)“ auf der Kalenderseite an'
+    show_subscribe_help: 'Wenn die Schaltfläche ausgeblendet ist, bleibt der Feed für alle, die ihn bereits abonniert haben, weiterhin funktionsfähig.'
+    sidebar_add_event: 'Füge oben in der Seitenleiste auf der Kalenderseite den Punkt „Veranstaltung hinzufügen“ ein'
+    sidebar_add_event_help: 'Sie ersetzt dort die Schaltfläche „Diskussion starten“, so wie private Diskussionen an dieser Stelle eine eigene Schaltfläche anzeigen. Mitglieder, die keine Veranstaltungen hinzufügen können, sehen weiterhin „Diskussion starten“.'
     view_day_opt: Tag
     view_list_opt: 'Bevorstehende Veranstaltungen'
     view_month_opt: Monatsübersicht
