@@ -4,8 +4,22 @@
 
 fof-sitemap:
   admin:
+    sections:
+      build: 'Erstellen der Sitemap'
+      hints: 'Optionale Anmerkungen'
+      performance: Leistung
+      profiles: Benutzerprofile
+      tags: Tags
     settings:
       advanced_options_label: 'Erweiterte Optionen'
+      build:
+        button: 'Jetzt neu erstellen'
+        button_help: 'Erstellt jede Sitemap-Datei neu. Der Auftrag wird in die Warteschlange gestellt, sofern eine solche eingerichtet ist; andernfalls wird er sofort ausgeführt.'
+        frequency_label: 'Sitemap neu erstellen'
+        heading: 'Wie sie erstellt wird'
+        last_build_time: 'Zuletzt erstellt'
+        mode_help: 'Runtime erstellt die Sitemap bei jeder Anfrage – dies gilt für Foren mit insgesamt weniger als 10.000 Diskussionen, Benutzern, Tags und Seiten. Multi-file erstellt nach einem Zeitplan komprimierte Dateien im öffentlichen Ordner für größere Foren: Dazu muss <a>der Flarum-Scheduler</a> eingerichtet sein.'
+        mode_label: 'Modus operandi'
       build_button: 'Sitemaps jetzt neu erstellen'
       build_button_help: 'Löst eine sofortige Neuerstellung aller Sitemaps-Dateien aus. Der Auftrag wird in die Warteschlange eingereiht, sofern diese konfiguriert ist, andernfalls wird er sofort ausgeführt.'
       build_error: 'Neuerstellung der Sitemap konnte nicht in die Warteschlange eingereiht werden. Überprüfe die Logs und Konfiguration der Warteschlange.'
@@ -24,6 +38,16 @@ fof-sitemap:
       include_priority: 'Werte zur Priorisierung in Sitemap aufnehmen'
       include_priority_help: 'Optionaler Hinweis, standardmäßig deaktiviert. Google ignoriert Prioritätswerte.'
       last_build_time: 'Letzte Erstellungszeit'
+      listed:
+        exclude_tags: 'Tag-Seiten außen vor lassen'
+        exclude_tags_help: 'Tag-Seiten und die Tag-Liste werden in der Sitemap nicht berücksichtigt, und die Datei „robots.txt“ weist Suchmaschinen an, diese nicht zu crawlen.'
+        exclude_users: 'Benutzerprofile außen vor lassen'
+        exclude_users_help: 'Profile werden in der Sitemap nicht aufgeführt, und die Datei „robots.txt“ weist Suchmaschinen an, diese nicht zu crawlen.'
+        heading: 'Was aufgeführt wird'
+        tag_minimum: 'Mindestanzahl an Diskussionen, damit ein Tag aufgeführt wird'
+        tag_minimum_help: 'Tags mit wenigen Diskussionen werden ausgeklammert, damit Suchmaschinen fast leere Seiten nicht als „Soft 404s“ melden.'
+        user_minimum: 'Mindestanzahl an Kommentaren, damit ein Profil aufgeführt wird'
+        user_minimum_help: 'Profile mit wenigen Kommentaren werden ausgeklammert, damit Suchmaschinen fast leere Seiten nicht als „Soft 404s“ melden.'
       mode_help: 'Die Wahl des richtigen Modus für die Größe deines Forums ist von entscheidender Bedeutung.'
       mode_help_large: '50.000 ist das technische Limit für Sitemap-Dateien. Wenn Sie mehr Einträge zu speichern haben, nutzen Sie die folgende Option!'
       mode_help_multi: 'Am besten für größere Foren ab 10.000 Elementen. Mehrteilige, komprimierte Sitemap-Dateien werden generiert und im /public Ordner gespeichert'
@@ -49,3 +73,5 @@ fof-sitemap:
           comments:
             minimum_item_threshold_help: 'Die Mindestanzahl an Kommentaren / Beiträgen, über die ein Nutzer verfügen muss, damit sein Profil in die Sitemap aufgenommen wird.'
             minimum_item_threshold_label: 'Benutzer: Mindestanzahl an Kommentaren / Beiträgen'
+    tabs:
+      advanced: Erweitert
