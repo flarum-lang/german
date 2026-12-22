@@ -7,6 +7,13 @@ datlechin-discussion-overview:
     created: Erstellt
     last_reply: 'Letzter Beitrag'
     likes: 'Gefällt das'
+    overview:
+      created_label: Erstellt
+      last_reply_label: 'Letzte Antwort'
+      likes_label: '{count, plural, one {Gefällt das} other {Gefällt das}}'
+      participants_text: '{count, plural, one {# Teilnehmer} other {# Teilnehmer}}'
+      replies_label: '{count, plural, one {Antwort} other {Antworten}}'
+      views_label: '{count, plural, one {Ansicht} other {Ansichten}}'
     replies: Beiträge
     users: Benutzer
     views: Aufrufe

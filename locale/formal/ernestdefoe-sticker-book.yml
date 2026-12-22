@@ -19,16 +19,21 @@ ernestdefoe-sticker-book:
       add_starter: 'Startersätze hinzufügen'
       add_sticker: 'Aufkleber hinzufügen'
       art: Aufkleber-Bild
+      available_from: 'Verfügbar ab'
+      available_until: 'Verfügbar bis'
       badge_option: 'Abzeichen verleihen: {name}'
       badge_tag: 'Abzeichen: {name}'
       badges_help: 'Mit FoF Badges kannst du Abzeichen an Mitglieder zuweisen, wenn sie ein Satz vervollständigen.'
       cancel: Abbrechen
       delete: Löschen
       delete_set_confirm: 'Den Satz „{name}“ und alle darin enthaltenen Sticker löschen? Mitglieder verlieren sie aus ihren Alben. Dies kann nicht rückgängig gemacht werden.'
+      delete_sticker_confirm: '„{name}“ löschen? {count, plural, =0 {Noch hat ihn niemand.} one {# Mitglied wird es aus seinem Album verlieren.} other {# Mitglieder werden es aus ihren Alben verlieren.}} Dieser Vorgang kann nicht rückgängig gemacht werden.'
       description: 'Beschreibung (optional)'
       edit: Bearbeiten
+      empty: 'Es gibt noch keine Sätze. Beginne mit den vier Starter-Sätzen (32 Original-Aufkleber) oder stelle dir deinen eigenen Satz zusammen.'
       gift_help: 'Gib einem Mitglied ein extra Pack, bspw. als Preise für Wettbewerbe oder auf Veranstaltungen. Sie werden nicht für das Tageslimit mitgezählt.'
       gift_send: 'Packs geben'
+      gift_sent: '{count, plural, one {Hat {username} # Pack gegeben.} other {Hat {username} # Packs gegeben.}}'
       gift_title: 'Packs ausgeben'
       gift_username: Benutzername
       help: 'Die Mitglieder sammeln die Sticker Satz für Satz. Ein verstecktes Satz ist in keinem Päckchen und in keinem Album enthalten, sodass du es als Erstes zusammenstellen kannst. Lade Bilder im PNG-, WebP- oder JPEG-Format hoch (PNG oder WebP mit transparentem Hintergrund sehen am besten aus); jedes Bild wird in der Größe angepasst und als WebP gespeichert.'
@@ -43,7 +48,12 @@ ernestdefoe-sticker-book:
       sticker_count: '{count, plural, one {# Aufkleber} other {# Aufkleber}}'
       title: 'Sätze und Aufkleber'
       visible: 'Diesen Satz Mitgliedern anzeigen'
+      window_from_tag: 'Von {date}'
+      window_help: 'Für ein Event: Packs, die innerhalb dieses Zeitraums geöffnet werden, können Aufkleber dieses Satzes enthalten. Lass beide Felder leer, damit die Aufkleber immer in Packs enthalten sein können. Mitglieder können die Aufkleber nach Ablauf des Zeitraums behalten, zeigen und tauschen.'
+      window_until_tag: 'Bis {date}'
     settings:
+      extra_cap: 'Zusätzliche Pakete pro Tag'
+      extra_cap_help: 'Die maximale Anzahl an Packs, die ein Mitglied pro Tag durch Beiträge und Likes zusätzlich zum kostenlosen Tagespack verdienen kann.'
       first_post: 'Ein Zusatzpack für Mitglieder bei ihrem ersten Beitrag des Tages'
       guarantee_rare: 'Mindestens ein seltener Aufkleber pro Pack'
       guarantee_rare_help: 'Der letzte Aufkleber eines Packs ist selten oder besser, wenn alle anderen häufig sind.'
@@ -58,6 +68,7 @@ ernestdefoe-sticker-book:
       pity: 'Garantie für legendär'
       reactions: 'Mitglieder dürfen Sticker auf Beiträge anwenden'
       reactions_help: 'Jedes Mitglied darf einen Aufkleber aus seinem eigenen Album auf einen Beitrag kleben.'
+      trade_min_age_help: 'Neue Konten können erst dann Aufkleber zum Tausch anbieten oder annehmen, wenn sie dieses Alter erreicht haben; daher kann eine Gruppe neuer Konten ihre Aufkleber nicht an ein einzelnes Mitglied weitergeben. Mit dem Wert 0 wird diese Funktion deaktiviert.'
   forum:
     album:
       complete: Abgeschlossen
@@ -72,6 +83,7 @@ ernestdefoe-sticker-book:
       window_upcoming: 'In Paketen ab {date}'
     board:
       count: '{count} von {total}'
+      empty: 'Noch hat niemand ein Paket geöffnet. Sei der Erste!'
     header:
       label: '{count, plural, one {# Aufkleber-Pack wartet} other {# Aufkleber-Packs warten}}'
     hero:
@@ -88,6 +100,11 @@ ernestdefoe-sticker-book:
       stickers: Aufkleber
       waiting: '{count, plural, one {# Pack wartet} other {# Packs warten}}'
     nav: Sammelbuch
+    notification:
+      accepted: '{username} hat deinen Aufklebertausch angenommen'
+      declined: '{username} hat deinen Aufklebertausch abgelehnt'
+      offered: '{username} hat dir eine Tauschanfrage für Aufkleber geschickt'
+      preference: 'Jemand sendet eine Tauschanfrage oder antwortet auf meine'
     page:
       guest: 'Melde dich an, um jeden Tag einen kostenlosen Satz Aufkleber zu erhalten und dein Album anzulegen.'
       tab:
@@ -144,7 +161,10 @@ ernestdefoe-sticker-book:
     trade:
       change: Ändern
       message_placeholder: 'Notiz hinzufügen (optional)'
+      needed: Benötigt
+      needed_hint: 'Zuerst markiert sind die Aufkleber, die dir noch fehlen.'
       no_spares_mine: 'Du hast noch keine Doppelten. Doppelte Exemplare sind zusätzliche Aufkleber, die du bereits einmal hast.'
+      no_spares_theirs: 'Sie haben gerade keine Tauschkarten. Du kannst es trotzdem als Geschenk schicken.'
       pick_member_first: 'Wähle ein Mitglied, um deren Doppelte zu sehen.'
       search_placeholder: 'Mitgliedsnamen eingeben…'
       send: 'Angebot senden'
@@ -157,12 +177,14 @@ ernestdefoe-sticker-book:
       you_give: 'Du gibst'
     trades:
       accept: Annehmen
+      accepted_alert: 'Tausch abgeschlossen! Die Aufkleber sind in deinem Album.'
       cancel: Zurückziehen
       decline: Ablehnen
       incoming: 'Tauschangebote für dich'
       intro: 'Tausche deine Doppelten mit anderen Mitgliedern. Dein Album behält immer mindestens ein Exemplar.'
       new: 'Neuer Tausch'
       none_incoming: 'Keine Angebote warten auf dich.'
+      none_outgoing: 'Keine offenen Angebote.'
       nothing: 'Nichts (ein Geschenk)'
       outgoing: 'Deine Tauschangebote'
       past: 'Kürzliche Täusche'
@@ -175,9 +197,77 @@ ernestdefoe-sticker-book:
       you_give: 'Du gibst'
   lib:
     errors:
+      sticker_art_required: 'Wähle ein Bild für den Aufkleber.'
+      sticker_not_found: 'Dieser Aufkleber ist nicht verfügbar.'
       sticker_post_not_found: 'Dieser Beitrag ist nicht verfügbar.'
       sticker_trade_empty: 'Wähle mindestens eine deiner Doppelten als Angebot.'
       sticker_trade_no_spares: 'Du hast keine Doppelten mehr.'
+      sticker_trade_not_found: 'Dieser Tausch ist nicht verfügbar.'
       sticker_trade_self: 'Du kannst nicht mit dir selbst tauschen.'
       sticker_trade_they_have_no_spares: 'Sie haben diese nicht mehr als Doppelte.'
+      sticker_trade_too_new: 'Dein Konto ist noch zu neu, um schon Stickern zu tauschen. Versuche es in ein paar Tagen erneut.'
       sticker_trade_unavailable: 'Dieses Mitglied darf keine Aufkleber tauschen.'
+      sticker_user_not_found: 'Es gibt kein Mitglied mit diesem Benutzernamen.'
+    starter:
+      forest-friends:
+        bear-cub:
+          name: Bärenjunges
+        bunny:
+          name: Häschen
+        description: 'Waldfreunde, die kein Picknick verpassen.'
+        fox:
+          name: Fuchs
+        frog:
+          name: Frosch
+        golden-stag:
+          name: 'Goldener Hirsch'
+        hedgehog:
+          name: Igel
+        name: 'Freunde des Waldes'
+        owl:
+          name: Eule
+        raccoon:
+          name: Waschbär
+      forum-life:
+        404:
+          name: '404'
+        first:
+          name: Erster!
+        name: Forumleben
+        plus-one:
+          name: '+1'
+        tldr:
+          name: TL;DR
+      snack-attack:
+        avocado:
+          name: Avocado
+        coffee-cup:
+          name: Kaffeebecher
+        donut:
+          name: Donut
+        golden-pancake-stack:
+          name: 'Goldener Pfannkuchenstapel'
+        ice-cream-cone:
+          name: Eiswaffel
+        name: 'Snack Attack'
+        pizza-slice:
+          name: Pizzastück
+        sushi-roll:
+          name: Sushirolle
+        taco:
+          name: Taco
+      space-cadets:
+        astronaut-helmet:
+          name: Astronautenhelm
+        comet:
+          name: Komet
+        description: 'Starte durch und erobere die ganze Galaxie.'
+        moon-face:
+          name: 'Schläfriger Mond'
+        name: Weltraum-Kadetten
+        rocket:
+          name: Rakete
+        supernova:
+          name: Supernova
+        ufo:
+          name: UFO
