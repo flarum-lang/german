@@ -5,14 +5,27 @@ CHANGELOG
 2.0.43 (XXXX-XX-XX)
 -------------------
 
+**General changes**:
+
+* Updated Flarum core translations (2 changed).
+
+
+**Added support for new extensions**:
+
+* [`ernestdefoe/quote-to-message`](https://github.com/ernestdefoe/quote-to-message) (100% complete)
+
+
 **Updated translations for extensions**:
 
 * [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (12 added, 2 changed, 100% complete)
 * [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (4 added, 100% complete)
+* [`ernestdefoe/buzz`](https://github.com/ernestdefoe/buzz) (8 added, 85% complete)
+* [`ernestdefoe/cadence`](https://github.com/ernestdefoe/cadence) (4 added, 35% complete)
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (18 added, 100% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (38 added, 4 changed, 95% complete)
+* [`ernestdefoe/sticker-book`](https://github.com/ernestdefoe/sticker-book) (6 added, 63% complete)
 * [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (6 added, 2 changed, 100% complete)
-* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (58 added, 22 changed, 100% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (58 added, 23 changed, 100% complete)
 * [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (44 added, 100% complete)
 * [`forumfortress/flarum`](https://github.com/Forum-Fortress/flarum) (6 added, 100% complete)
 
