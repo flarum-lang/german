@@ -15,7 +15,7 @@ CHANGELOG
 * [`datlechin/flarum-add-like-controls`](https://github.com/datlechin/flarum-add-like-controls) (100% complete)
 * [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (50% complete)
 * [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (50% complete)
-* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (33% complete)
+* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (100% complete)
 * [`ernestdefoe/quote-to-message`](https://github.com/ernestdefoe/quote-to-message) (100% complete)
 
 
@@ -33,12 +33,12 @@ CHANGELOG
 * [`ernestdefoe/sticker-book`](https://github.com/ernestdefoe/sticker-book) (122 added, 87% complete)
 * [`flarum/ai`](https://github.com/flarum/ai) (4 added, 72% complete)
 * [`fof/amazon-affiliation`](https://github.com/FriendsOfFlarum/amazon-affiliation) (4 added, 100% complete)
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (14 added, 2 changed, 98% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (20 added, 2 changed, 100% complete)
 * [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (2 added, 100% complete)
 * [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (6 added, 2 changed, 100% complete)
 * [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (58 added, 23 changed, 100% complete)
 * [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (44 added, 100% complete)
-* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (44 added, 92% complete)
+* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (46 added, 93% complete)
 * [`forumfortress/flarum`](https://github.com/Forum-Fortress/flarum) (6 added, 100% complete)
 
 
