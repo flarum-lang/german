@@ -14,7 +14,7 @@ fof-seo:
         review_prompt: 'Es ist Zeit, Ihre SEO-Einstellungen zu überprüfen!'
     header:
       health_check: Check-up
-      search_engines_info: 'Informationen zu Suchmaschinen'
+      search_engines_info: Suchmaschinen
       seo_settings: SEO-Einstellungen
       setup_ssl: 'SSL einrichten'
       sitemap_info: 'Informationen zur Sitemap'
@@ -70,12 +70,12 @@ fof-seo:
             reason: 'Du musst das durchgehen, um fortzufahren.'
           sitemap:
             button: 'Erfahre mehr über das Hinzufügen einer Sitemap'
-            label: 'Prüft, ob für dein Forum eine Sitemap zur Verfügung steht'
+            label: 'Prüft, ob für dein Forum eine Sitemap und robots.txt zur Verfügung steht'
             reason: 'Es wird dringend empfohlen, die Erweiterung „Sitemap“ von FriendsOfFlarum zu installieren!'
           social_media:
             button: 'Bild aktualisieren'
             label: 'Ein Social-Media-Bild einrichten'
-            reason: 'Du hast noch kein Social-Media-Bild für dein Forum festgelegt. Es wird empfohlen, eines festzulegen. Dein Favicon wird nun als Vorschaubild in den sozialen Medien verwendet.'
+            reason: 'Du hast kein Social-Media-Bild für dein Forum festgelegt. Es wird empfohlen, eines festzulegen. Ohne dieses Bild wird in den Social-Media-Vorschauen das App-Symbol des Forums verwendet, sofern eines hochgeladen wurde; andernfalls wird kein Bild angezeigt.'
           ssl:
             button: 'So richtest du SSL ein'
             label: 'Prüft, ob Ihre Website über eine sichere Verbindung (SSL/TLS) verfügt'
@@ -92,7 +92,7 @@ fof-seo:
         bing_heading: 'Fügen Sie Ihre Website zu den Bing-Suchergebnissen hinzu'
         bing_sitemap: 'Vergessen Sie nicht, die URL Ihrer Sitemap zu konfigurieren. Sobald Sie Ihre Website verifiziert haben, ist alles bereit, und Bing wird Ihre Website nun indizieren.'
         bing_visit: 'Wenn Sie Ihre Website zu den Bing-Suchergebnissen hinzufügen möchten, rufen Sie {link} auf und führen Sie die angegebenen Schritte aus. Nicht alle Felder müssen ausgefüllt werden.'
-        confirm_button: 'Ich habe das gelesen'
+        confirm_button: 'Ich habe mein Forum eingereicht'
         google_heading: 'Fügen Sie Ihre Website zu den Google-Suchergebnissen hinzu'
         google_sitemap: 'Nachdem Sie die Registrierung in der Google Search Console abgeschlossen haben, rufen Sie die Seite <b>Sitemaps</b> auf. Übermitteln Sie Ihre <b>sitemap.xml</b> an Google. Stellen Sie sicher, dass Google Ihre Sitemap crawlen kann und dies auch weiterhin tun wird.'
         google_visit: 'Wenn Sie Ihre Website in die Google-Suchergebnisse aufnehmen möchten, besuchen Sie {link}. Sie müssen Ihre Website hinzufügen und bestätigen, dass Sie der Inhaber der zugehörigen Domain sind.'
@@ -133,21 +133,37 @@ fof-seo:
     permissions:
       category_label: SEO
       configure_seo: 'SEO-Einstellungen bearbeiten'
+    sections:
+      links:
+        label: Links
+      search_results:
+        label: Suchergebnisse
+      social:
+        label: 'Teilen in sozialen Netzwerken'
+      structured_data:
+        description: 'Suchmaschinen lesen diese Inhalte, um Diskussionen zu verstehen und sie als Forenergebnisse anzuzeigen.'
+        label: 'Strukturierte Daten'
     settings:
       crawl:
         button: 'Einstellungen für das Beitrags-Crawling vornehmen'
         heading: 'Einstellungen für das Crawling von Diskussionsbeiträgen'
         help: 'Dies ist eine wichtige Einstellung, die sich darauf bezieht, wie Diskussionsbeiträge gecrawlt und in den Suchergebnissen dargestellt werden.'
+      dofollow:
+        domain_label: Do-Follow-Domain
+        forum_label: 'Dein Forum, ihm wird immer gefolgt'
+        label: Do-Follow-Domains
+        remove: '{domain} entfernen'
       indexing:
         heading: 'Steuerelemente für die Indizierung'
-        profiles_help: 'Wenn diese Option aktiviert ist, enthalten die Benutzerprofilseiten einen „noindex“-Meta-Tag, sodass sie aus den Suchergebnissen ausgeschlossen werden. Die Links auf der Seite werden weiterhin verfolgt, sodass Crawler die Inhalte, auf die sie verweisen, nach wie vor erreichen können.'
+        profiles_help: 'Wenn diese Funktion aktiviert ist, fügen die Benutzerprofilseiten einen „noindex“-Meta-Tag ein, sodass sie aus den Suchergebnissen ausgeschlossen bleiben. Andere „robots“-Anweisungen bleiben erhalten, einschließlich etwaiger „nofollow“-Einstellungen. Bei aktivierter FoF Sitemap werden die Profile zudem aus der Sitemap ausgeschlossen, und die „robots.txt“-Datei blockiert sie nicht mehr, sodass Suchmaschinen den „noindex“-Tag lesen können.'
         profiles_label: 'Profilseiten aus dem Index entfernen'
         tags_button: 'Tags auswählen'
-        tags_help: 'Beiträge in den ausgewählten Tags (sowie auf den jeweiligen Tag-Seiten) werden mithilfe eines „noindex“-Meta-Tags aus den Suchergebnissen ausgeschlossen. Links werden weiterhin verfolgt. Die Auswahl eines übergeordneten Tags umfasst auch dessen untergeordnete Tags.'
+        tags_help: 'Diskussionen in den ausgewählten Tags (sowie auf den jeweiligen Tag-Übersichtsseiten) werden mithilfe eines „noindex“-Meta-Tags aus den Suchergebnissen ausgeschlossen. Andere Robots-Anweisungen bleiben erhalten, einschließlich etwaiger „nofollow“-Einstellungen. Die Auswahl eines übergeordneten Tags umfasst auch dessen untergeordnete Tags. Bei aktivierter FoF-Sitemap werden diese ebenfalls aus der Sitemap ausgeschlossen, und falls die Datei „robots.txt“ Tag-Seiten blockiert, werden die mit „noindex“ gekennzeichneten Seiten wieder zugelassen, damit Suchmaschinen den „noindex“-Befehl lesen können.'
+        tags_label: 'Nicht indizierte Tags'
         tags_none_selected: 'Es werden keine Tags von der Indizierung ausgeschlossen.'
       info:
         maintain: 'Überprüfen Sie bei der Ersteinrichtung dieser Erweiterung alle Ihre Einstellungen. Passen Sie diese an, um die besten Suchergebnisse zu erhalten.'
-        overview: 'Diese Seite enthält einige weitere Einstellungen aus dem Admin-Bereich. Es ist jedoch ratsam, sich einen guten Überblick über diese Einstellungen zu verschaffen. Vergiss nicht, die SEO-Prüfung durchzuführen.'
+        overview: 'Die Forumbeschreibung entspricht der Einstellung auf der Seite „Grundeinstellungen“.'
       keywords:
         comma_note: 'Hinweis: Trenne die Stichwörter durch Kommas.'
         example: 'Beispiele: flarum, webentwicklung, forum, obst, sicherheit'
@@ -164,8 +180,11 @@ fof-seo:
         help_dofollow: 'Mit dieser Einstellung kannst du Domänen zur „Do-Follow“-Liste hinzufügen. Du kannst beispielsweise <i>flarum.org</i> hinzufügen, um sicherzustellen, dass Links zu dieser Website kein „nofollow“-Attribut erhalten.'
       social_media_image:
         heading: Social-Media-Bild
-        help_size: 'Es wird ein quadratisches Bild erwartet. Die empfohlene Größe beträgt 1200 x 1200 Pixel. Andernfalls verwende bitte ein Bild im Querformat; die empfohlene Größe hierbei beträgt 1200 x 630 Pixel.'
-        help_usage: 'Dieses Bild wird in den sozialen Medien verwendet, wenn ein Nutzer eine Seite deiner Website teilt (Facebook, 𝕏 (ehemals Twitter), Reddit).'
+        help_size: 'Verwende ein PNG- oder JPEG-Bild im Querformat mit einer Größe von 1200 × 630 Pixel.'
+        help_usage: 'Dieses Bild wird in den sozialen Medien verwendet, wenn ein Nutzer eine Seite deiner Website teilt (Facebook, 𝕏 (ehemals Twitter), Reddit). Ist kein Bild vorhanden, wird das App-Symbol des Forums verwendet, bei 𝕏 zusätzlich eine kleine Karte.'
+      structured_data:
+        replies_help: 'Beschreibe auch die Antworten auf jeder Diskussionsseite, einschließlich der Likes und Upvotes, sofern vorhanden. Ist diese Option deaktiviert, werden nur der Eröffnungsbeitrag und etwaige akzeptierte Antworten beschrieben.'
+        replies_label: 'Antworten mit einbeziehen'
       twitter_card:
         heading: 'Größe der Karte auf 𝕏 (ehemals Twitter)'
         help: 'Wenn ein Beitrag auf 𝕏 (ehemals Twitter) geteilt wird, wird er mit einem Bild angezeigt (sofern ein Bild für soziale Medien hinterlegt wurde). Dabei kann es sich um eine große Karte mit einem großen Bild oder um eine kleine Karte (Zusammenfassung) mit einem kleineren Bild handeln.'
@@ -175,6 +194,12 @@ fof-seo:
         button: 'Zurück zur Übersicht und erneut prüfen'
         heading: 'Hast du diese Einstellung aktualisiert?'
         help: 'Wenn du bereit bist, klicke auf die Schaltfläche unten, um den Status dieser Einstellung erneut zu überprüfen.'
+    sitemap_settings:
+      profiles_noindexed: 'FoF SEO blendet Benutzerprofile aus den Suchergebnissen aus, sodass sie auch in der Sitemap nicht aufgeführt werden. Um dies zu ändern, prüfe bitte die <a>Einstellungen von FoF SEO</a>.'
+    tabs:
+      indexing: Indizierung
+      links: Links
+      search: 'Suche & teilen'
   forum:
     controls:
       configure_seo: 'SEO konfigurieren'

@@ -33,7 +33,9 @@ acpl-mobile-tab:
       url_help:
         external: 'Die vollständige Adresse, inklusive <code>https://</code>.'
         internal: 'Der Teil der Adresse nach {baseUrl}, der mit einem Schrägstrich beginnt.'
+    retry_loading: 'Varianten und Elemente erneut laden'
     scroll_settings:
+      heading: Scrollverhalten
       threshold_help: 'Entfernung, die von der aktuellen Position aus gescrollt werden muss, um die Sichtbarkeit umzuschalten.'
       threshold_label: 'Bildlaufschwelle (px)'
       toggle_label: 'Sichtbarkeit beim Scrollen umschalten'
