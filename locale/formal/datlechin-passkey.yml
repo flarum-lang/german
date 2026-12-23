@@ -5,8 +5,8 @@
 datlechin-passkey:
   admin:
     group_modal:
-      require_passkey: 'Passkey für diese Gruppe erforderlich'
-      require_passkey_help: 'Die Mitglieder werden durch ein feststehendes Banner daran erinnert, bis sie mindestens einen Passkey registriert haben.'
+      require_passkey: 'Mitglieder daran erinnern, einen Passkey hinzuzufügen'
+      require_passkey_help: 'Mitglieder sehen ein Banner, bis sie einen hinzufügen. Sie können sich weiterhin mit ihrem Passwort anmelden.'
     settings:
       attestation_direct: Direkt
       attestation_indirect: Indirekt
@@ -19,7 +19,7 @@ datlechin-passkey:
       rp_id_label: 'ID der vertrauenden Partei'
       rp_name_help: 'Der Name, der den Benutzern in der Passkey-Eingabeaufforderung des Browsers angezeigt wird. Standardmäßig ist dies der Titel des Forums.'
       rp_name_label: 'Anzeigename der vertrauenden Partei'
-      throttle_label: 'Anmeldeversuche pro Minute je IP'
+      throttle_label: 'Zulässige Anzahl fehlgeschlagener Passkey-Anmeldungen pro Minute und IP-Adresse'
       title: Passkey
       user_verification_discouraged: 'Nicht empfohlen (nur Touch, weniger sicher)'
       user_verification_label: Benutzerverifikation
@@ -39,7 +39,11 @@ datlechin-passkey:
     counter_regression:
       body: "Hallo {username},\n\nDer Versuch, sich bei {forum} mit deinem Passkey „{device}“ anzumelden, ist fehlgeschlagen, da der Signaturzähler der Anmeldedaten niedriger war als der in unseren Unterlagen vermerkte. Dies ist ein eindeutiges Anzeichen dafür, dass die Anmeldedaten möglicherweise auf ein zweites Gerät kopiert wurden.\n\nDie Anmeldung wurde abgelehnt. Wir empfehlen dir, dich mit deinem Passwort anzumelden, diesen Passkey zu widerrufen und einen neuen zu registrieren. Falls du andere Geräte mit denselben Anmeldedaten konfiguriert hast, entferne diese ebenfalls aus deinem Passwort-Manager.\n\n{forum}\n"
       subject: 'Möglicher Passkey-Klon bei deinem {forum}-Konto festgestellt'
+    password_changed:
+      body: "Hallo {username},\n\nDas Passwort für dein Konto bei {forum} wurde geändert. Durch die Änderung werden die Passkeys nicht gelöscht: {count, plural, one {# passkey} other {# Passkeys}} können sich weiterhin anmelden.\n\nFalls du das Passwort geändert hast, weil jemand anderes Zugriff hatte, widerrufe alle Passkeys, die du nicht kennst:\n{url}\n\n{forum}\n"
+      subject: 'Passkeys auf deinem Konto bei {forum} überprüfen'
     registered:
+      body: "Hallo {username},\n\nDer Passkey „{device}“ wurde soeben zu deinem Konto bei {forum} hinzugefügt. Damit kannst du dich ohne Passwort anmelden.\n\nFalls du dies nicht selbst veranlasst hast, widerrufe den Passkey und melde dich auf deiner Sicherheitsseite von allen Sitzungen ab. Setze anschließend dein Passwort zurück:\n{url}\n\n{forum}\n"
       subject: 'Ein Passkey wurde deinem Konto bei {forum} hinzugefügt'
     revoked:
       actor_admin: 'Ein Moderator der Website hat ihn in deinem Namen entfernt.'
