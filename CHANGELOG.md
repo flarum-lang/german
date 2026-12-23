@@ -8,16 +8,19 @@ CHANGELOG
 **Added support for new extensions**:
 
 * [`datlechin/flarum-usercard-uid`](https://github.com/datlechin/flarum-usercard-uid) (100% complete)
+* [`datlechin/flarum-who-replied`](https://github.com/datlechin/flarum-who-replied) (100% complete)
 
 
 **Updated translations for extensions**:
 
+* [`datlechin/flarum-bbcode-hide-content`](https://github.com/datlechin/flarum-bbcode-hide-content) (4 changed, 62% complete)
 * [`datlechin/flarum-copy-links`](https://github.com/datlechin/flarum-copy-links) (2 added, 100% complete)
 * [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) (6 changed, 100% complete)
 * [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (6 added, 100% complete)
 * [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (6 added, 100% complete)
+* [`datlechin/flarum-scroll-buttons`](https://github.com/datlechin/flarum-scroll-buttons) (12 added, 100% complete)
 * [`datlechin/flarum-signup-button`](https://github.com/datlechin/flarum-signup-button) (2 added, 100% complete)
-* [`datlechin/flarum-title-length`](https://github.com/datlechin/flarum-title-length) (2 changed, 85% complete)
+* [`datlechin/flarum-title-length`](https://github.com/datlechin/flarum-title-length) (2 added, 8 changed, 100% complete)
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (12 changed, 100% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (20 added, 100% complete)
 
