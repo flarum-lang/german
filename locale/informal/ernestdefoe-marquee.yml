@@ -26,6 +26,7 @@ ernestdefoe-marquee:
     language_help: 'Die Sprachen der Film- und Fernsehtitel, Inhaltsangaben und Genres werden als Code wie z. B. „fr“, „de-DE“ oder „pt-BR“ angegeben. Lasse das Feld leer, um die Standardsprache des Forums zu verwenden. Die Spieldaten der IGDB sind auf Englisch (es gibt lediglich japanische und koreanische Namen), daher stammen die Spielbeschreibungen aus der entsprechenden Sprachversion von Wikipedia, sofern das Spiel dort aufgeführt ist, und der Rest wird übersetzt, wenn du einen DeepL-Schlüssel hinzufügst. Albumdaten sind direkt von den Künstlern selbst und Buchtitel, Umschlagbilder und Herausgeber folgen den Informationen von Open Library zur entsprechenden Auflage (Buchbeschreibungen liegen vornehmlich in Englisch vor. Bei bereits verlinkten Titeln wechselt die Sprache bei der nächsten Aktualisierung.'
     language_label: 'Sprache der Daten'
     language_placeholder: 'Die Forumsprache'
+    list_meta_help: 'Wird neben der Autorenzeile angezeigt. Unter den ersten beiden Auswahlmöglichkeiten wird jeweils ein TV-Staffel- oder Episodencode (Staffel 2, S03E03) angezeigt.'
     list_meta_kind_year: 'Art und Jahr (Spiel · 2026)'
     list_meta_label: 'Was die Diskussionsliste unter einer verlinkten Diskussion anzeigt'
     list_meta_none: Nichts
@@ -35,6 +36,7 @@ ernestdefoe-marquee:
     permissions:
       link_any: 'Verlinkten Titel aller Diskussionen ändern'
       link_own: 'Verlinkten Titel eigener Diskussionen ändern'
+    show_scores_label: 'Punktebewertungen und Rezensionen auf der Karte anzeigen'
     source_book: 'Bücher (Open Library, kein Schlüssel nötig)'
     source_game: 'Spiele (IGDB)'
     source_movie: 'Filme (TMDB)'
