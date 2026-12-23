@@ -18,7 +18,7 @@ CHANGELOG
 * [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) (6 changed, 100% complete)
 * [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (6 added, 100% complete)
 * [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (6 added, 100% complete)
-* [`datlechin/flarum-passkey`](https://github.com/datlechin/flarum-passkey) (14 added, 2 changed, 92% complete)
+* [`datlechin/flarum-passkey`](https://github.com/datlechin/flarum-passkey) (20 added, 8 changed, 95% complete)
 * [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (12 added, 6 changed, 100% complete)
 * [`datlechin/flarum-scroll-buttons`](https://github.com/datlechin/flarum-scroll-buttons) (12 added, 100% complete)
 * [`datlechin/flarum-signup-button`](https://github.com/datlechin/flarum-signup-button) (2 added, 100% complete)
