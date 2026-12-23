@@ -6,7 +6,7 @@ datlechin-title-length:
   admin:
     settings:
       limit_help: 'Aktiviere diese Option, um eine benutzerdefinierte Längenbegrenzung für Titel zu verwenden. Wenn deaktiviert, wird die Standard-Titellängenbegrenzung von Flarum verwendet.'
-      limit_label: 'Titellänge begrenzen aktivieren'
+      limit_label: 'Benutzerdefinierte Titellängen verwenden'
       max_help: 'Die maximale Länge des Titels, der maximale Wert ist 1000.'
       max_label: 'Maximale Länge'
       min_help: 'Die Mindestlänge des Titels, der Mindestwert ist 1.'

@@ -135,9 +135,9 @@ ernestdefoe-calendar:
     birthday_saved: 'Geburtstag gespeichert.'
     birthday_section: Geburtstag
     cancel: Abbrechen
-    cd_days: Tagen
+    cd_days: '{count, plural, one {Tag} other {Tage}}'
     cd_here: 'ist da!'
-    cd_hours: Stunden
+    cd_hours: '{count, plural, one {h} other {h}}'
     cd_live: 'Findet jetzt statt 🎉'
     cd_mins: Minuten
     cd_secs: Sekunden
@@ -179,9 +179,9 @@ ernestdefoe-calendar:
     field_url: 'Link (optional)'
     filter_all: 'Alle Veranstaltungen'
     happening_now: 'Findet gerade statt'
-    heat_active_days: 'Aktive Tage'
+    heat_active_days: '{count, plural, one {Aktiver Tag} other {Aktive Tage}}'
     heat_cell: '{count} am {date}'
-    heat_contributions: Beiträge
+    heat_contributions: '{count, plural, one {Beitrag} other {Beiträge}}'
     heat_current_streak: Tages-Serie
     heat_less: Weniger
     heat_longest_streak: 'längste Serie'
@@ -190,7 +190,7 @@ ernestdefoe-calendar:
     location: Ort
     location_placeholder: 'Hauptstrasse 23, Neustadt'
     memories_empty: 'Noch keine Erinnerungen für das heutige Datum – schaffe welche!'
-    memories_replies: '{count} Antworten'
+    memories_replies: '{count, plural, one {{count} Antwort} other {{count} Antworten}}'
     memories_title: 'An diesem Tag'
     memories_years_ago: 'vor {years} Jahren'
     nav: Kalender
@@ -205,7 +205,7 @@ ernestdefoe-calendar:
     picker_time: Zeit
     pulse_empty: 'Noch keine Aktivitäten.'
     pulse_title: Forum-Pulsschlag
-    pulse_total: '{count} Beiträge (120 d)'
+    pulse_total: '{count, plural, one {{count} Beitrag} other {{count} Beiträge}} (120d)'
     repeat_daily: Täglich
     repeat_monthly: Monatlich
     repeat_none: 'Nicht wiederholen'

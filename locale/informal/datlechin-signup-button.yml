@@ -4,4 +4,6 @@
 
 datlechin-signup-button:
   forum:
+    index:
+      sign_up_button: '=> core.ref.sign_up'
     sign_up: Registrieren

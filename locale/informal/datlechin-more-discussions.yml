@@ -5,13 +5,13 @@
 datlechin-more-discussions:
   admin:
     settings:
-      block_name_help: 'Name des Abschnitts (Standard <code>Neueste Diskussionen</code>)'
+      block_name_help: 'Lasse das Feld leer, um „Neueste Diskussionen“ zu verwenden.'
       block_name_label: Überschrift
       discussion_limit_help: 'Die Anzahl der anzuzeigenden Diskussionen (Standard <code>5</code>)'
       discussion_limit_label: Diskussionsanzahl
-      discussion_related_help: 'Suche nach verwandten Ergebnissen anhand des Diskussionstitels. <b>Achtung:</b> Dies kann die Leistung deiner Website erheblich beeinträchtigen, insbesondere wenn es sich um eine großes Forum handelt. Um dieses Problem zu beheben, verwende diese Option in Kombination mit der Erweiterung <b>clarkwinkelmann/flarum-ext-scout</b>.'
+      discussion_related_help: 'Zeige bei der Suche nur Beiträge an, deren Titel mit dem Titel dieses Beitrags übereinstimmen. In großen Foren kann dies etwas länger dauern.'
       discussion_related_label: 'Verwandte Diskussionen'
-      filter_by_help: 'Diskussionen filtern (Standard: <code>aktuellste</code>)'
+      filter_by_help: 'Für „Im Aufwärtstrend“ und „Meiste Stimmen“ ist FoF Gamification erforderlich.'
       filter_by_label: 'Sortieren nach'
       filter_dropdown:
         hot: 'Im Aufwärtstrend'

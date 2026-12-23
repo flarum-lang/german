@@ -3,6 +3,13 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 fof-oauth:
+  admin:
+    settings:
+      providers:
+        envato:
+          client_id_label: '=> fof-oauth.ref.settings.client_id'
+          client_secret_label: '=> fof-oauth.ref.settings.client_secret'
+          description: 'Erstelle unter {link} eine App mit den Berechtigungen zum Anzeigen des Benutzernamens, der E-Mail-Adresse und der Details des Kontoprofils.'
   forum:
     log_in:
       with_envato_button: '=> fof-oauth.forum.log_in.with_button'
