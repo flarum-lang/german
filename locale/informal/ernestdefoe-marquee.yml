@@ -4,6 +4,7 @@
 
 ernestdefoe-marquee:
   admin:
+    backdrop_color_help: 'Wird von allen Karten verwendet, die kein Hintergrundbild haben. Lasse das Feld leer, um die Bannerfarbe des Forums oder die Primärfarbe zu verwenden; bei einem Design, dessen Banner durchsichtig ist (Skylight, Duskline), sieht die Karte dann wie die Kopfzeile des Designs selbst aus.'
     backdrop_color_label: 'Kartenfarbe ohne Hintergrundbild'
     backdrop_tag_color_help: 'Eine Karte übernimmt die Farbe des Tags, auf das sich die Diskussion bezieht, mit oder ohne Hintergrundbild (das erste farbige Tag, wobei ein Tag der obersten Ebene Vorrang hat). Wenn die Tags unterschiedliche Farben haben oder gar keine, wird die oben angegebene Kartenfarbe verwendet oder, falls diese leer ist, die Farbe des Forums. Die Farbe wird entsprechend abgedunkelt, damit der Text lesbar bleibt.'
     backdrop_tag_color_label: 'Karten mit Farbe des Diskussions-Tags einfärben'
@@ -13,6 +14,7 @@ ernestdefoe-marquee:
     dock_icon_help: 'Ein Font-Awesome-Symbol auf der Schaltfläche anstelle des Coverbildes, z. B. „fas fa-film“ oder „fas fa-bars“ (die Namen sind auf fontawesome.com aufgeführt). Lasse das Feld leer, um das Cover anzuzeigen.'
     dock_icon_label: 'Symbol der Menü-Schaltfläche'
     dock_label: 'Titelmenü anzeigen, sobald an der Karte vorbeigescrollt wurde'
+    game_backdrop_help: 'IGDB verfügt für die meisten Spiele über umfangreiches Bildmaterial. Bei den übrigen Spielen kann für die Karte der größte Screenshot des Spiels verwendet werden (niemals einer, der zu klein ist, um scharf zu wirken). Jeder, der den verlinkten Titel einer Diskussion ändern kann, kann auch deren Hintergrund auswählen oder einen eigenen hochladen.'
     game_backdrop_label: 'Hintergründe der Karten von Spielen'
     game_backdrop_options:
       artwork: 'Nur Bildmaterial'
@@ -22,6 +24,7 @@ ernestdefoe-marquee:
     igdb_client_secret: 'Client Secret'
     igdb_help: 'Die Spiele stammen von IGDB, das von Twitch betrieben wird. <a>Registriere eine Anwendung in der Twitch-Entwicklerkonsole</a> (Client-Typ „Vertraulich“), erstelle einen Client-Schlüssel und füge beides hier ein. Der Schlüssel verbleibt auf dem Server. IGDB ist für nichtkommerzielle Foren kostenlos; ein kommerzielles Forum benötigt eine Partnerschaft mit IGDB.'
     igdb_label: 'Twitch-Anwendungs-Zugangsdaten für IGDB'
+    image_backdrop_color_help: 'Wird unterhalb und neben dem Hintergrundbild einer Karte angezeigt. Lasse das Feld leer, um die Farbe des Forums zu verwenden (wie oben).'
     image_backdrop_color_label: 'Kartenfarbe hinter einem Hintergrundbild'
     language_help: 'Die Sprachen der Film- und Fernsehtitel, Inhaltsangaben und Genres werden als Code wie z. B. „fr“, „de-DE“ oder „pt-BR“ angegeben. Lasse das Feld leer, um die Standardsprache des Forums zu verwenden. Die Spieldaten der IGDB sind auf Englisch (es gibt lediglich japanische und koreanische Namen), daher stammen die Spielbeschreibungen aus der entsprechenden Sprachversion von Wikipedia, sofern das Spiel dort aufgeführt ist, und der Rest wird übersetzt, wenn du einen DeepL-Schlüssel hinzufügst. Albumdaten sind direkt von den Künstlern selbst und Buchtitel, Umschlagbilder und Herausgeber folgen den Informationen von Open Library zur entsprechenden Auflage (Buchbeschreibungen liegen vornehmlich in Englisch vor. Bei bereits verlinkten Titeln wechselt die Sprache bei der nächsten Aktualisierung.'
     language_label: 'Sprache der Daten'
@@ -36,7 +39,10 @@ ernestdefoe-marquee:
     permissions:
       link_any: 'Verlinkten Titel aller Diskussionen ändern'
       link_own: 'Verlinkten Titel eigener Diskussionen ändern'
+    show_scores_help: 'TMDB Nutzerbewertungen, IGDB Kritker- und Mitgliederbewertungen und Open Library Bewertungen auf der Karte, Staffeln und Episoden.'
     show_scores_label: 'Punktebewertungen und Rezensionen auf der Karte anzeigen'
+    show_source_link_help: 'Die Schaltfläche unter der Karte, über die der Titel auf der entsprechenden Quelle geöffnet wird. Die kleine Quellenangabe („Spieldaten von IGDB.com“, Hinweis von TMDB) wird immer angezeigt: TMDB verlangt diesen Hinweis, und die Nutzungsbedingungen von IGDB schreiben eine Quellenangabe vor.'
+    show_source_link_label: 'Schaltfläche „Auf TMDB / IGDB anzeigen…“ anzeigen'
     source_book: 'Bücher (Open Library, kein Schlüssel nötig)'
     source_game: 'Spiele (IGDB)'
     source_movie: 'Filme (TMDB)'
@@ -151,6 +157,7 @@ ernestdefoe-marquee:
       backdrop_delete: 'Bild löschen'
       backdrop_deleted: 'Das Bild wurde gelöscht.'
       backdrop_for: 'Hintergrund für'
+      backdrop_help: 'JPG, PNG oder WebP, bis zu 8 MB. 1920 × 1080 oder größer sieht am besten aus. Das Hochladen oder Löschen eines Bildes wird sofort wirksam. Jeder Titel auf der Karte hat einen eigenen Hintergrund.'
       backdrop_label: Hintergrund
       backdrop_none: Keiner
       backdrop_own: 'Dein eigenes Bild'
@@ -160,6 +167,7 @@ ernestdefoe-marquee:
       change: 'Verknüpften Titel ändern'
       edit_card: 'Diese Karte bearbeiten'
       none: 'Diese Diskussion ist nicht mit einem Titel verknüpft.'
+      related_help: 'Die weiteren Teile einer Reihe, zum Beispiel die anderen Spiele einer Trilogie. Sie werden auf der Karte als Zeile angezeigt, und wenn man auf einen davon klickt, wird die entsprechende Karte an der Stelle eingeblendet.'
       related_label: 'Ähnliche Titel'
       related_placeholder: 'Ähnlichen Titel hinzufügen…'
       related_remove: '{title} entfernen'
