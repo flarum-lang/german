@@ -26,6 +26,7 @@ CHANGELOG
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (12 changed, 100% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (20 added, 100% complete)
 * [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (5 changed, 100% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (10 added, 100% complete)
 
 
 All changes: [2.0.43...2.0.44](https://github.com/flarum-lang/german/compare/2.0.43...2.0.44).
