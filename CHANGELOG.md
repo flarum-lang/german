@@ -7,7 +7,7 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
-* [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (4 added, 96% complete)
+* [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (20 added, 100% complete)
 
 
 All changes: [2.0.43...2.0.44](https://github.com/flarum-lang/german/compare/2.0.43...2.0.44).
