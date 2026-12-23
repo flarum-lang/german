@@ -209,10 +209,13 @@ fof-translate:
       chart_month_label: '{total, plural, one {# Anfrage} other {# Anfragen}} in diesem Zeitraum. Die meisten waren {peak} am {date}.'
       counted_since_text: 'Die Zahlen reichen bis zum {date} zurück.'
       discussions_heading: 'Meistübersetzte Diskussionen'
+      discussions_help: 'Wie oft Leser die gesamte Diskussion übersetzt haben.'
+      empty_text: 'In diesem Zeitraum hat niemand eine Übersetzung angefordert.'
       languages_heading: 'Am häufigsten angefragte Sprachen'
       load_failed_text: 'Nutzungsstatistiken konnten nicht geladen werden.'
       name_column: Name
       new_label: 'Neue Übersetzungen'
+      no_language_pack_text: 'Kein Sprachpaket aktiviert'
       period_label: Zeitraum
       period_options:
         month: 'Letzte 30 Tage'
