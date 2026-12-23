@@ -22,6 +22,7 @@ CHANGELOG
 * [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (12 added, 6 changed, 100% complete)
 * [`datlechin/flarum-scroll-buttons`](https://github.com/datlechin/flarum-scroll-buttons) (12 added, 100% complete)
 * [`datlechin/flarum-signup-button`](https://github.com/datlechin/flarum-signup-button) (2 added, 100% complete)
+* [`datlechin/flarum-tag-passwords`](https://github.com/datlechin/flarum-tag-passwords) (20 added, 38% complete)
 * [`datlechin/flarum-title-length`](https://github.com/datlechin/flarum-title-length) (2 added, 8 changed, 100% complete)
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (12 changed, 100% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (20 added, 100% complete)
