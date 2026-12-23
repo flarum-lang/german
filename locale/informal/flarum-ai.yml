@@ -108,6 +108,7 @@ flarum-ai:
       deprecated_text: '{model} ist veraltet.'
       heading: Modelle
       load_error_text: 'Die Liste der Modelle konnte nicht geladen werden.'
+      not_offered_text: '{connection} bietet nicht {model} an.'
       refresh_button: 'Liste der Modelle erneut laden'
     permissions:
       use_feature_label: 'KI verwenden: {feature}'
@@ -132,9 +133,13 @@ flarum-ai:
       error:
         credits_text: 'Laut dem Anbieter ist das Guthaben auf dem Konto aufgebraucht.'
         failed_text: 'Der Testaufruf ist fehlgeschlagen.'
+        limit_text: 'Diese Verbindung hat ihre {tokens} Tokens für diesen Monat aufgebraucht. Aufrufe werden ab dem {date} wieder möglich sein.'
         lost_text: 'Die Verbindung zum Forum ging verloren bevor der Test abgeschlossen wurde.'
+        not_configured_text: 'Diese Verbindung benötigt einen API-Schlüssel bevor sie verwendet werden kann.'
+        overloaded_text: 'Der Anbieter ist gerade beschäftigt oder nicht erreichbar. Bitte versuche es in Kürze erneut.'
         unreachable_text: 'Der Anbieter konnte nicht erreicht werden. Überprüfe die API-URL und stelle sicher, dass dieser Server sie erreichen kann.'
       ms_text: '{ms} ms'
+      passed_text: 'Verbunden: {model} hat nach {first} mit der Beantwortung begonnen und nach {total} beendet.'
       provider_status_text: 'Der Anbieter hat geantwortet {status}: {message}'
       provider_text: 'Der Anbieter hat mitgeteilt: {message}'
       reply_label: 'Die Antwort bisher'
