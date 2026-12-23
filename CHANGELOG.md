@@ -34,11 +34,12 @@ CHANGELOG
 * [`flarum/ai`](https://github.com/flarum/ai) (4 added, 72% complete)
 * [`fof/amazon-affiliation`](https://github.com/FriendsOfFlarum/amazon-affiliation) (4 added, 100% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (20 added, 2 changed, 100% complete)
+* [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (8 added, 28 changed, 100% complete)
 * [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (2 added, 100% complete)
 * [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (6 added, 2 changed, 100% complete)
 * [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (58 added, 23 changed, 100% complete)
 * [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (44 added, 100% complete)
-* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (60 added, 97% complete)
+* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (70 added, 100% complete)
 * [`forumfortress/flarum`](https://github.com/Forum-Fortress/flarum) (6 added, 100% complete)
 
 
