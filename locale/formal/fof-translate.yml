@@ -214,8 +214,10 @@ fof-translate:
       languages_heading: 'Am häufigsten angefragte Sprachen'
       load_failed_text: 'Nutzungsstatistiken konnten nicht geladen werden.'
       name_column: Name
+      new_help: 'Vom Übersetzungsdienst angefertigte Übersetzungen, einschließlich aktualisierter Fassungen.'
       new_label: 'Neue Übersetzungen'
       no_language_pack_text: 'Kein Sprachpaket aktiviert'
+      not_counted_text: 'Es liegen noch keine Zahlen vor. Die Zugriffe werden ab dem Zeitpunkt der Installation dieser Version gezählt und 12 Monate lang gespeichert.'
       period_label: Zeitraum
       period_options:
         month: 'Letzte 30 Tage'
@@ -223,9 +225,12 @@ fof-translate:
         year: 'Letzte 12 Monate'
       post_text: '{title} (Beitrag #{number})'
       posts_heading: 'Meistgefragter Beitrag'
+      posts_help: 'Wie oft Leser die im Beitrag integrierte Übersetzungsfunktion nutzten. Die Übersetzung der gesamten Diskussion zählt nicht.'
       requests_column: Anfragen
+      requests_help: 'Wie oft Leser einen Beitrag, es ist ne Umfrage oder eine ganze Diskussion übersetzten.'
       requests_label: Anfragen
       retry_button: 'Erneut versuchen'
+      stored_text: 'Der Cache enthält Übersetzungen von {posts, plural, one {# Beitrag} other {# Beiträgen}}, {discussions, plural, one {# Diskussionstitel} other {# Diskussionstiteln}} sowie {polls, plural, one {# Umfrage} other {# Umfragen}}, wobei jede Sprache separat gezählt wird.'
   api:
     already_in_language: 'Dieser Inhalt ist bereits in der ausgewählten Sprache verfügbar.'
     glossaries_failed: 'Die DeepL-Glossare konnten nicht geladen werden. Bitte überprüfe den API-Schlüssel.'
