@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.44 (XXXX-XX-XX)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (4 added, 96% complete)
+
+
+All changes: [2.0.43...2.0.44](https://github.com/flarum-lang/german/compare/2.0.43...2.0.44).
+
+
 2.0.43 (2026-12-23)
 -------------------
 
