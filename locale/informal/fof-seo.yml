@@ -233,6 +233,13 @@ fof-seo:
         managed_by: 'Bildquelle verwaltet durch {source}'
         placeholder: 'Bild-URL eingeben'
         upload: 'Datei hochladen'
+      include_replies:
+        help: 'Beschreibe die Antworten in den strukturierten Daten dieser Diskussion für Suchmaschinen. Eine akzeptierte Antwort wird immer beschrieben.'
+        label: 'Antworten mit einbeziehen'
+        options:
+          default: 'Forumstandard verwenden'
+          exclude: Ausschließen
+          include: Einbeziehen
       keywords:
         comma_note: 'Hinweis: Trenne die Stichwörter durch Kommas.'
         example: 'Beispiel: Flarum, Webentwicklung, Forum, Äpfel, Sicherheit'
