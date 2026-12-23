@@ -140,8 +140,10 @@ fof-translate:
         remove_button: '{term} entfernen'
       google:
         intro: 'Nutzt den kostenlosen Web-Endpunkt von Google Translate, sodass kein Konto und kein API-Schlüssel erforderlich sind. Es handelt sich um eine inoffizielle Lösung, die nach bestem Wissen und Gewissen bereitgestellt wird: Google kann stark ausgelastete Server drosseln oder sperren, und die Qualität liegt unter der der KI-basierten Übersetzer. Die Formatierung wird nach jeder Übersetzung überprüft, und eine Übersetzung, die nicht verifiziert werden kann, wird nicht gespeichert. Empfohlen zum Ausprobieren der Erweiterung oder für kleine Foren.'
+      offered_languages_help: 'Als Forumssprachen gelten diejenigen, für die ein Sprachpaket eingerichtet ist. Durch das zusätzliche Angebot der Browsersprache können Leser den Inhalt in eine Sprache übersetzen lassen, für die das Forum kein Sprachpaket bietet – es sei denn, sie haben selbst eine Forumssprache ausgewählt. Jede zusätzliche Sprache bedeutet mehr Übersetzungsanfragen, und ein Leser kann jede Sprache anfordern, die der Dienst unterstützt.'
       offered_languages_label: 'Sprachen, die Lesern angeboten werden'
       offered_languages_options:
+        browser: 'Forumsprachen und die Browsersprache des Lesers'
         forum: Forumsprachen
       ollama:
         api_key_help: 'Optionales Bearer-Token für einen Ollama-Server hinter einem authentifizierenden Reverse-Proxy. Kann auch über die Umgebungsvariable {env} festgelegt werden.'
@@ -201,9 +203,11 @@ fof-translate:
       success_text: 'Übersetzt von {source} in {target} innerhalb von {seconds} s'
       translation_label: Übersetzung
     usage:
+      cached_help: 'Übersetzungen, die ohne Rückgriff auf den Übersetzungsdienst geliefert wurden.'
       cached_label: 'Aus dem Cache bereitgestellt'
       chart_label: '{total, plural, one {# Anfrage} other {# Anfragen}} in diesem Zeitraum. Die meisten waren {peak} am {date}.'
       chart_month_label: '{total, plural, one {# Anfrage} other {# Anfragen}} in diesem Zeitraum. Die meisten waren {peak} am {date}.'
+      counted_since_text: 'Die Zahlen reichen bis zum {date} zurück.'
       discussions_heading: 'Meistübersetzte Diskussionen'
       languages_heading: 'Am häufigsten angefragte Sprachen'
       load_failed_text: 'Nutzungsstatistiken konnten nicht geladen werden.'
