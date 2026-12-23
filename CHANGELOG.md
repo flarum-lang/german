@@ -38,7 +38,7 @@ CHANGELOG
 * [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (6 added, 2 changed, 100% complete)
 * [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (58 added, 23 changed, 100% complete)
 * [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (44 added, 100% complete)
-* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (46 added, 93% complete)
+* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (54 added, 95% complete)
 * [`forumfortress/flarum`](https://github.com/Forum-Fortress/flarum) (6 added, 100% complete)
 
 
