@@ -5,8 +5,8 @@
 datlechin-bbcode-hide-content:
   admin:
     permissions:
-      bypass_like_label: 'Like-Anforderung umgehen'
-      bypass_reply_label: 'Antwort-Anforderung umgehen'
+      bypass_like_label: 'Inhalt anzeigen, der erst nach Liken sichtbar wird'
+      bypass_reply_label: 'Inhalt anzeigen, der erst nach Antworten sichtbar wird'
   forum:
     composer:
       hide_like_tooltip: 'Verbergen bis geliked wurde'

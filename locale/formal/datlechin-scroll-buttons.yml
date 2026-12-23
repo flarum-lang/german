@@ -8,3 +8,14 @@ datlechin-flarum-scroll-buttons:
     scroll_to_bottom_label: 'Nach unten scrollen'
     scroll_to_top_help: 'Zeigt einen Button um zum Anfang der Seite zu scrollen'
     scroll_to_top_label: 'Nach oben scrollen'
+datlechin-scroll-buttons:
+  admin:
+    settings:
+      scroll_to_bottom_help: 'Zeigt eine Schaltfläche an, über die man zum Seitenebde oder zum letzten Beitrag einer Diskussion gelangt.'
+      scroll_to_bottom_label: 'Schaltfläche „Zum Seitenende“'
+      scroll_to_top_help: 'Zeigt eine Schaltfläche an, über die man zum Seitenanfang oder zum ersten Beitrag einer Diskussion gelangt.'
+      scroll_to_top_label: 'Schaltfläche „Zum Seitenanfang“'
+  forum:
+    scroll_buttons:
+      scroll_to_bottom_button: 'Zum Seitenende'
+      scroll_to_top_button: 'Zum Seitenanfang'
