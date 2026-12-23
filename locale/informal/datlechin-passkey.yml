@@ -39,6 +39,8 @@ datlechin-passkey:
     counter_regression:
       body: "Hallo {username},\n\nDer Versuch, sich bei {forum} mit deinem Passkey „{device}“ anzumelden, ist fehlgeschlagen, da der Signaturzähler der Anmeldedaten niedriger war als der in unseren Unterlagen vermerkte. Dies ist ein eindeutiges Anzeichen dafür, dass die Anmeldedaten möglicherweise auf ein zweites Gerät kopiert wurden.\n\nDie Anmeldung wurde abgelehnt. Wir empfehlen dir, dich mit deinem Passwort anzumelden, diesen Passkey zu widerrufen und einen neuen zu registrieren. Falls du andere Geräte mit denselben Anmeldedaten konfiguriert hast, entferne diese ebenfalls aus deinem Passwort-Manager.\n\n{forum}\n"
       subject: 'Möglicher Passkey-Klon bei deinem {forum}-Konto festgestellt'
+    registered:
+      subject: 'Ein Passkey wurde deinem Konto bei {forum} hinzugefügt'
     revoked:
       actor_admin: 'Ein Moderator der Website hat ihn in deinem Namen entfernt.'
       actor_self: 'Du hast diesen Widerruf über die Registerkarte „Sicherheit“ veranlasst.'
@@ -55,14 +57,20 @@ datlechin-passkey:
       unsupported: 'Dieses Gerät unterstützt den von der Website geforderten Passkey-Typ nicht.'
       verifying: 'Passkey wird überprüft...'
     required:
-      body: 'In deiner Rolle musst du zunächst einen Passkey registrieren, bevor du fortfahren kannst.'
+      body: 'Deine Gruppe wird gebeten, Passkeys zu verwenden. Füge deinem Konto einen hinzu.'
       set_up: 'Jetzt einrichten'
     settings:
       add_button: 'Passkey hinzufügen'
       add_modal:
         cancel_button: Abbrechen
+        confirm_no_password_text: 'Kein Passwort? Melde dich ab, melde dich erneut an und füge dann den Passkey hinzu.'
+        confirm_passkey_button: 'Vorhandenen Passkey verwenden'
+        confirm_password_button: Bestätigen
+        confirm_password_placeholder: 'Aktuelles Passwort'
+        confirm_text: 'Du hast dich vor zu langer Zeit angemeldet. Bitte bestätige, dass du es wirklich bist, bevor du ein Passwort hinzufügst.'
         device_name_label: 'Name dieses Passkeys'
         device_name_placeholder: 'z. B. iPhone, MacBook, YubiKey'
+        incorrect_password_message: 'Das eingegebene Passwort ist falsch.'
         register_button: Registrieren
         title: 'Einen Passkey hinzufügen'
       alerts:

@@ -27,6 +27,8 @@ datlechin-posted-on:
       portable_media_player: 'Media Player'
       'smart display': Smart-Display
       'smart speaker': Smart-Lautsprecher
+      smart_display: Smart-Display
+      smart_speaker: 'Smarter Lautsprecher'
       smartphone: Handy
       tablet: Tablet
       tv: Fernseher
