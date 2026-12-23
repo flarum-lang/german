@@ -13,8 +13,8 @@ fof-horizon:
       mail_help: "Lege fest, wie viele E-Mails gleichzeitig versendet werden sollen. Jeder Worker versendet jeweils eine\nE-Mail, daher entspricht dieser Wert der Anzahl der gleichzeitig ausgehenden Nachrichten.\nStelle diesen Wert auf das Limit für gleichzeitige Verbindungen deines E-Mail-Anbieters ein, um dieses\nnicht zu überschreiten. Lasse das Feld leer, um den Standardwert (1) beizubehalten.\n"
       mail_title: E-Mail-Zustellung
       memory_limit: 'Speichergrenze für Master-Prozess (MB)'
-      memory_limit_help: "Speichergrenze für den Horizon-Master-Supervisor-Prozess: Wird diese überschritten,\nstartet sich der Master neu. Der Speicher jedes Workers wird von dessen jeweiligen Supervisor festgelegt.\n"
-      supervisor_help: "Horizon führt deine Wartschlangen-Worker in abgestuften Profilen aus (Standard, Schnell,\nLang, E-Mails). Die Anzahl der Worker, der Arbeitsspeicher und die Warteschlangen werden pro\nBereitstellung über die Umgebungsvariablen REDIS_HORIZON_*, die Datei config.php (unter\ndem Schlüssel „horizon“) oder den Horizon-Extender in extend.php konfiguriert – siehe die\nREADME-Datei der Erweiterung. Starte Horizon nach einer Änderung der Worker-Konfiguration neu.\n"
+      memory_limit_help: "Speichergrenze für den Horizon-Master-Supervisor-Prozess: Wird diese überschritten, wird der Master angehalten,\nbis dein Prozessmanager ihn erneut startet. Mindestens 64. Der Speicher jedes Workers wird von seinem jeweiligen Supervisor festgelegt.\n"
+      supervisor_help: "Horizon führt deine Warteschlangen-Worker in abgestuften Profilen aus (Standard, Schnell,\nEchtzeit, Lang, E-Mails). Die Anzahl der Worker, der Arbeitsspeicher und die Warteschlangen werden pro\nBereitstellung über die Umgebungsvariablen REDIS_HORIZON_*, die Datei config.php (unter\ndem Schlüssel „horizon“) oder den Horizon-Extender in extend.php konfiguriert – siehe die\nREADME-Datei der Erweiterung. Starte Horizon neu, nachdem diese Einstellungen geändert wurden.\nWenn du unten ein neues Limit festlegst, wird der Prozess angehalten, damit dein Prozessmanager ihn erneut starten kann.\n"
       supervisor_title: Horizon-Prozess
       trim_completed: 'Abgeschlossene Jobs (Minuten)'
       trim_completed_help: 'Gilt auch für unterdrückte Jobs.'
@@ -22,7 +22,7 @@ fof-horizon:
       trim_failed_help: 'Wie lange ein fehlgeschlagener Job im Horizon-Dashboard untersucht und erneut ausgeführt werden kann.'
       trim_failed_title: 'Fehlgeschlagene Jobs'
       trim_failed_title_help: "Fehlgeschlagene Aufträge werden in der Regel länger aufbewahrt, damit man Zeit hat, sie zu untersuchen und erneut auszuführen.\nEine Woche hat 10.080 Minuten.\n"
-      trim_help: "Hier kannst du einstellen, wie lange (in Minuten) Horizon\ndie letzten und fehlgeschlagenen Aufträge aufbewahren soll. In der Regel werden die letzten Aufträge\neine Stunde lang aufbewahrt, während alle fehlgeschlagenen Aufträge eine ganze Woche lang gespeichert werden.\n"
+      trim_help: "Wie lange, in Minuten, Jobs im Horizon-Dashboard angezeigt werden. Neue Jobs\nwerden sofort nach einer Änderung berücksichtigt; starte Horizon neu, damit die \nÄnderung auch bei der Bereinigung älterer Jobs berücksichtigt wird.\n"
       trim_monitored: 'Überwachte Jobs (Minuten)'
       trim_monitored_help: 'Jobs mit einem Tag, das du im Horizon-Dashboard überwachst.'
       trim_pending: 'Ausstehende Jobs (Minuten)'

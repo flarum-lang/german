@@ -6,21 +6,25 @@ datlechin-posted-on:
   admin:
     settings:
       display_mode_help: 'Details pro Beitrag. Die vollständige Aufschlüsselung ist jederzeit im Tooltip einsehbar.'
-      display_mode_label: 'Was neben einem Beitrag angezeigt werden soll'
-      display_mode_os_browser: 'Betriebssystem und Browser (z. B. Windows 11 · Chrome 147)'
-      display_mode_os_only: 'Nur Betriebssystem (z. B. Windows 11)'
+      display_mode_label: 'Neben Beiträgen anzeigen'
+      display_mode_os_browser: 'Betriebssystem und Browser (Windows 11 · Chrome 152)'
+      display_mode_os_only: 'Betriebssystem (Windows 11)'
+      display_mode_text: 'Der Tooltip zeigt immer das Betriebssystem, den Browser und das Gerät an.'
       skip_guests_help: 'Wenn aktiviert, erhalten Beiträge, die von Gastkonten verfasst wurden, keine Plattform-Metadaten.'
       skip_guests_label: 'Nicht für Gäste erfassen'
   forum:
     device_types:
       camera: Kamera
       'car browser': Auto
+      car_browser: Auto
       console: Konsole
       desktop: Desktop
       'feature phone': Telefon
+      feature_phone: Telefon
       peripheral: Peripheral
       phablet: Phablet
       'portable media player': Mediaplayer
+      portable_media_player: 'Media Player'
       'smart display': Smart-Display
       'smart speaker': Smart-Lautsprecher
       smartphone: Handy
