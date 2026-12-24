@@ -19,7 +19,7 @@ CHANGELOG
 * [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) (6 changed, 100% complete)
 * [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (6 added, 100% complete)
 * [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (6 added, 100% complete)
-* [`datlechin/flarum-passkey`](https://github.com/datlechin/flarum-passkey) (20 added, 8 changed, 95% complete)
+* [`datlechin/flarum-passkey`](https://github.com/datlechin/flarum-passkey) (24 added, 8 changed, 97% complete)
 * [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (12 added, 6 changed, 100% complete)
 * [`datlechin/flarum-scroll-buttons`](https://github.com/datlechin/flarum-scroll-buttons) (12 added, 100% complete)
 * [`datlechin/flarum-signup-button`](https://github.com/datlechin/flarum-signup-button) (2 added, 100% complete)
@@ -29,7 +29,10 @@ CHANGELOG
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (20 added, 100% complete)
 * [`flarum/ai`](https://github.com/flarum/ai) (10 added, 75% complete)
 * [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (5 changed, 100% complete)
+* [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (6 added, 100% complete)
 * [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (10 added, 100% complete)
+* [`huseyinfiliz/notificationhub`](https://github.com/huseyinfiliz/notificationhub) (2 added, 100% complete)
+* [`huseyinfiliz/stickiest`](https://github.com/huseyinfiliz/stickiest) (2 changed, 100% complete)
 
 
 All changes: [2.0.43...2.0.44](https://github.com/flarum-lang/german/compare/2.0.43...2.0.44).
