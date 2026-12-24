@@ -9,6 +9,7 @@ CHANGELOG
 
 * [`datlechin/flarum-usercard-uid`](https://github.com/datlechin/flarum-usercard-uid) (100% complete)
 * [`datlechin/flarum-who-replied`](https://github.com/datlechin/flarum-who-replied) (100% complete)
+* [`huseyinfiliz/show-password`](https://github.com/huseyinfiliz/show-password) (100% complete)
 
 
 **Updated translations for extensions**:
