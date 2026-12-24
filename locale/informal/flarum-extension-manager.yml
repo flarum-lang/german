@@ -192,6 +192,7 @@ flarum-extension-manager:
     run:
       abandoned:
         intro: '{count, plural, one {Ein Paket} other {# Pakete}} in dieser {mode, select, install {Installation} other {Aktualisierung}} {count, plural, one {wurde} other {wurden}} verworfen.'
+        intro_stopped: '{count, plural, one {Ein Paket, das} other {# Pakete, die}} diese {mode, select, install {Installation} other {Aktualisierung}} mitbringen würde {count, plural, one {ist} other {sind}} wird nicht mehr gepflegt. Das ist nicht der Grund, warum es aufgehört hat.'
         no_replacement: '{package}: Es wurde kein Ersatz angegeben'
         replaced: '{package}: verwende stattdessen {replacement}'
       another_driver: 'Ein Hintergrundprozess führt gerade den nächsten Schritt aus, daher überwacht diese Seite lediglich.'
@@ -428,11 +429,18 @@ flarum-extension-manager:
       and_more: 'und {count} weitere'
       assets_published: 'Assets veröffentlicht'
       composer_failed: 'Composer fehlgeschlagen:'
+      core_db_failed: 'Die Dateien von Flarum wurden aktualisiert, die Datenbank konnte jedoch nicht aktualisiert werden: {error}'
+      core_db_failed_undone: 'Die Dateien von Flarum wurden aktualisiert, die Datenbank konnte jedoch nicht aktualisiert werden ({error}), sodass die Aktualisierung rückgängig gemacht wurde, bevor die Seite mit der Meldung „Flarum aktualisieren“ angezeigt wurde.'
+      core_db_unchanged: 'die Datenbank vermerkt nach der Migration immer noch Flarum {version}.'
+      core_moved: 'Flarum wurde von {from} nach {to} verschoben, sodass die Datenbank sofort auf den neuesten Stand gebracht wurde'
+      core_same_version: 'Flarum speichert weiterhin {version}, die Version seines neuen Codes, sodass seine Datenbank mit den anderen Migrationen auf den neuesten Stand gebracht wird'
       downloaded: '{package} heruntergeladen'
       flarum_command_failed: '`flarum {command}` fehlgeschlagen:'
       health_ok_after: 'Die Website antwortet nach der Aktualisierung normal.'
       health_ok_before: 'Die Webseite antwortet vor dem Beginn.'
       limit_joiner: 'und '
+      migrations_none: 'Migrationen werden ausgeführt (keine Datenbankänderungen)'
+      migrations_run: 'Migrationen durchgeführt: {count, plural, one {# Datenbankänderung} other {# Datenbankänderungen}}, die durch das Rückgängigmachen dieses Updates rückgängig gemacht werden'
       no_archive: 'Für {package} steht kein Archiv zum Herunterladen zur Verfügung. Es wurde wahrscheinlich aus dem Quellcode oder aus einem Repository installiert, auf das der Erweiterungsmanager nicht zugreifen kann.'
       not_in_plan: '{package} wurde nicht eingeplant.'
       nothing_changed_install: 'Es hat sich nichts geändert – dieses Paket ist in dieser Version bereits installiert.'
@@ -470,6 +478,8 @@ flarum-extension-manager:
     health:
       answered: 'Die Webseite hat geantwortet mit {status}.'
       no_response: 'keine Antwort'
+    migrations:
+      irreversible: 'Es wurde nichts rückgängig gemacht: Diese Aktualisierung hat die Datenbank mit {migration} geändert, was sich nicht rückgängig machen lässt. Würde man die alte Version wiederherstellen, würde sie auf einer Datenbank laufen, für die sie nicht geschrieben wurde.'
     permissions:
       and_more: '… und {count} weitere'
     php_path:
