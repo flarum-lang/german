@@ -114,7 +114,10 @@ fof-polls:
       poll_option_image:
         help: 'Lade ein Bild hoch, das neben der Umfrage-Antwort angezeigt werden soll (optional).'
         label: Umfrage-Antwortbild
+      public_poll_error: 'Mitglieder haben bereits abgestimmt, daher kann nicht angezeigt werden, wer abgestimmt hat.'
+      public_poll_has_votes: 'Diese Funktion kann nicht aktiviert werden, sobald Mitglieder abgestimmt haben.'
       public_poll_label: 'Alle dürfen sehen, wer abgestimmt hat'
+      public_poll_turning_off: 'Sobald Mitglieder abgestimmt haben, kann diese Funktion nicht mehr aktiviert werden.'
       question_placeholder: Frage
       settings_label: Abstimmung
       submit: Speichern

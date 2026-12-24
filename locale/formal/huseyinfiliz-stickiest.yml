@@ -27,7 +27,7 @@ huseyinfiliz-stickiest:
       show_sticky_highlight_label: 'Hervorhebung für gepinnte Diskussionen anzeigen'
       show_tag_sticky_help: 'Wenn deaktiviert, werden angepinnte Diskussionen nur angezeigt, wenn man sich das jeweilige Tag ansieht.'
       show_tag_sticky_label: 'Angepinnte Themen in „Alle Diskussionen“ anzeigen'
-      stickiest_icon_help: 'Font Awesome-Symbolklasse (z. B. fas fa-star)'
+      stickiest_icon_help: 'Wähle ein Symbol aus oder gib eine Font-Awesome-Symbolklasse ein (z. B. fas fa-star).'
       stickiest_icon_label: 'Symbol für die „besonders wichtig“ Markierung'
   forum:
     badge:

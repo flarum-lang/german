@@ -118,3 +118,9 @@ datlechin-passkey:
     anonymize_description: 'Alle Passkeys dieses Benutzers werden widerrufen.'
     delete_description: 'Alle Passkeys dieses Benutzers werden gelöscht.'
     export_description: 'Enthält für jeden registrierten Passkey das Geräte-Label, den Zeitstempel der letzten Nutzung, die IP-Adresse und Metadaten zum Authentifikator. Öffentliche Schlüssel dienen zur Identifizierung einer Anmeldeinformation, können jedoch nicht zur Fälschung einer Anmeldung verwendet werden.'
+flarum-audit:
+  lib:
+    browser:
+      user:
+        logged_in_with_passkey: 'Im Konto von {username} mit Passkey {device} angemeldet'
+        passkey_added: 'Passkey {device} wurde zum Konto von {username} hinzugefügt'

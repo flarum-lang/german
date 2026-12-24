@@ -15,6 +15,7 @@ huseyinfiliz-notificationhub:
     settings:
       add_button: 'Benachrichtigungsart hinzufügen'
       add_notification_type: 'Benachrichtigungsart hinzufügen'
+      delete_button: Löschen
       delete_confirm: 'Möchtest du diese Benachrichtigungsart und alle zugehörigen Benachrichtigungen wirklich löschen?'
       edit_notification_type: 'Benachrichtigungsart bearbeiten'
       fields:
