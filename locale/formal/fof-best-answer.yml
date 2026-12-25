@@ -32,6 +32,8 @@ fof-best-answer:
       enabled_tags_label: 'Aktivierte Tags'
       label:
         advanced: Erweitert
+        display: Anzeige
+        display_notice: 'Wie „beste Antworten“ in Diskussionen und Diskussionslisten angezeigt werden.'
         general: Allgemein
         reminders: Erinnerungen
         reminders_notice: 'Erinnerungen fordern den Verfasser einer Diskussion auf, eine beste Antwort auszuwählen. Sie werden von einer stündlich ausgeführten Aufgabe versendet, daher muss der Flarum-Scheduler eingerichtet sein.'

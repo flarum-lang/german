@@ -22,6 +22,9 @@ ianm-follow-users:
       be_followed_label: 'Benutzer dürfen folgen'
       follow_label: 'Darf anderen Benutzern folgen'
       view_followed_users_label: 'Anzeigen, welchen Benutzern ein Mitglied folgt'
+    sections:
+      profiles:
+        label: Profile
     settings:
       button-on-profile-label: 'Schaltfläche „Folgen“ direkt in der Kopfzeile des Benutzerprofils anzeigen'
       quick-follow-help: 'Ist diese Option aktiviert, folgt der Nutzer einer Person, auf die er noch nicht abonniert ist, sofort auf dieser Stufe, wenn er auf „Folgen“ klickt, ohne dass er dazu aufgefordert wird. Die Stufe kann anschließend geändert werden.'
