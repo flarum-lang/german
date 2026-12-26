@@ -12,7 +12,7 @@ fof-cookie-consent:
       buttonBackgroundColor: Hintergrund
       buttonTextColor: Text
       catchall_title: 'Nicht deklarierte Cookies'
-      colors_help: "Das Banner passt sich dem Design deines Forums an, einschließlich des Dunkelmodus. Lege eine Farbe fest,\num das Design zu überschreiben – lasse das Feld leer, um das Standarddesign zu übernehmen.\n"
+      colors_help: "Das Banner passt sich dem Design deines Forums an, einschließlich des Dunkelmodus. Legen eine Farbe\nfest, um das Design zu überschreiben – lasse das Feld leer, um die Standardeinstellung zu übernehmen.\nEine von dir festgelegte Farbe bleibt im Hell- und Dunkelmodus gleich; lege daher neben der Textfarbe\nauch eine Hintergrundfarbe fest. Wenn du nur einen Hintergrund festlegst, wird der Text schwarz oder\nweiß dargestellt, um die Lesbarkeit zu gewährleisten.\n"
       configuration_button_title: 'Link „Weitere Informationen“'
       configuration_title: Einstellmöglichkeiten
       equalWeightButtons: 'Beide Schaltflächen gleiche darstellen'
