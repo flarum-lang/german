@@ -2,6 +2,46 @@ CHANGELOG
 =========
 
 
+2.0.44 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`datlechin/flarum-usercard-uid`](https://github.com/datlechin/flarum-usercard-uid) (100% complete)
+* [`datlechin/flarum-who-replied`](https://github.com/datlechin/flarum-who-replied) (100% complete)
+* [`huseyinfiliz/show-password`](https://github.com/huseyinfiliz/show-password) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`datlechin/flarum-bbcode-hide-content`](https://github.com/datlechin/flarum-bbcode-hide-content) (6 added, 4 changed, 100% complete)
+* [`datlechin/flarum-copy-links`](https://github.com/datlechin/flarum-copy-links) (2 added, 100% complete)
+* [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) (6 changed, 100% complete)
+* [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (6 added, 100% complete)
+* [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (6 added, 100% complete)
+* [`datlechin/flarum-passkey`](https://github.com/datlechin/flarum-passkey) (28 added, 8 changed, 100% complete)
+* [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (12 added, 6 changed, 100% complete)
+* [`datlechin/flarum-scroll-buttons`](https://github.com/datlechin/flarum-scroll-buttons) (12 added, 100% complete)
+* [`datlechin/flarum-signup-button`](https://github.com/datlechin/flarum-signup-button) (2 added, 100% complete)
+* [`datlechin/flarum-tag-passwords`](https://github.com/datlechin/flarum-tag-passwords) (20 added, 38% complete)
+* [`datlechin/flarum-title-length`](https://github.com/datlechin/flarum-title-length) (2 added, 8 changed, 100% complete)
+* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (12 changed, 95% complete)
+* [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (20 added, 100% complete)
+* [`flarum/ai`](https://github.com/flarum/ai) (10 added, 75% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (18 added, 58% complete)
+* [`fof/best-answer`](https://github.com/FriendsOfFlarum/best-answer) (4 added, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (2 changed, 100% complete)
+* [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (5 changed, 100% complete)
+* [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (6 added, 100% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (10 added, 100% complete)
+* [`huseyinfiliz/notificationhub`](https://github.com/huseyinfiliz/notificationhub) (2 added, 100% complete)
+* [`huseyinfiliz/stickiest`](https://github.com/huseyinfiliz/stickiest) (2 changed, 100% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (8 added, 4 changed, 100% complete)
+
+
+All changes: [2.0.43...2.0.44](https://github.com/flarum-lang/german/compare/2.0.43...2.0.44).
+
+
 2.0.43 (2026-12-23)
 -------------------
 
