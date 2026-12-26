@@ -30,12 +30,13 @@ CHANGELOG
 * [`flarum/ai`](https://github.com/flarum/ai) (10 added, 75% complete)
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (18 added, 58% complete)
 * [`fof/best-answer`](https://github.com/FriendsOfFlarum/best-answer) (4 added, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (2 changed, 100% complete)
 * [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (5 changed, 100% complete)
 * [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (6 added, 100% complete)
 * [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (10 added, 100% complete)
 * [`huseyinfiliz/notificationhub`](https://github.com/huseyinfiliz/notificationhub) (2 added, 100% complete)
 * [`huseyinfiliz/stickiest`](https://github.com/huseyinfiliz/stickiest) (2 changed, 100% complete)
-* [`ianm/follow-users`](https://github.com/imorland/follow-users) (2 added, 95% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (8 added, 4 changed, 100% complete)
 
 
 All changes: [2.0.43...2.0.44](https://github.com/flarum-lang/german/compare/2.0.43...2.0.44).
