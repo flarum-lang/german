@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.45 (XXXX-XX-XX)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`tryhackx/flarum-topic-rating`](https://github.com/TryHackX/flarum-topic-rating) (22 added, 14 changed, 51% complete)
+
+
+All changes: [2.0.44...2.0.45](https://github.com/flarum-lang/german/compare/2.0.44...2.0.45).
+
+
 2.0.44 (2026-12-27)
 -------------------
 
