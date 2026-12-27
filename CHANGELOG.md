@@ -34,6 +34,7 @@ CHANGELOG
 * [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (5 changed, 100% complete)
 * [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (6 added, 100% complete)
 * [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (10 added, 100% complete)
+* [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) (28 added, 2 changed, 100% complete)
 * [`huseyinfiliz/notificationhub`](https://github.com/huseyinfiliz/notificationhub) (2 added, 100% complete)
 * [`huseyinfiliz/stickiest`](https://github.com/huseyinfiliz/stickiest) (2 changed, 100% complete)
 * [`ianm/follow-users`](https://github.com/imorland/follow-users) (8 added, 4 changed, 100% complete)
