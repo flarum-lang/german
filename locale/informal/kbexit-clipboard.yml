@@ -5,6 +5,8 @@
 linkrobins-clipboard:
   admin:
     settings:
+      always_show_help: 'Zeigt die Schaltfläche „Kopieren“ stets bei jedem Code-Block an. Wenn deaktiviert, erscheint sie auf dem Computer, sobald du mit der Maus über einen Code-Block fährst und wird auf Smartphones immer angezeigt.'
+      always_show_label: 'Kopieren-Schaltfläche immer anzeigen'
       codeLang_help: 'Zeige die erkannte Programmiersprache oben rechts in jedem Code-Block an (z. B. Python, Bash, JavaScript). Dazu ist ein Syntax-Highlighter erforderlich, der deinen Code-Elementen „language-X“-Klassen hinzufügt.'
       codeLang_label: 'Sprachbezeichnung in Codeblöcken anzeigen'
       copy_enable_help: 'Wenn aktiviert, erscheint bei jedem Code-Block in Beiträgen eine Schaltfläche zum Kopieren. Besucher können darauf klicken, um den Code in ihre Zwischenablage zu kopieren.'

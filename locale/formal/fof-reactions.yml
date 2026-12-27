@@ -63,6 +63,8 @@ fof-reactions:
         react_own_posts_help: 'Wenn aktiviert, können Benutzer auf ihre eigenen Beiträge und Nachrichten im Forum reagieren, sofern sie dazu berechtigt sind. Um zu verhindern, dass Benutzer auf ihre eigenen Beiträge reagieren, deaktiviere diese Einstellung.'
         react_own_posts_label: 'Benutzer können auf eigene Beiträge reagieren,'
         save_settings: 'Einstellungen speichern'
+        show-reaction-times: 'Anzeigen, wann Benutzer reagiert haben'
+        show-reaction-times-help: 'Zeigt jedem, der diese Liste sehen kann, die Uhrzeit neben jedem Namen in der Liste der Personen an, die reagiert haben. Reaktionen aus der Zeit, bevor die Uhrzeit erfasst wurde, werden nicht angezeigt.'
     permissions:
       delete_post_reactions_label: 'Reaktionen auf Beiträge löschen'
       react_messages_label: 'Auf Nachrichten reagieren'

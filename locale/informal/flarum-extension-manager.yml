@@ -421,6 +421,8 @@ flarum-extension-manager:
       disk_free: 'Speicherplatz: {gb} GB frei'
       disk_unknown: 'Speicherplatz: unbekannt'
       memory: 'Speicher: {memory}'
+      time_limit: 'Ausführungslimit: {seconds} Sekunden'
+      time_none: 'Ausführungslimit: keines'
       unlimited: unbegrenzt
     change:
       added: '{package} {version} (neu)'
@@ -456,16 +458,21 @@ flarum-extension-manager:
       save_before_resolve_failed: 'Eine Kopie von {file} konnte vor der Auflösung nicht gespeichert werden, daher wurde nichts gestartet.'
       swapped: '{count, plural, one {# Paket wurde} other {# Pakete wurden}} eingerichtet'
       the_error_was: 'Der Fehler war: {error}'
+      tidy_nothing: 'Es sind keine alten Rollback-Kopien zu entfernen.'
+      tidy_removed: '{count, plural, one {# alte Rollback-Kopie wurde} other {# alte Rollback-Kopien wurden}} entfernt, wodurch {size} freigegeben wurde.'
       tidy_rest_tonight: 'Der Rest wird heute nacht aufgeräumt.'
       wait_too_long: 'Die Dateien wurden aktualisiert. Dieser Host liest sie erst {seconds, plural, one {in einer Sekunde} other { alle # Sekunden}} erneut ein, was hier zu lange dauert – starte PHP-FPM neu, damit die Aktualisierung sofort wirksam wird.'
+      web_cache_cleared: 'Der Cache für kompilierten Code des Webservers wurde geleert, sodass nun die neuen Dateien verwendet werden.'
       will_change: '{count, plural, one {# Paket} other {# Pakete}} werden geändert: {list}'
     config:
       basic_needs_username: 'https-basic benötigt einen Benutzernamen sowie ein Passwort.'
+      credential_empty: 'Die Anmeldedaten sind leer.'
       json_encode_failed: '{file} konnte nicht kodiert werden: {error}'
       json_invalid: '{file} ist kein gültiges JSON, daher wird es vom Extension Manager nicht überschrieben. Korrigiere es zunächst manuell – {error}.'
       json_refuse_write: 'Das Schreiben von {file} wird verweigert: Das Ergebnis lässt sich nicht analysieren.'
       json_replace_failed: '{path} konnte nicht ersetzt werden.'
       json_unreadable: '{path} konnte nicht gelesen werden.'
+      no_credential: 'Für diesen Host sind keine Anmeldedaten gespeichert.'
       repo_exists: 'Dieses Repository ist bereits eingerichtet.'
       repo_missing: 'Dieses Repository ist nicht in composer.json.'
       repo_needs_url: 'Ein Repository benötigt eine URL.'
@@ -479,6 +486,7 @@ flarum-extension-manager:
       answered: 'Die Webseite hat geantwortet mit {status}.'
       no_response: 'keine Antwort'
     migrations:
+      already_reversed: 'Bereits rückgängig gemacht: {list}.'
       irreversible: 'Es wurde nichts rückgängig gemacht: Diese Aktualisierung hat die Datenbank mit {migration} geändert, was sich nicht rückgängig machen lässt. Würde man die alte Version wiederherstellen, würde sie auf einer Datenbank laufen, für die sie nicht geschrieben wurde.'
     permissions:
       and_more: '… und {count} weitere'
@@ -491,11 +499,16 @@ flarum-extension-manager:
       not_readable: '{path} konnte nicht gelesen werden.'
     restore:
       command_failed: 'Die Dateien sind wieder da, aber der Befehl `php flarum {command}` ist fehlgeschlagen, sodass das Forum möglicherweise weiterhin die Assets der neueren Version bereitstellt. Führe zum Abschluss die Befehle `php flarum assets:publish`, `php flarum cache:clear`, `php flarum extension-manager:repair-formatter` und `php flarum extension-manager:rebuild-assets` aus.'
+    rollback:
+      remove_failed: '{path} konnte während des Rollbacks nicht entfernt werden'
+      restore_failed: '{from} konnte nicht zu {to} wiederhergestellt werden'
+      restored: '{file} wiederhergestellt'
     run:
       failed_during: 'Fehlgeschlagen während {step}: {error}'
       finished: Abgeschlossen
       finished_phase: '{phase} abgeschlossen'
       no_worker: 'In diesem Forum gibt es keinen Hintergrundprozess, lasse diese Seite daher bitte geöffnet, bis der Vorgang abgeschlossen ist. Solltest du die Seite dennoch schließen, wird der Vorgang an der Stelle fortgesetzt, an der er unterbrochen wurde.'
+      nothing_to_undo: 'nichts rückgängig zu machen'
       queue_worker: Warteschlangenprozess
       rolled_back: 'Rückgängig gemacht: {undone}'
       starting: 'Wird gestartet'
