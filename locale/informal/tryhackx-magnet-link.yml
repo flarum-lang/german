@@ -57,7 +57,7 @@ tryhackx-magnet-link:
       thanks: 'Vielen Dank für deine Unterstützung!'
       title: 'Unterstütze diese Erweiterung'
   forum:
-    clicks: 'Klicks:'
+    clicks: Klicks
     completed: 'Heruntergeladen:'
     copy_link: 'Magnet-Link in die Zwischenablage kopieren'
     editor:
@@ -66,7 +66,7 @@ tryhackx-magnet-link:
       tooltip: 'Magnet-Link einfügen'
     email_not_confirmed: 'Bitte bestätige deine E-Mail-Adresse, um Magnet-Links anzuzeigen.'
     errors:
-      invalid_magnet: 'Ungültiges Magnet-Link-Format'
+      invalid_magnet: 'Dies ist kein gültiger Magnet-Link.'
       load_failed: 'Magnetdaten konnten nicht geladen werden'
       no_http_trackers: 'Es sind keine HTTP(S)-Tracker verfügbar'
       no_response: 'Kein Tracker hat geantwortet'
@@ -82,13 +82,13 @@ tryhackx-magnet-link:
     register: Registrieren
     rename:
       cancel: Abbrechen
-      label: 'Benutzerdefinierter Name:'
+      label: 'Name in diesem Beitrag'
       modal_title: 'Torrent umbenennen'
       restore: 'Ursprünglichen Namen wiederherstellen'
       save: Speichern
       tooltip: 'Torrent umbenennen'
     seeds: 'Seeds:'
-    size: 'Größe:'
+    size: Größe
     tooltip:
       header: Magnet-Links
       loading: 'Magnetdaten werden geladen...'
