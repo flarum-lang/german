@@ -130,7 +130,7 @@ tryhackx-homepage-blocks:
       tracker_message: 'Tracker Infonachricht'
       tracker_sub_message: 'Tracker Info-Unter-Nachricht'
       tracker_urls: 'Tracker Announce-URLs'
-      tracker_urls_help: 'Eine URL pro Zeile'
+      tracker_urls_help: 'Eine pro Zeile.'
     support:
       button: 'Unterstütze die Entwicklung'
       copy: 'Adresse kopieren'

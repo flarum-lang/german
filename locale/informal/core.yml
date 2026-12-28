@@ -699,7 +699,7 @@ core:
       cannot_reply_button: Antworten
       cannot_reply_text: 'Du hast keine Berechtigung, auf diese Diskussion zu antworten.'
       delete_button: '=> core.ref.delete'
-      delete_confirmation: 'Möchtest du die Diskussion wirklich löschen?'
+      delete_confirmation: 'Möchtest du die Diskussion und alle Beiträge darin wirklich löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.'
       delete_forever_button: '=> core.ref.delete_forever'
       log_in_to_reply_button: 'Antworten (Anmelden)'
       rename_button: '=> core.ref.rename'
@@ -839,13 +839,13 @@ core:
         title: '=> core.ref.new_token'
         title_placeholder: Titel
       revoke_access_token: Widerrufen
-      revoke_access_token_confirmation: '=> core.ref.generic_confirmation_message'
+      revoke_access_token_confirmation: 'Dieser Vorgang kann nicht rückgängig gemacht werden.'
       session_terminated: '{count, plural, one {Sitzung beendet} other {# Sitzungen beendet}}.'
       session_termination_failed: 'Beim Beenden deiner Sitzungen ist ein Fehler aufgetreten.'
       sessions_heading: 'Aktive Sitzungen'
       show_access_token: 'Token anzeigen'
       terminate_all_other_sessions: 'Alle anderen Sitzungen beenden'
-      terminate_all_other_sessions_confirmation: '=> core.ref.generic_confirmation_message'
+      terminate_all_other_sessions_confirmation: 'Diese Aktion kann nicht rückgängig gemacht werden.'
       terminate_session: Beenden
       title: '=> core.ref.security'
       token_item_title: '{title} - {token}'

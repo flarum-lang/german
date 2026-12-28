@@ -24,7 +24,7 @@ tryhackx-thumb-sliders:
     fallback:
       clear_selection: 'Keine Auswahl verwenden'
       confirm_delete: 'Dieses Bild löschen?'
-      delete: Löschen
+      delete: '{file} löschen'
       delete_modal_cancel: Abbrechen
       delete_modal_error: 'Dieses Bild konnte nicht gelöscht werden. Bitte versuche es erneut.'
       delete_modal_title: 'Ausweichbild löschen'
@@ -67,7 +67,7 @@ tryhackx-thumb-sliders:
     no_file: 'Es wurde keine Datei hochgeladen.'
     not_found: 'Datei nicht gefunden.'
     save_failed: 'Die Datei konnte nicht gespeichert werden. Weitere Informationen findest du im Serverprotokoll.'
-    too_large: 'Die Datei ist zu groß (max. 5 MB).'
+    too_large: 'Die Datei ist größer als {max} MB.'
     unsupported_extension: 'Nicht unterstützte Dateiendung. Zulässig: webp, jpg, jpeg, png, gif, bmp, avif.'
     unsupported_type: 'Nicht unterstützter Dateityp ({mime}). Es werden nur Rasterbilder akzeptiert.'
     upload_error: 'Hochladen fehlgeschlagen (PHP Hochlade-Fehlercode {code}).'

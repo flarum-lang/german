@@ -12,7 +12,7 @@ tryhackx-advanced-pages:
       content_type_label: Inhaltstyp
       create_title: 'Seite erstellen'
       custom_breadcrumbs_css_help: 'Gestalte die Breadcrumbs für diese Seite und alle darunter liegenden Seiten (oder blende sie aus). Verwende z. B. den Selektor „.AdvancedPages-breadcrumbs“ und „display:none“, um sie vollständig auszublenden.'
-      custom_breadcrumbs_css_label: 'Benutzerdefiniertes CSS für Breadcrumbs?'
+      custom_breadcrumbs_css_label: 'Eigenes CSS von Breadcrumbs'
       delete_button: Löschen
       delete_confirmation: 'Möchtest du diese Seite wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.'
       delete_title: 'Seite löschen'
