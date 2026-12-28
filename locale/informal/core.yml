@@ -60,6 +60,7 @@ core:
         safe_mode_extensions: 'Erweiterungen, die im abgesicherten Modus gestartet werden dürfen'
         safe_mode_extensions_override_help: 'Diese Einstellung wird durch den Schlüssel <code>safe_mode_extensions</code> in deiner Datei <code>config.php</code> überschrieben. (<b>{extensions}</b>)'
         section_label: Wartung
+        update_help: 'Während neue Flarum-Dateien auf ihre Datenbankaktualisierung warten, wird den Besuchern statt des Aktualisierungsformulars die Wartungsseite angezeigt. Aktiviere den Wartungsmodus, bevor du die Dateien hochlädst und schließe die Aktualisierung anschließend mit <code>php flarum migrate</code> ab oder indem du die Adresse deines Forums mit dem Zusatz <code>?update</code> am Ende aufrufst.'
       pgsql:
         search_configuration: 'Zu verwendende Suchkonfiguration'
       queue:
@@ -91,7 +92,7 @@ core:
         min_length_help: 'Die Anzahl der Zeichen, die bei einer Suche eingegeben werden müssen, bevor Ergebnisse geladen werden. Der Standardwert ist 3. Niedrigere Werte eignen sich für Sprachen mit kurzen Wörtern, wie Chinesisch, Japanisch oder Koreanisch, führen jedoch zu einer weniger genauen Übereinstimmung. Bei der standardmäßigen wortbasierten Suche von MySQL/MariaDB werden bei der Suche in Diskussionen und Beiträgen keine Wörter gefunden, die kürzer sind als die minimale Wortlänge der Datenbank (standardmäßig 3), es sei denn, die CJK-Suche ist aktiviert.'
         min_length_label: 'Mindestlänge für Suche'
         no_other_drivers: 'Es sind noch keine Suchtreiber verfügbar. Installiere eine Suchtreiber-Erweiterung, um diese konfigurieren zu können.'
-        section_label: Suchtreiber
+        section_label: Suche
       sessions:
         config_override:
           help: 'Die Sitzungsdauer wird in der Datei „config.php“ festgelegt und kann hier nicht geändert werden.'
@@ -135,6 +136,7 @@ core:
       title: Ankündigungen
       view_all: 'Alle auf discuss.flarum.org anzeigen'
     appearance:
+      allow_user_color_scheme_help: 'Wenn diese Option deaktiviert ist, wird für alle das Standardfarbschema verwendet.'
       allow_user_color_scheme_label: 'Benutzern die Auswahl ihres eigenen Farbschemas ermöglichen'
       app_icon_background_help: 'Füllt die transparenten Bereiche des App-Symbols auf iPhones und iPads, den umgebenden Bereich auf Android-Geräten sowie den Startbildschirm aus.'
       app_icon_background_label: 'Hintergrund des App-Symbols'
@@ -146,9 +148,9 @@ core:
       app_start_page_label: 'Startseite der App'
       app_start_page_options:
         home_page: 'Wie die Forum-Startseite'
-      color_scheme_label: 'Farbschema (Standard)'
+      color_scheme_label: Standard-Farbschema
       color_schemes:
-        auto_mode_label: 'System oder konfigurierte Einstellungen verwenden'
+        auto_mode_label: Systemeinstellung
         dark_hc_mode_label: '=> core.ref.dark_hc_mode_label'
         dark_mode_label: '=> core.ref.dark_mode_label'
         light_hc_mode_label: '=> core.ref.light_hc_mode_label'
@@ -170,6 +172,8 @@ core:
       edit_footer_button: '=> core.ref.custom_footer_title'
       edit_header_button: '=> core.ref.custom_header_title'
       email_logo_heading: E-Mail-Logo
+      email_logo_height_help: 'Wie hoch das Logo in E-Mails in Pixeln ist – zwischen 20 und 100. Sehr breite Logos werden niedriger dargestellt, damit sie hineinpassen. Wenn das Logo nicht höher wird oder verschwommen aussieht, lade es bitte erneut hoch.'
+      email_logo_height_label: 'Höhe des E-Mail-Logos'
       email_logo_text: 'Lade ein Bild hoch, das am Anfang von E-Mails angezeigt werden soll. Es wird in einem Format gespeichert, das jeder E-Mail-Client anzeigen kann. Wenn du kein Bild hochlädst, wird in den E-Mails eine Kopie deines Logos verwendet. Falls in deinen E-Mails statt deines Logos der Forumtitel angezeigt wird, lade dein Logo erneut hoch.'
       enter_hex_message: 'Gib eine Farbe im Hexadezimalformat ein.'
       favicon_heading: Favicon
@@ -178,17 +182,25 @@ core:
       logo_dark_mode_text: 'Lade ein alternatives Logo hoch, das angezeigt werden soll, wenn der Dunkle Modus aktiviert ist.'
       logo_heading: Logo
       logo_text: 'Lade ein Logo hoch, welches anstelle des Forum-Titels angezeigt wird.'
+      offered_color_schemes:
+        default_text: Standard
+        label: Farbschemata
+        offer_label: Anbieten
+        offer_scheme_label: '{scheme} anbieten'
       open_as_app_help: 'Auf Smartphones wird das Forum vom Startbildschirm aus in einem eigenen Fenster ohne die Symbolleiste des Browsers geöffnet, und während des Ladens wird ein Startbildschirm angezeigt: Das App-Symbol ist auf dem Hintergrund des Startbildschirms zu sehen – auf iPhones, iPads und Android-Geräten ist es identisch. Es wird ein App-Symbol benötigt.'
       open_as_app_label: 'Vom Startbildschirm aus als eigene App öffnen'
       sections:
+        color_schemes:
+          description: 'Wie dein Forum im hellen und im dunklen Modus aussieht und welche Einstellungen deine Nutzer ändern können.'
+          label: Farbschemata
         custom_code:
           description: 'Füge auf jeder Seite des Forums deinen eigenen HTML- und CSS-Code hinzu.'
           label: 'Benutzerdefinierter Code'
         logos:
           description: 'Die Bilder, die dein Forum in der Kopfzeile, in Browser-Registerkarten, in E-Mails und auf Startbildschirmen kennzeichnen.'
           label: 'Logos & Symbole'
-      show_theme_selector_help: 'Erlaube Benutzern über ein Steuerelement in der Kopfzeile zwischen den verfügbaren Farbschemata wechseln zu können.'
-      show_theme_selector_label: 'Farbschema-Auswahl anzeigen'
+      show_theme_selector_help: 'Gäste können den Wechsel nur von hier aus vornehmen. Mitglieder können auch in ihren Einstellungen wechseln.'
+      show_theme_selector_label: 'Farbschema-Auswahl im Header anzeigen'
       splash_screen_background_help: 'Füllt den Bereich um das App-Symbol herum aus – dies gilt gleichermaßen für iPhones, iPads und Android-Geräte. Lasse das Feld leer, um die Farbe hinter dem App-Symbol zu verwenden.'
       splash_screen_background_label: 'Hintergrund des Startbildschirms'
       title: Erscheinungsbild
@@ -320,7 +332,9 @@ core:
     edit_group:
       color_label: '=> core.ref.color'
       delete_button: 'Gruppe löschen'
-      delete_confirmation: 'Bist du sicher, dass du diese Gruppe löschen möchtest? Die Mitglieder der Gruppe werden nicht gelöscht.'
+      delete_confirm_button: '=> core.ref.delete'
+      delete_confirmation: 'Die Mitglieder der Gruppe werden NICHT gelöscht.'
+      delete_confirmation_title: 'Diese Gruppe löschen?'
       hide_label: 'Im Forum ausblenden'
       icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
       icon_image_label: '=> core.ref.icon_image'
@@ -413,6 +427,7 @@ core:
       abandoned_with_replacement: 'Diese Erweiterung wurde durch {replacement} ersetzt. Ziehe in Betracht, zum Ersatzpaket zu wechseln.'
       configure_scopes: 'Bereiche konfigurieren'
       confirm_purge: 'Die Bereinigung entfernt sämtliche Datenbankeinträge und Assets, die sich auf die Erweiterung beziehen. Die Erweiterung wird nicht deinstalliert; dies muss über Composer geschehen. Bist du sicher, dass du fortfahren willst?'
+      confirm_purge_title: 'Diese Erweiterung bereinigen?'
       database_driver_mismatch: 'Diese Erweiterung unterstützt den von dir konfigurierten Datenbanktreiber nicht.'
       deprecated: Veraltet
       disabled: Deaktiviert
@@ -533,7 +548,7 @@ core:
       post_without_throttle_label: 'Mehrfachantworten ohne Wartezeit gestatten'
       read_heading: Lesen
       remove_scope_button: '=> core.ref.remove'
-      remove_scope_confirmation: 'Möchtest du den Bereich {scope} wirklich entfernen?'
+      remove_scope_confirmation: 'Geltungsbereich {scope} entfernen?'
       remove_scope_label: 'Geltungsbereich {scope} entfernen'
       rename_discussions_label: 'Diskussionen umbenennen'
       reply_to_discussions_label: 'Auf Diskussionen antworten'
@@ -555,6 +570,11 @@ core:
       members_button: '=> core.group.members'
       signup_closed_button: Geschlossen
       signup_open_button: Geöffnet
+    queue_health:
+      not_processing:
+        label: 'Jobs in der Warteschlange werden nicht verarbeitet'
+      sync:
+        label: 'Jobs werden ausgeführt, während Besucher warten'
     queue_widget:
       failed: Fehlgeschlagen
       pending: Ausstehend
@@ -570,7 +590,7 @@ core:
       submit_button: '=> core.ref.save_changes'
     streaming-warning:
       check_again_button: 'Erneut prüfen'
-      detail: 'Dieser Server hält Antworten, die den Browser erreichen sollten, während sie geschrieben werden, zurück und sendet sie erst, wenn sie vollständig sind. Der Fortschritt, wie beispielsweise das Leeren des Caches, sowie Antworten, die bei ihrem Eintreffen geschrieben werden, werden erst am Ende angezeigt. Deaktiviere die Pufferung für diese Website, wo immer sie aktiviert ist: PHPs `output_buffering` oder `zlib.output_compression`, Apaches `mod_deflate` (oder `flushpackets=on` für PHP-FPM hinter `mod_proxy_fcgi`), nginx’ `fastcgi_buffering` oder `proxy_buffering` sowie einen Proxy oder ein CDN vor der Website.'
+      detail: 'Dieser Server hält Antworten, die den Browser erreichen sollten, während sie geschrieben werden, zurück und sendet sie erst, wenn sie vollständig sind. Der Fortschritt, wie beispielsweise das Leeren des Caches, sowie Antworten, die bei ihrem Eintreffen geschrieben werden, werden erst am Ende angezeigt. Deaktiviere die Pufferung für diese Website überall dort, wo sie aktiviert ist: PHPs `output_buffering`, Apaches `mod_proxy_fcgi` vor PHP-FPM (mit der Einstellung `flushpackets=on`), nginx’ `fastcgi_buffering` oder `proxy_buffering` sowie einen Proxy oder ein CDN vor der Website.'
       label: 'Zurückgehaltene Antworten'
     upload_image:
       remove_button: '=> core.ref.remove'
@@ -668,6 +688,7 @@ core:
       send_button: 'Passwort zurücksetzen'
       text: 'Klicke auf den Button, um einen Link zum Zurücksetzen deines Passwortes zu erhalten.'
       title: '=> core.ref.change_password'
+      too_many_requests_message: '=> core.ref.too_many_password_reset_requests_message'
     composer:
       close_tooltip: Schließen
       discard_button: Verwerfen
@@ -679,19 +700,19 @@ core:
       restore_tooltip: Wiederherstellen
     composer_discussion:
       body_placeholder: 'Beitrag verfassen…'
-      discard_confirmation: 'Dein Beitrag wurde nicht versendet. Möchtest du ihn verwerfen?'
+      discard_confirmation: 'Nicht veröffentlichte Diskussion verwerfen?'
       submit_button: 'Beitrag senden'
       title: '=> core.ref.start_a_discussion'
       title_placeholder: 'Titel der Diskussion'
     composer_edit:
-      discard_confirmation: 'Deine Änderungen wurden nicht übernommen. Möchtest du sie verwerfen?'
+      discard_confirmation: 'Deine ungespeicherten Änderungen verwerfen?'
       edited_message: 'Deine Änderungen wurden gespeichert.'
       post_link: 'Beitrag Nr. {number} in {discussion}'
       submit_button: '=> core.ref.save_changes'
       view_button: '=> core.ref.view'
     composer_reply:
       body_placeholder: '=> core.ref.write_a_reply'
-      discard_confirmation: 'Deine Antwort wurde nicht versendet. Möchtest du sie verwerfen?'
+      discard_confirmation: 'Deine nicht veröffentlichte Antwort verwerfen?'
       posted_message: 'Deine Antwort wurde versendet.'
       submit_button: 'Antwort senden'
       view_button: '=> core.ref.view'
@@ -700,6 +721,7 @@ core:
       cannot_reply_text: 'Du hast keine Berechtigung, auf diese Diskussion zu antworten.'
       delete_button: '=> core.ref.delete'
       delete_confirmation: 'Möchtest du die Diskussion und alle Beiträge darin wirklich löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.'
+      delete_confirmation_title: 'Diese Diskussion dauerhaft löschen?'
       delete_forever_button: '=> core.ref.delete_forever'
       log_in_to_reply_button: 'Antworten (Anmelden)'
       rename_button: '=> core.ref.rename'
@@ -722,6 +744,7 @@ core:
       submit_button: 'Passwort wiederherstellen'
       text: 'Bitte gib deine E-Mail-Adresse ein, um einen Link zum Zurücksetzen deines Passwortes zu erhalten.'
       title: 'Passwort vergessen'
+      too_many_requests_message: '=> core.ref.too_many_password_reset_requests_message'
     header:
       admin_button: Administration
       back_to_index_tooltip: 'Zurück zur Diskussionsliste'
@@ -739,7 +762,7 @@ core:
       all_discussions_link: '=> core.ref.all_discussions'
       cannot_start_discussion_button: 'Kann keine Diskussion beginnen'
       mark_all_as_read_button: '=> core.ref.mark_all_as_read'
-      mark_all_as_read_confirmation: 'Bist du dir sicher, dass du alle Diskussionen als gelesen markieren willst?'
+      mark_all_as_read_confirmation: 'Alle Diskussionen als gelesen markieren?'
       mark_all_as_read_tooltip: '=> core.ref.mark_all_as_read'
       mark_filtered_as_read_button: 'Als gelesen markieren'
       mark_filtered_as_read_confirmation: 'Möchtest du die Diskussionen, die den aktuellen Filtern entsprechen, wirklich als gelesen markieren?'
@@ -768,8 +791,9 @@ core:
       too_many_attempts_message: '=> core.ref.too_many_login_attempts_message'
       username_or_email_placeholder: '=> core.ref.username_or_email_placeholder'
     notifications:
-      delete_all_button: 'Alle löschen'
-      delete_all_confirm: 'Möchtest du wirklich alle Benachrichtigungen löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.'
+      delete_all_button: '=> core.ref.delete'
+      delete_all_confirm: 'Dieser Vorgang kann nicht rückgängig gemacht werden.'
+      delete_all_confirm_title: 'Alle Benachrichtigungen löschen?'
       delete_all_tooltip: 'Alle Benachrichtigungen löschen'
       discussion_renamed_text: '{username} hat den Titel geändert'
       empty_text: 'Keine neuen Benachrichtigungen'
@@ -788,10 +812,11 @@ core:
       source_text: 'über {source}'
     post_controls:
       delete_button: '=> core.ref.delete'
-      delete_confirmation: 'Bist du dir sicher, dass du diesen Beitrag für immer löschen willst? Dies kann nicht rückgängig gemacht werden.'
+      delete_confirmation: 'Dieser Beitrag wird dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden.'
+      delete_confirmation_title: 'Diesen Beitrag dauerhaft löschen?'
       delete_forever_button: '=> core.ref.delete_forever'
       edit_button: '=> core.ref.edit'
-      hide_confirmation: 'Bist du dir sicher, dass du diesen Beitrag löschen willst?'
+      hide_confirmation: 'Diesen Beitrag löschen?'
       restore_button: '=> core.ref.restore'
       toggle_dropdown_accessible_label: 'Dropdown-Menü für Beitragsoptionen umschalten'
     post_list:
@@ -840,13 +865,16 @@ core:
         title_placeholder: Titel
       revoke_access_token: Widerrufen
       revoke_access_token_confirmation: 'Dieser Vorgang kann nicht rückgängig gemacht werden.'
+      revoke_access_token_confirmation_title: 'Dieses Token widerrufen?'
       session_terminated: '{count, plural, one {Sitzung beendet} other {# Sitzungen beendet}}.'
       session_termination_failed: 'Beim Beenden deiner Sitzungen ist ein Fehler aufgetreten.'
       sessions_heading: 'Aktive Sitzungen'
       show_access_token: 'Token anzeigen'
       terminate_all_other_sessions: 'Alle anderen Sitzungen beenden'
       terminate_all_other_sessions_confirmation: 'Diese Aktion kann nicht rückgängig gemacht werden.'
+      terminate_all_other_sessions_confirmation_title: 'Alle anderen Sitzungen beenden?'
       terminate_session: Beenden
+      terminate_session_confirmation_title: 'Diese Sitzung beenden?'
       title: '=> core.ref.security'
       token_item_title: '{title} - {token}'
       token_revoked: 'Token widerrufen.'
@@ -900,7 +928,8 @@ core:
     user_controls:
       button: Bearbeiten
       delete_button: '=> core.ref.delete'
-      delete_confirmation: 'Soll dieser Benutzer wirklich gelöscht werden? Die Beiträge werden NICHT gelöscht.'
+      delete_confirmation: 'Die Beiträge dieses Benutzers werden NICHT gelöscht.'
+      delete_confirmation_title: 'Diesen Benutzer löschen?'
       delete_error_message: 'Das Löschen des Benutzers <i>{username} ({email})</i> ist fehlgeschlagen'
       delete_success_message: 'Benutzer <i>{username} ({email})</i> wurde erfolgreich gelöscht'
       edit_button: '=> core.ref.edit'
@@ -1172,6 +1201,7 @@ core:
     title_az: 'Titel (A–Z)'
     title_za: 'Titel (Z–A)'
     too_many_login_attempts_message: 'Zu viele fehlgeschlagene Anmeldeversuche. Bitte warte einige Minuten und versuche es dann erneut.'
+    too_many_password_reset_requests_message: 'Zu viele Anfragen zur Passwortzurücksetzung. Bitte warte einige Minuten und versuche es dann erneut.'
     top: 'Meist diskutiert'
     username: Benutzername
     username_or_email_placeholder: 'Benutzername oder E-Mail'
