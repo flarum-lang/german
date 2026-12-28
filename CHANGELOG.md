@@ -7,11 +7,12 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (5 changed).
+* Updated Flarum core translations (50 added, 31 changed).
 
 
 **Updated translations for extensions**:
 
+* [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (2 changed, 100% complete)
 * [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (2 changed, 35% complete)
 * [`tryhackx/flarum-homepage-blocks`](https://github.com/TryHackX/flarum-homepage-blocks) (2 changed, 16% complete)
 * [`tryhackx/flarum-magnet-link`](https://github.com/TryHackX/flarum-magnet-link) (16 changed, 25% complete)
