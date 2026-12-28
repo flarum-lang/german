@@ -5,10 +5,18 @@ CHANGELOG
 2.0.45 (XXXX-XX-XX)
 -------------------
 
+**General changes**:
+
+* Updated Flarum core translations (5 changed).
+
+
 **Updated translations for extensions**:
 
-* [`tryhackx/flarum-magnet-link`](https://github.com/TryHackX/flarum-magnet-link) (8 changed, 25% complete)
-* [`tryhackx/flarum-topic-rating`](https://github.com/TryHackX/flarum-topic-rating) (22 added, 14 changed, 50% complete)
+* [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (2 changed, 35% complete)
+* [`tryhackx/flarum-homepage-blocks`](https://github.com/TryHackX/flarum-homepage-blocks) (2 changed, 16% complete)
+* [`tryhackx/flarum-magnet-link`](https://github.com/TryHackX/flarum-magnet-link) (16 changed, 25% complete)
+* [`tryhackx/flarum-thumb-sliders`](https://github.com/TryHackX/flarum-thumb-sliders) (4 changed, 28% complete)
+* [`tryhackx/flarum-topic-rating`](https://github.com/TryHackX/flarum-topic-rating) (22 added, 20 changed, 50% complete)
 
 
 All changes: [2.0.44...2.0.45](https://github.com/flarum-lang/german/compare/2.0.44...2.0.45).
