@@ -10,13 +10,21 @@ CHANGELOG
 * Updated Flarum core translations (62 added, 35 changed).
 
 
+**Added support for new extensions**:
+
+* [`cengizkemec/flarum-social`](https://github.com/cengizkemec/flarum-social) (1% complete)
+
+
 **Updated translations for extensions**:
 
 * [`ernestdefoe/fanfare`](https://github.com/ernestdefoe/fanfare) (2 added, 2 changed, 51% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (2 changed, 100% complete)
+* [`flarum/deck`](https://github.com/flarum/deck) (2 added, 2 changed, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (10 added, 4 changed, 100% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (6 added, 2 changed, 100% complete)
 * [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (6 added, 2 changed, 100% complete)
 * [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (12 added, 100% complete)
+* [`huseyinfiliz/awards`](https://github.com/huseyinfiliz/awards) (4 added, 100% complete)
 * [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (2 changed, 35% complete)
 * [`tryhackx/flarum-homepage-blocks`](https://github.com/TryHackX/flarum-homepage-blocks) (2 changed, 16% complete)
 * [`tryhackx/flarum-magnet-link`](https://github.com/TryHackX/flarum-magnet-link) (16 changed, 25% complete)
