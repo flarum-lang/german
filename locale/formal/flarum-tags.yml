@@ -25,7 +25,9 @@ flarum-tags:
       default_sort_text: 'Wie die Diskussionen in diesem Tag sortiert werden, wenn jemand die Seite aufruft, ohne selbst eine Sortierreihenfolge auszuwählen.'
       default_sort_unavailable: '{sort} (nicht mehr verfügbar)'
       delete_tag_button: Entfernen
-      delete_tag_confirmation: 'Soll das Tag wirklich entfernt werden? Die Diskussionen werden NICHT gelöscht.'
+      delete_tag_confirm_button: '=> core.ref.delete'
+      delete_tag_confirmation: 'Die Diskussionen des Tags werden NICHT gelöscht.'
+      delete_tag_confirmation_title: 'Dieses Tag löschen?'
       description_label: Beschreibung
       hide_label: 'Von allen Diskussionen ausblenden'
       icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
@@ -73,6 +75,7 @@ flarum-tags:
   api:
     cannot_change_is_primary_message: 'Ein Tag wird durch Ändern der Tag-Reihenfolge als primäres oder sekundäres Tag festgelegt.'
     parent_must_be_primary_message: 'Das übergeordnete Tag muss ein Haupttag sein, das selbst kein untergeordnetes Tag ist.'
+    parent_tag_required_message: 'Das Tag „{tag}“ kann nur zusammen mit seinem übergeordneten Tag „{parent}“ verwendet werden.'
   forum:
     all_tags:
       meta_description_text: 'Alle Tags'

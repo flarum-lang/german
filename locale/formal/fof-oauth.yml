@@ -10,7 +10,7 @@ fof-oauth:
     settings:
       advanced:
         heading: Erweitert
-        log-oauth-errors-help: 'Sofern aktiviert, werden OAuth-Fehler im Flarum log erfasst. Dies kann beim Debuggen von OAuth-Problemen hilfreich sein, beinhaltet aber möglicherweise sensible Informationen.'
+        log-oauth-errors-help: 'Unerwartete OAuth-Fehler werden immer in das Flarum-Protokoll geschrieben. Wenn diese Option aktiviert ist, werden auch erwartete Fehler protokolliert, wie beispielsweise ein abgelaufener Anmeldeversuch oder ein bereits verknüpftes Konto.'
         log-oauth-errors-label: 'OAuth-Fehler protokollieren'
       disable_avatars_help: "Standardmäßig erhalten Mitglieder, die sich mit einem Anbieter registrieren, dessen Avatar; dasselbe gilt für Mitglieder ohne eigenen Avatar, wenn sie einen Anbieter verknüpfen. Ist diese Option aktiviert, werden Anbieter-Avatare niemals verwendet. Bereits vorhandene Avatare der Mitglieder werden nicht geändert.\n"
       disable_avatars_label: 'Avatarübernahme vom Anbieter deaktivieren'
@@ -80,8 +80,11 @@ fof-oauth:
       already_linked: 'Dieses Konto ist bereits mit einem anderen Benutzer verknüpft.'
       back_button: Zurück
       bad_verification_code: 'Ungültiges oder abgelaufenes Verifizierungs-Token. Bitte versuche es erneut.'
+      invalid_email: 'Der Anbieter hat keine E-Mail-Adresse angegeben. Bitte überprüfe, ob in deinem Konto eine bestätigte E-Mail-Adresse hinterlegt ist, und versuche es dann erneut.'
       invalid_state: 'Ungültiger Zustand. Bitte versuche es erneut.'
       provider_misconfigured: 'Diese Anmeldemethode ist nicht korrekt eingerichtet. Bitte wende dich an die Administratoren des Forums.'
+      provider_unavailable: 'Der Anmeldeanbieter konnte nicht erreicht werden. Bitte versuche es später erneut.'
+      unknown: 'Bei der Anmeldung über diesen Anbieter ist ein Fehler aufgetreten. Bitte kehre zurück und versuche es erneut.'
     log_in:
       admin_log_in_link: Administratorenzugang
       unverified_email_in_use: '{provider} hat diese E-Mail-Adresse noch nicht bestätigt, daher können wir sie nicht für deine Anmeldung verwenden. Wenn du bereits ein Konto hast, melde dich unten an und verknüpfe {provider} anschließend in deinen Kontoeinstellungen.'

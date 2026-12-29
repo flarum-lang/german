@@ -19,6 +19,13 @@ flarum-audit:
         username_request_approved: 'Hat die Änderung des Benutzernamens für {username} von {old_username} zu {new_username} genehmigt'
         username_request_rejected: 'Hat die Änderung des Benutzernamens für {username} abgelehnt'
         username_requested: 'Hat neuen Benutzernamen {new_username} für Benutzer {username} beantragt'
+flarum-gdpr:
+  lib:
+    data:
+      usernamerequests:
+        anonymize_description: 'Deine Anträge auf Benutzernamen und Spitznamen wurden gelöscht, einschließlich derjenigen, über die bereits entschieden wurde.'
+        delete_description: '=> flarum-gdpr.lib.data.usernamerequests.anonymize_description'
+        export_description: 'Deine Anträge auf Änderung des Benutzernamens und des Spitznamens sowie die Entscheidung und deren Begründung.'
 fof-username-request:
   admin:
     permissions:
@@ -27,6 +34,9 @@ fof-username-request:
       request_nickname: 'Änderung des Spitznamens anfordern'
       request_username: 'Änderung des Benutzernamens anfordern'
       view_history: 'Namensverlauf ansehen'
+  api:
+    account_anonymized: 'Dieses Konto wurde anonymisiert, daher kann sein Name nicht geändert werden.'
+    nicknames_disabled: 'In diesem Forum sind Spitznamen deaktiviert.'
   email:
     body:
       approved: "Ihr Antrag auf Änderung Ihres Benutzernamens in „{new_username}“ wurde von {actor_display_name} genehmigt.\n\nSie können sich nun mit Ihrem neuen Benutzernamen anmelden: {login_url}\n"
@@ -69,6 +79,7 @@ fof-username-request:
       group_label: Anfragen
       nickname_exerpt: 'Angeforderter Spitzname: {requestedName}'
       nickname_item_text: '{name} hat die Änderung des Spitznamens angefordert'
+      outdated_message: 'Dieser Antrag wurde geändert, zurückgezogen oder bereits entschieden, sodass deine Entscheidung nicht gespeichert wurde. Die Liste wurde aktualisiert.'
       title: '=> fof-username-request.ref.name_change_requests'
       tooltip: '=> fof-username-request.ref.name_change_requests'
       username_exerpt: 'Angeforderter Benutzername: {requestedName}'
