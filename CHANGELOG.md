@@ -21,6 +21,7 @@ CHANGELOG
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (2 changed, 100% complete)
 * [`flarum/deck`](https://github.com/flarum/deck) (2 added, 2 changed, 100% complete)
 * [`flarum/messages`](https://github.com/flarum/messages) (10 added, 4 changed, 100% complete)
+* [`flarum/realtime`](https://github.com/flarum/realtime) (2 changed, 100% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (6 added, 2 changed, 100% complete)
 * [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (6 added, 2 changed, 100% complete)
 * [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (12 added, 100% complete)
