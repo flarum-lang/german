@@ -575,6 +575,7 @@ core:
       signup_open_button: Geöffnet
     queue_health:
       backlog:
+        detail: 'Ein Job in der Warteschlange {queue} wartet bereits seit {minutes} Minuten, obwohl ein Warteschlangen-Worker läuft. Der Worker ist möglicherweise mit anderen Aufträgen beschäftigt oder bearbeitet die Warteschlange {queue} gar nicht: Der vom Scheduler gestartete Worker verarbeitet nur die Standardwarteschlange, sodass andere Warteschlangen einen eigenen Worker benötigen. Überprüfe <code>storage/logs</code> auf Fehler des Workers. Wenn die Warteschlange häufig in Rückstand gerät, ist dein Forum möglicherweise zu groß für die Datenbankwarteschlange geworden: siehe die <link>Dokumentation zur Warteschlange</link>.'
         label: 'In der Warteschlange befindliche Jobs geraten in Verzug'
       not_processing:
         label: 'Jobs in der Warteschlange werden nicht verarbeitet'
