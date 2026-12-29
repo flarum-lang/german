@@ -55,6 +55,7 @@ ernestdefoe-fanfare:
     widget_title: 'Heutige Geburtstage und Jubiläen'
   api:
     not_their_day: 'Entweder ist es nicht ihr Tag, oder sie teilen ihn nicht mit anderen.'
+    upload_missing: 'Wähle eine Datei zum Hochladen.'
   forum:
     badge:
       anniversary: 'Heute {count, plural, one {# Jahre} other {# Jahre}} hier'
@@ -140,7 +141,7 @@ ernestdefoe-fanfare:
       turn_sound_on: 'Sound anschalten'
       wish_made: 'Wunsch geteilt! Hab einen wunderschönen Tag, {name}.'
       wished_by: '{names} und {count, plural, one {# Weiterer} other {# Weitere}} wünschen dir'
-      wished_by_only: '{names} wünschen dir'
+      wished_by_only: '{names} gratuliert dir'
     widget:
       anniversaries: Jahrestage
       heading: 'Heutige Geburtstage'
