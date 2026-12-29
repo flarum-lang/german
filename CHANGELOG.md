@@ -7,7 +7,7 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (62 added, 35 changed).
+* Updated Flarum core translations (64 added, 35 changed).
 
 
 **Added support for new extensions**:
