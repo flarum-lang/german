@@ -184,7 +184,10 @@ core:
       logo_text: 'Laden Sie ein Logo hoch, welches anstelle des Forum-Titels angezeigt wird.'
       offered_color_schemes:
         default_text: Standard
+        help: 'Wähle eine Vorschau aus, um sie als Standard festzulegen. Lege mithilfe der Schaltflächen fest, welche deinen Nutzern angezeigt werden sollen. Behalte nach Möglichkeit ein kontrastreiches Farbschema bei: Manche Nutzer benötigen dies, um dein Forum lesen zu können.'
         label: Farbschemata
+        needed_by_default_text: 'Vom Standard benötigt'
+        needs_light_and_dark_text: 'Benötigt hellen und dunklen Modus'
         offer_label: Anbieten
         offer_scheme_label: '{scheme} anbieten'
       open_as_app_help: 'Auf Smartphones wird das Forum vom Startbildschirm aus in einem eigenen Fenster ohne die Symbolleiste des Browsers geöffnet, und während des Ladens wird ein Startbildschirm angezeigt: Das App-Symbol ist auf dem Hintergrund des Startbildschirms zu sehen – auf iPhones, iPads und Android-Geräten ist es identisch. Es wird ein App-Symbol benötigt.'
@@ -571,9 +574,13 @@ core:
       signup_closed_button: Geschlossen
       signup_open_button: Geöffnet
     queue_health:
+      backlog:
+        label: 'In der Warteschlange befindliche Jobs geraten in Verzug'
       not_processing:
         label: 'Jobs in der Warteschlange werden nicht verarbeitet'
       sync:
+        detail: 'Dein Forum nutzt die <code>sync</code>-Warteschlange, sodass Aufgaben wie Benachrichtigungs-E-Mails ausgeführt werden, während jeder Besucher auf die Seite wartet, wobei die Datenbankverbindung die ganze Zeit über aufrechterhalten wird. Das ist für lokale Tests in Ordnung, aber ein Produktionsforum sollte eine echte Warteschlange verwenden: die in Flarum integrierte Datenbankwarteschlange für kleine Foren, Redis für mittelgroße und Horizon für große. Da dein Scheduler läuft, kannst du auf die Datenbankwarteschlange umstellen, indem du den Warteschlangentreiber in der Datei <code>config.php</code> auf <code>database</code> setzt. Weitere Informationen findest du in der <link>Dokumentation zur Warteschlange</link>.'
+        detail_no_scheduler: 'Dein Forum nutzt die <code>sync</code>-Warteschlange, sodass Aufgaben wie Benachrichtigungs-E-Mails ausgeführt werden, während jeder Besucher auf die Seite wartet, wobei die Datenbankverbindung die ganze Zeit über aufrechterhalten wird. Das ist für lokale Tests in Ordnung, aber ein Produktionsforum sollte eine echte Warteschlange verwenden: die in Flarum integrierte Datenbank-Warteschlange für kleine Foren, Redis für mittelgroße und Horizon für große. Die Datenbankwarteschlange wird vom Flarum-Scheduler abgearbeitet, und Flarum hat keine aktuellen Aufzeichnungen darüber, dass sie läuft: Stelle zunächst sicher, dass der Cron-Job eingerichtet ist, und setze dann den Warteschlangentreiber in der Datei <code>config.php</code> auf <code>database</code>. Siehe die <link>Dokumentation zur Warteschlange</link>.'
         label: 'Jobs werden ausgeführt, während Besucher warten'
     queue_widget:
       failed: Fehlgeschlagen
@@ -765,7 +772,7 @@ core:
       mark_all_as_read_confirmation: 'Sind Sie sicher, dass Sie alle Diskussionen als gelesen markieren möchten?'
       mark_all_as_read_tooltip: '=> core.ref.mark_all_as_read'
       mark_filtered_as_read_button: 'Als gelesen markieren'
-      mark_filtered_as_read_confirmation: 'Möchtest du die Diskussionen, die den aktuellen Filtern entsprechen, wirklich als gelesen markieren?'
+      mark_filtered_as_read_confirmation: 'Die Diskussionen, die den aktuellen Filtern entsprechen, als gelesen markieren?'
       meta_title_text: '=> core.ref.all_discussions'
       refresh_tooltip: '=> core.ref.refresh'
       skip_to_main_content: 'Zum Hauptinhalt springen'
