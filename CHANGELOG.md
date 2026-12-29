@@ -14,6 +14,9 @@ CHANGELOG
 
 * [`ernestdefoe/fanfare`](https://github.com/ernestdefoe/fanfare) (2 added, 2 changed, 51% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (2 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (6 added, 2 changed, 100% complete)
+* [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (6 added, 2 changed, 100% complete)
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (12 added, 100% complete)
 * [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (2 changed, 35% complete)
 * [`tryhackx/flarum-homepage-blocks`](https://github.com/TryHackX/flarum-homepage-blocks) (2 changed, 16% complete)
 * [`tryhackx/flarum-magnet-link`](https://github.com/TryHackX/flarum-magnet-link) (16 changed, 25% complete)
