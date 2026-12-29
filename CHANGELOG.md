@@ -12,6 +12,7 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`ernestdefoe/fanfare`](https://github.com/ernestdefoe/fanfare) (2 added, 2 changed, 51% complete)
 * [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (2 changed, 100% complete)
 * [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (2 changed, 35% complete)
 * [`tryhackx/flarum-homepage-blocks`](https://github.com/TryHackX/flarum-homepage-blocks) (2 changed, 16% complete)
