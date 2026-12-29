@@ -98,6 +98,9 @@ flarum-gdpr:
     export_available:
       body: "Sie haben einen Export der Kontodaten für {username} angefordert. Dieser Export wurde erfolgreich erstellt und steht nun zur Verfügung:\n\n{url}\n\nDieser Export bleibt bis zum {destroys_at} verfügbar.\n"
       subject: 'Datenexport verfügbar'
+    exported_by_other:
+      body: "Ein Moderator oder Administrator von {forum} hat eine Kopie der in deinem Konto {username} gespeicherten Daten exportiert.\n\nFalls du darum gebeten hast, brauchst du nichts weiter zu unternehmen. Falls damit nicht gerechnet hast, wende sich bitte an die Administratoren des Forums.\n"
+      subject: 'Deine Daten wurden exportiert'
   forum:
     badges:
       anonymized_user: 'Anonymisierter Benutzer'
@@ -120,7 +123,8 @@ flarum-gdpr:
       anonymization_button: 'Benutzer anonymisieren'
       auto_processing_failed: 'Die automatische Verarbeitung ist trotz wiederholter Versuche fehlgeschlagen und erfordert nun einen manuellen Eingriff.'
       comments_label: 'Kommentare (optional)'
-      confirm: 'Bist du sicher, dass du das Konto von {name} unter dem {mode}-Modus löschen möchtest?'
+      confirm: 'Das Konto wird im {mode}-Modus gelöscht. Diese Aktion kann nicht rückgängig gemacht werden.'
+      confirm_title: 'Konto von {name} löschen?'
       confirmed_at: 'Bestätigt: {date}'
       deletion_button: 'Benutzer löschen'
       eligible_at: 'Für die automatische Verarbeitung geeignet: {date}'
@@ -160,6 +164,12 @@ flarum-gdpr:
         anonymize_description: 'Entfernt die E-Mail-Adresse aus dem Bounce-Verlauf des Benutzers, wobei anonyme Datensätze für statistische Zwecke erhalten bleiben.'
         delete_description: 'Löscht den Bounce-Verlauf der E-Mail des Benutzers.'
         export_description: 'Exportiert den Verlauf der E-Mail-Bounce-Meldungen und Spam-Beschwerden des Benutzers.'
+      erasurerequests:
+        delete_description: 'Speichert den Löschantrag des Nutzers als Eintrag, zusammen mit etwaigen Anmerkungen des Moderators. Die IP-Adresse, von der aus der Antrag bestätigt wurde, wird 90 Tage nach der Bestätigung gelöscht, der Grund 90 Tage nach der Löschung.'
+        export_description: 'Exportiert den Löschantrag des Nutzers, sofern dieser einen gestellt hat, und derjenige, der den Export anfordert, kann diesen einsehen. Die Daten beschränken sich auf Status, Grund, Daten und die IP-Adresse, von der aus der Antrag bestätigt wurde.'
+      exports:
+        delete_description: 'Entfernt die IP-Adresse und den Browser aus den Exportdateien, die der Benutzer heruntergeladen hat.'
+        export_description: 'Gibt eine Aufstellung der vom Benutzer angeforderten Exporte aus. Die Daten beschränken sich auf die Datumsangaben sowie die IP-Adresse und den Browser, mit denen sie heruntergeladen wurden.'
       forum:
         export_description: 'Exportiert den Titel des Forums, die URL, den Benutzernamen, die E-Mail und das aktuelle Datum.'
       no_action: 'Es wurden keine Maßnahmen getroffen.'

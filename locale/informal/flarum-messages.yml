@@ -73,7 +73,7 @@ flarum-messages:
       more_recipients_text: '{count, plural, one {# anderer} other {# andere}}'
       recipients_skipped_text: '{count, plural, one {Dieser Empfänger konnte nicht hinzugefügt werden} other {Diese Empfänger konnten nicht hinzugefügt werden}}: {recipients}'
     composer:
-      discard_confirmation: 'Du hast deine Nachricht nicht gesendet. Möchtest du sie wirklich verwerfen?'
+      discard_confirmation: 'Deine ungesendete Nachricht verwerfen?'
       placeholder: 'Schreib eine Nachricht...'
       recipients: Empfänger
       submit_button: 'Nachricht senden'
@@ -105,11 +105,11 @@ flarum-messages:
         created_at: Erstellungsdatum
         recipients: Teilnehmer
         remove_button: '{name} entfernen'
-        remove_confirmation: '{name} aus dieser Unterhaltung entfernen? Die Person sieht diese Unterhaltung dann nicht mehr und wird auch nicht über neue Nachrichten darin benachrichtigt, es sei denn, jemand fügt sie erneut hinzu. Ihre bisherigen Beiträge bleiben erhalten.'
+        remove_confirmation: 'Sie werden sie nicht sehen und auch nicht über neue Nachrichten darin informiert, es sei denn, jemand fügt sie erneut hinzu. Was sie geschrieben haben, bleibt erhalten.'
         remove_confirmation_title: '{name} aus dieser Unterhaltung entfernen?'
         title: Konversationsdetails
       leave_confirm_button: Verlassen
-      leave_confirmation: 'Diese Unterhaltung verlassen? Dann wirst du sie nicht mehr sehen und auch nicht mehr über neue Nachrichten darin benachrichtigt. Was du geschrieben hast, bleibt für die anderen sichtbar.'
+      leave_confirmation: 'Du wirst sie nicht mehr sehen und auch nicht mehr über neue Nachrichten darin benachrichtigt werden. Was du geschrieben hast, bleibt für die anderen sichtbar.'
       leave_confirmation_title: 'Diese Unterhaltung verlassen?'
       members_button: '{count, plural, one {# Mitglied} other {# Mitglieder}}'
     header:
