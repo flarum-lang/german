@@ -106,8 +106,11 @@ flarum-messages:
         recipients: Teilnehmer
         remove_button: '{name} entfernen'
         remove_confirmation: '{name} aus dieser Unterhaltung entfernen? Die Person sieht diese Unterhaltung dann nicht mehr und wird auch nicht über neue Nachrichten darin benachrichtigt, es sei denn, jemand fügt sie erneut hinzu. Ihre bisherigen Beiträge bleiben erhalten.'
+        remove_confirmation_title: '{name} aus dieser Unterhaltung entfernen?'
         title: Konversationsdetails
+      leave_confirm_button: Verlassen
       leave_confirmation: 'Diese Unterhaltung verlassen? Dann wirst du sie nicht mehr sehen und auch nicht mehr über neue Nachrichten darin benachrichtigt. Was du geschrieben hast, bleibt für die anderen sichtbar.'
+      leave_confirmation_title: 'Diese Unterhaltung verlassen?'
       members_button: '{count, plural, one {# Mitglied} other {# Mitglieder}}'
     header:
       dropdown_tooltip: Nachrichten
@@ -128,9 +131,11 @@ flarum-messages:
         sent_tooltip: Gesendet
     message_controls:
       delete_button: '=> core.ref.delete'
-      delete_confirmation: 'Möchtest du diese Nachricht wirklich löschen? Sie kann wiederhergestellt werden.'
+      delete_confirmation: 'Sie kann wiederhergestellt werden.'
+      delete_confirmation_title: 'Diese Nachricht löschen?'
       delete_forever_button: '=> core.ref.delete_forever'
-      delete_forever_confirmation: 'Möchtest du diese Nachricht wirklich endgültig löschen? Diese Aktion kann nicht rückgängig gemacht werden.'
+      delete_forever_confirmation: 'Diese Aktion kann nicht rückgängig gemacht werden.'
+      delete_forever_confirmation_title: 'Diese Nachricht dauerhaft löschen?'
       edit_button: '=> core.ref.edit'
       report_button: Melden
       restore_button: '=> core.ref.restore'

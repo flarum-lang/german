@@ -87,7 +87,8 @@ flarum-deck:
       navigator_label: Spalten
       options_label: Deck-Optionen
       reset_button: 'Spalten zurücksetzen'
-      reset_confirmation: 'Möchtest du deine Spalten durch die Standardeinstellungen ersetzen? Dieser Vorgang kann nicht rückgängig gemacht werden.'
+      reset_confirmation: 'Sie werden durch die Standardeinstellungen ersetzt. Dieser Vorgang kann nicht rückgängig gemacht werden.'
+      reset_confirmation_title: 'Spalten zurücksetzen?'
       resize_rows_label: 'Größe der Zeilen anpassen'
       scroll_left_label: 'Nach links scrollen'
       scroll_right_label: 'Nach rechts scrollen'

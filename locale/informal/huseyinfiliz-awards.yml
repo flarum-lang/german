@@ -80,6 +80,8 @@ huseyinfiliz-awards:
       votes_per_category: 'Stimmen pro Kategorie'
       votes_per_category_help: '0 für unbegrenzte Stimmen, 1 für eine Stimme (ersetzen), >1 für mehrere Stimmen.'
     suggestions:
+      all_awards: 'Alle Auszeichnungen'
+      all_categories: 'Alle Kategorien'
       approve: Genehmigen
       approve_confirm: 'Als neuen Kandidaten vorschlagen? Der Benutzer wird automatisch dafür stimmen.'
       category: Kategorie
