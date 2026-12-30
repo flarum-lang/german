@@ -35,6 +35,7 @@ flarum-extension-manager:
       hide: Ausblenden
       no_auth_methods_configured: 'Es sind keine gespeichert. Der Download aus privaten und kostenpflichtigen Repositories wird fehlschlagen.'
       remove_button_label: 'Authentifizierungsmethode entfernen'
+      remove_confirm_title: 'Anmeldedaten für {host} entfernen?'
       remove_host_label: '{name} entfernen'
       remove_q: 'Entfernen?'
       show: Anzeigen
@@ -103,6 +104,7 @@ flarum-extension-manager:
           composer: 'https://repo.beispiel.de'
           path: /home/du/extensions/deine-erweiterung
           vcs: 'https://github.com/du/deine-erweiterung'
+        remove_confirm: 'Composer wird diesen Ordner nicht mehr durchsuchen, sodass er keine Pakete mehr installieren oder aktualisieren kann, die sich darin befinden.'
         remove_named: '{name} entfernen?'
         stat: '{count, plural, one {Repository} other {Repositorys}}'
         type_help:
@@ -140,9 +142,11 @@ flarum-extension-manager:
       path_install_why: 'Diese Erweiterung ist ein symbolischer Link zu einem Verzeichnis auf diesem Server, es handelt sich also wahrscheinlich um eine Erweiterung, an der du gerade arbeitest. Der Extension Manager wird sie nicht ersetzen – aktualisiere sie stattdessen mittels Git.'
       proceed: Fortfahren
       remove: Deinstallieren
-      remove_confirm: 'Sollen die Dateien von {name} von diesem Server entfernt werden? Dies ist der Schritt, den Composer übernehmen würde. Die alten Dateien bleiben erhalten, sodass der Vorgang rückgängig gemacht werden kann. Die Datenbanktabellen und Einstellungen bleiben unberührt – diese werden über die Flarum-eigene Schaltfläche „Purge“ entfernt. Es lohnt sich, diesen Schritt zuerst durchzuführen, wenn du nicht vorhast, zurückzukommen.'
+      remove_confirm: 'Sie werden von diesem Server entfernt – genau das würde Composer übernehmen. Die alten Dateien bleiben erhalten, sodass der Vorgang rückgängig gemacht werden kann. Die Datenbanktabellen und Einstellungen bleiben unberührt – diese werden erst durch die Flarum-eigene „Bereinigen“-Schaltfläche gelöscht. Es lohnt sich, diesen Schritt zuerst durchzuführen, wenn du nicht vorhast, zurückzukommen.'
+      remove_confirm_title: 'Dateien von {name} entfernen?'
       remove_files: 'Dateien entfernen'
-      repin_confirm: 'Dieses Forum erfordert eine bestimmte Version {count, plural, one {einer Erweiterung} other {von # Erweiterungen}}; daher kann eine neuere Version erst installiert werden, wenn diese Anforderung geändert wird. Wenn du fortfährst, wird die Datei „composer.json“ aktualisiert, sodass die neue Version vorausgesetzt wird, bevor etwas heruntergeladen wird. Durch ein Rollback wird die Anforderung wieder auf den ursprünglichen Stand zurückgesetzt.'
+      repin_confirm: '{count, plural, one {Die unten aufgeführte Erweiterung ist} other {Die unten aufgeführten # Erweiterungen sind}} in einer bestimmten Version erforderlich, daher wird die Datei „composer.json“ so geändert, dass die neue {count, plural, one {Version verlangt wird} other {Versionen verlangt werden}} , bevor etwas heruntergeladen wird. Bei einem Rollback wird die Anforderung ebenfalls wieder zurückgesetzt.'
+      repin_confirm_title: '{count, plural, one {Diese Erweiterung} other {Diese # Erweiterungen}} aktualisieren?'
       successful_install: '{extension} wurde erfolgreich installiert, leite weiter...'
       successful_remove: 'Erweiterung wurde erfolgreich entfernt.'
       successful_update: '{extension} wurde erfolgreich aktualisiert, leite weiter...'
@@ -153,17 +157,29 @@ flarum-extension-manager:
       version_unknown: 'unbekannte Version'
     file_permissions: "Der Erweiterungsmanager benötigt Lese- und Schreibrechte auf den folgenden Dateien und Verzeichnissen: composer.json, composer.lock, vendor, storage, storage/.composer\n"
     host:
+      git_needed: 'Einige Paketquellen benötigen Git, das hier jedoch nicht ausgeführt werden kann'
+      git_needed_why: 'Composer liest diese Quellen mit Git ein, und auf diesem Host ist es PHP nicht gestattet, Programme zu starten, sodass eine Aktualisierung abgebrochen würde, bevor Änderungen vorgenommen werden könnten.'
+      in_process: 'Wird ohne separate Prozesse ausgeführt'
       memory_in_process: 'Speicher: {limit} (angehoben während Composer läuft)'
       php_fails_why: 'Ausführung fehlgeschlagen mit: {error}'
       php_found: 'PHP auf der Befehlszeile: {path} {version}'
+      php_found_override_why: 'Dies ist der unten angegebene Pfad. Er wird ausgeführt und meldet sich als PHP über die Befehlszeile.'
+      php_found_why: 'Gefunden und durch Ausführen getestet. Composer und die Flarum-eigenen Befehle laufen mit diesem PHP.'
+      php_hidden: 'open_basedir unterdrückt das PHP der Befehlszeile ({path})'
+      php_hidden_fix_cpanel: 'So behebst du das Problem in cPanel: MultiPHP INI Editor → wähle diese Domain aus → suche „open_basedir“ und füge am Ende „:{dir}“ hinzu (oder bitte deinen Hosting-Anbieter, dies zu tun). Speichere die Änderungen und lade die Seite anschließend neu.'
+      php_hidden_fix_plesk: 'So behebst du das Problem in Plesk: „Websites & Domains“ → deine Domain → „PHP-Einstellungen“ → „open_basedir“ und füge :{dir} am Ende des Werts hinzu. Speichere die Änderungen und lade diese Seite anschließend neu.'
       php_missing: 'Kein PHP auf der Befehlszeile wurde gefunden'
       php_setting_clear: Löschen
+      php_setting_cleared: 'Gelöscht. Der Extension Manager sucht nun nach der PHP-Befehlszeilenversion selbst.'
+      php_setting_label: 'PHP-Pfad der Befehlszeile'
       php_setting_save: Speichern
       php_setting_saved: 'Gespeichert. Der Extension Manager wird dieses PHP verwenden.'
+      spawn_ok: 'Composer kann als separater Prozess ausgeführt werden'
       status:
         fail: Problem
         ok: OK
         warn: Warnung
+      summary_in_process_time: 'Aktualisierungen funktionieren hier, da Composer innerhalb der Webanfrage ausgeführt wird. Das Zeitlimit dieses Hosts ist kurz und fest vorgegeben, sodass die erste Aktualisierung möglicherweise ein oder zwei Wiederholungsversuche erfordert, was der Extension Manager automatisch übernimmt.'
       time_limit: 'Ausführungslimit: {seconds} Sekunden'
       time_none: 'Ausführungslimit: keines'
       title: 'Dieser Host'
@@ -191,17 +207,23 @@ flarum-extension-manager:
     required_php_functions: "Der Erweiterungsmanager erfordert, dass die folgenden PHP-Funktionen aktiviert sind: <code>{functions}</code>. Wenn du keinen Zugriff auf die PHP-Konfiguration hast, wende dich bitte an deinen Hosting-Anbieter.\n"
     run:
       abandoned:
+        announce: '{count, plural, one {Ein Paket} other {# Pakete}} in dieser {mode, select, install {Installation} other {Aktualisierung}} {count, plural, one {wird} other {werden}} nicht mehr gepflegt. Die Liste befindet sich im Aktualisierungsfenster.'
         intro: '{count, plural, one {Ein Paket} other {# Pakete}} in dieser {mode, select, install {Installation} other {Aktualisierung}} {count, plural, one {wurde} other {wurden}} verworfen.'
         intro_stopped: '{count, plural, one {Ein Paket, das} other {# Pakete, die}} diese {mode, select, install {Installation} other {Aktualisierung}} mitbringen würde {count, plural, one {ist} other {sind}} wird nicht mehr gepflegt. Das ist nicht der Grund, warum es aufgehört hat.'
         no_replacement: '{package}: Es wurde kein Ersatz angegeben'
         replaced: '{package}: verwende stattdessen {replacement}'
       another_driver: 'Ein Hintergrundprozess führt gerade den nächsten Schritt aus, daher überwacht diese Seite lediglich.'
+      cannot_reach: 'Der Zugriff auf diese Seite im Forum ist {count} Mal hintereinander fehlgeschlagen. Die Aktualisierung selbst ist davon nicht betroffen – sie bleibt auf der Festplatte erhalten – und der Versuch wird fortgesetzt.{watching, select, yes { Fortschritt wird nur-lesbar angezeigt.} other {}}'
+      cannot_reach_short: 'Diese Seite konnte das Forum nicht erreichen. Die Aktualisierung selbst ist davon nicht betroffen, und die Seite wird es weiterhin versuchen.'
       details: 'Details zur Aktualisierung'
       dismiss: Verwerfen
       done: 'Aktualisierung abgeschlossen'
       failed: 'Aktualisierung abgebrochen'
       failed_at: 'Abgebrochen während: {step}'
       failed_at_step: 'Abgebrochen während: {phase} → {step}'
+      keep_trying: 'Weiter versuchen'
+      log_label: Aktualisierungsprotokoll
+      new_lines: 'Neue Zeilen unterhalb'
       nothing_moved: 'Seit ein paar Minuten hat sich nichts getan. Das ist normal, während Composer gerade etwas ausarbeitet; sollte es so bleiben, solltest du einen Blick auf das untenstehende Protokoll werfen.'
       phases:
         apply: 'Dateien werden ausgetauscht'
@@ -212,7 +234,10 @@ flarum-extension-manager:
       reload_page: 'Seite neu laden'
       reload_page_why: 'Auf dieser Seite werden bis zum Neuladen weiterhin der Code und die Versionsnummern der vorherigen Versionen angezeigt.'
       roll_back: 'Diese Aktualisierung rückgängig machen'
-      roll_back_confirm: 'Sollen die durch dieses Aktualisierung geänderten Erweiterungen wieder auf die vorherigen Versionen zurückgesetzt werden, ebenso wie „composer.json“ und „composer.lock“?'
+      roll_back_confirm: 'Die betroffenen Erweiterungen werden zusammen mit den Dateien „composer.json“ und „composer.lock“ auf ihre vorherigen Versionen zurückgesetzt.'
+      roll_back_confirm_button: 'Rückgängig machen'
+      roll_back_confirm_db: 'Die geänderten Erweiterungen werden zusammen mit „composer.json“ und „composer.lock“ auf ihre vorherigen Versionen zurückgesetzt. Durch dieses Update wurde auch die Datenbank geändert ({count, plural, one {# Änderung} other {# Änderungen}}). Durch das Rückgängigmachen werden auch diese Änderungen rückgängig gemacht, wodurch alle darin gespeicherten Ergänzungen entfernt werden.'
+      roll_back_confirm_title: 'Diese Aktualisierung rückgängig machen?'
       rollback_failed: 'Die Antwort des Rückgängig-Vorgangs blieb aus. Falls die Verbindung unterbrochen wurde, schließt das Forum den Beitrag automatisch ab: Lade die Seite in einem Moment neu, um zu sehen, wie es ausgegangen ist.'
       rolled_back: 'Aktualisierung rückgängig gemacht'
       rolling_back: 'Wird rückgängig gemacht…'
@@ -225,11 +250,17 @@ flarum-extension-manager:
         check_the_site_again: 'Erneute Überprüfung der Website'
         code_cache: 'PHP Code-Cache leeren'
         migrations: 'Datenbank-Migration ausführen'
+        other_extensions: 'Andere Erweiterungen erst einmal zu Ende laufen lassen'
         put_the_new_files_in_place: 'Neue Dateien an ihren Platz verschieben'
         register: 'Composer-Einträge aktualisieren'
         tidy_the_trash: 'Aufräumen alter Kopien'
         work_out_what_changes: 'Ermitteln, was sich ändern wird'
       stop: 'Aktualisierung stoppen'
+      stop_confirm: 'Bislang wurden noch keine Dateien des Forums geändert, und „composer.json“ sowie „composer.lock“ werden wieder in ihren ursprünglichen Zustand zurückversetzt.'
+      stop_confirm_button: Stoppen
+      stop_confirm_title: 'Diese Aktualisierung stoppen?'
+      stop_failed: 'Die Aktualisierung konnte nicht gestoppt werden.'
+      swapping_now: 'Die neuen Dateien werden gerade hochgeladen. Das Forum antwortet in wenigen Sekunden wieder.'
       target:
         install: '{packages} wird installiert'
         more: '{shown} und {count} weitere'
@@ -346,8 +377,10 @@ flarum-extension-manager:
       task_retention_days_help: "Die Anzahl der Tage, die abgeschlossene Aufgaben in der Datenbank aufbewahrt werden. Ältere Aufgaben werden gelöscht. Setze auf 0, um alle zu behalten.\n"
       title: '=> core.ref.settings'
     trash:
+      confirm_title: '{count, plural, one {# Element} other {# Elemente}} entfernen und {size} freigeben?'
       days: Tage
       failed: 'Der Extension Manager konnte seine Rollback-Kopien nicht lesen.'
+      freeable: 'Kann jetzt aufgeräumt werden'
       freeable_none: 'Nichts – alles, was aufbewahrt wird, wird noch gebraucht'
       freeable_value: '{size} — {count, plural, one {# Eintrag} other {# Einträge}}'
       help: 'Bei jeder Aktualisierung werden die ersetzten Versionen beibehalten, sodass ein Rollback möglich ist. Kopien, die für kein Rollback mehr benötigt werden, werden nach jeder Aktualisierung und jede Nacht bereinigt. Die Kopien, die für die neueste Aktualisierung benötigt werden, werden niemals entfernt.'
@@ -358,6 +391,7 @@ flarum-extension-manager:
       last_value: '{when} — {count, plural, =0 {Nichts aufzuräumen} other {# entfernt, {size} freigegeben}}'
       prune: 'Jetzt aufräumen'
       pruning: 'Wird aufgeräumt…'
+      rule: 'Es werden Kopien der letzten {days} Tage oder der letzten {runs} Aktualisierungen aufbewahrt, je nachdem, welche der beiden Zeiträume mehr Kopien umfasst. Kopien der letzten Aktualisierung, einer noch laufenden Aktualisierung sowie aller Änderungen, die innerhalb des letzten Tages vorgenommen wurden, werden stets aufbewahrt.'
       runs: Aktualisierungen
       saved: Gespeichert.
       size: Platzbedarf
@@ -375,7 +409,7 @@ flarum-extension-manager:
         more: 'und {count} weitere'
         open: 'Näher ansehen'
         title: '{count, plural, one {# Paket hat} other {# Pakete haben}} eine neuere Version'
-      check_for_updates: 'Nach Updates suchen'
+      check_for_updates: 'Nach Aktualisierungen suchen'
       check_line: '<b>{summary}</b> Geprüft am {when}.{uncheckable, plural, =0 {} other { # konnte nicht geprüft werden – kein diesem Forum bekanntes Repository listet diese auf.}}{tracking, plural, =0 {} other { # verfolgen einen Zweig, daher gibt es keine Version zum Vergleich.}}'
       check_now: 'Jetzt prüfen'
       check_overdue: 'Suche nach Aktualisierungen, um die neuesten Sicherheitskorrekturen und Funktionen für deine Erweiterungen zu erhalten.'
@@ -384,13 +418,15 @@ flarum-extension-manager:
         blocked: '{count, plural, one {# Erweiterung hat} other {# Erweiterungen haben}} keine Version, die mit Flarum {version} kompatibel ist, sodass das Upgrade abgelehnt würde. Diese sind unten aufgeführt.'
         checking: '{count, plural, one {# weitere Erweiterung} other {# weitere Erweiterungen}} werden geprüft…'
         clear: 'Für jede installierte Erweiterung gibt es eine Version, die mit Flarum {version} kompatibel ist.'
-        confirm: 'Flarum von {from} auf {to} aktualisieren?{count, plural, =0 {} one { # unten aufgeführte Erweiterung wird dabei aktualisiert, da ihre aktuelle Version das neue Flarum nicht unterstützt.} other { # unten aufgeführten Erweiterungen werden dabei aktualisiert, da ihre aktuellen Versionen das neue Flarum nicht unterstützen.}} Sollte die Website danach nicht funktionieren, wird alles wieder zurückgesetzt.'
+        confirm: 'Dieses Forum läuft ab sofort mit Flarum {from}. {count, plural, =0 {} one {Die unten aufgeführte Erweiterung wird entsprechend aktualisiert, da ihre aktuelle Version das neue Flarum nicht unterstützt.} other {Die # unten aufgeführten Erweiterungen werden entsprechend aktualisiert, da ihre aktuellen Versionen das neue Flarum nicht unterstützen.}} Sollte die Website danach nicht funktionieren, wird alles wieder zurückgesetzt.'
+        confirm_title: 'Flarum auf {version} aktualisieren?'
         current: 'Keine neuere Flarum-Version seit der letzten Überprüfung veröffentlicht.'
         failed: 'Der Extension Manager konnte nicht ermitteln, was ein Upgrade von Flarum mit sich bringen würde. Es hat sich nichts geändert.'
         loading: 'Flarum wird geprüft…'
         nightly:
           button: 'Nightly Build ausprobieren'
-          confirm: 'Flarum und die darin enthaltenen Erweiterungen in den nächtlichen Entwicklungs-Build verschieben? Die Datenbankänderungen werden protokolliert, und mit „Aktualisierung rückgängig machen“ wird das Forum auf die aktuelle Version zurückgesetzt.'
+          confirm: 'Flarum und die darin enthaltenen Erweiterungen werden in den Entwicklungs-Build verschoben. Die Datenbankänderungen werden protokolliert, und mit „Aktualisierung rückgängig machen“ wird das Forum auf die aktuelle Version zurückgesetzt.'
+          confirm_title: 'Auf Nightly Build wechseln?'
           help: 'Um zu testen, wie die nächste Version aussehen wird: Flarum und die darin enthaltenen Erweiterungen werden gemeinsam in den Entwicklungszweig verschoben. Nicht für ein Live-Forum geeignet.'
           title: 'Nightly Build.'
         overrides: '{count, plural, one {Diese Erweiterung ersetzt einen Teil von Flarum selbst, daher reicht es nicht aus, zu sagen, dass sie Flarum {version} unterstützt: Ihre Version ist auf die Flarum-Version eingefroren, für die sie geschrieben wurde.} other {Diese Erweiterungen ersetzen Teile von Flarum selbst, daher reicht es nicht aus, zu sagen, dass sie Flarum {version} unterstützen: Ihre Versionen sind auf die Flarum-Version eingefroren, für die sie geschrieben wurden.}} Sollte die Aktualisierung die Website lahmlegen, wird die ursprüngliche Version wiederhergestellt. Wende dich zunächst an {count, plural, one {den Autor} other {die Autoren}} oder entferne {count, plural, one {es} other {sie}} für die Aktualisierung; eine Deaktivierung reicht nicht aus, da Composer die Kopie weiterhin lädt.'
@@ -417,6 +453,10 @@ flarum-extension-manager:
     why_not_modal:
       title: 'Warum wird es nicht aktualisiert'
   api:
+    apply:
+      move_aside_failed: 'Es war nicht möglich, {from} nach {to} zu verschieben'
+      move_in_failed: 'Es war nicht möglich, {from} an seinen Platz nach {to} zu verschieben'
+      previous_unfinished: 'Ein vorheriger Vorgang wurde nicht abgeschlossen. Führe ein Rollback durch oder setze ihn fort, bevor du einen neuen Vorgang startest.'
     capability:
       disk_free: 'Speicherplatz: {gb} GB frei'
       disk_unknown: 'Speicherplatz: unbekannt'
@@ -428,6 +468,12 @@ flarum-extension-manager:
       added: '{package} {version} (neu)'
       removed: '{package} {version} (entfernt)'
     composer:
+      abandoned_no_replacement: '{package} wird nicht mehr gepflegt und kein Ersatz wurde benannt.'
+      abandoned_replaced: '{package} wird nicht mehr gepflegt; Verwende stattdessen {replacement}.'
+      after_update_failed: '{command} fehlgeschlagen. Die Aktualisierung ist immer noch vorhanden.'
+      after_update_none: 'Bei keiner anderen Erweiterung gibt es noch etwas auszuführen.'
+      after_update_ran: '{command} ausgeführt.'
+      after_update_unreadable: '{path} konnte nicht gelesen werden.'
       and_more: 'und {count} weitere'
       assets_published: 'Assets veröffentlicht'
       composer_failed: 'Composer fehlgeschlagen:'
@@ -442,7 +488,7 @@ flarum-extension-manager:
       health_ok_before: 'Die Webseite antwortet vor dem Beginn.'
       limit_joiner: 'und '
       migrations_none: 'Migrationen werden ausgeführt (keine Datenbankänderungen)'
-      migrations_run: 'Migrationen durchgeführt: {count, plural, one {# Datenbankänderung} other {# Datenbankänderungen}}, die durch das Rückgängigmachen dieses Updates rückgängig gemacht werden'
+      migrations_run: 'Migrationen durchgeführt: {count, plural, one {# Datenbankänderung} other {# Datenbankänderungen}}, die durch das Rückgängigmachen dieser Aktualisierungen rückgängig gemacht werden'
       no_archive: 'Für {package} steht kein Archiv zum Herunterladen zur Verfügung. Es wurde wahrscheinlich aus dem Quellcode oder aus einem Repository installiert, auf das der Erweiterungsmanager nicht zugreifen kann.'
       not_in_plan: '{package} wurde nicht eingeplant.'
       nothing_changed_install: 'Es hat sich nichts geändert – dieses Paket ist in dieser Version bereits installiert.'
@@ -450,7 +496,7 @@ flarum-extension-manager:
       permissions_not_checked: 'Dateiberechtigungen wurden auf diesem Host nicht überprüft'
       permissions_ok: 'Jede Datei, die durch diese Aktualisierung geändert wird, ist schreibbar'
       pin_raised: '{package} wird in {version} statt in {current} benötigt'
-      plan_unreadable: 'Der Plan für diese Aktualisierung unter {path} konnte nicht gelesen werden, sodass die Aktualisierung an dieser Stelle abgebrochen wurde. Möglicherweise ist die Festplatte voll: Schaffe etwas Speicherplatz, mache dann die Änderungen rückgängig und beginne erneut.'
+      plan_unreadable: 'Der Plan für diese Aktualisierung unter {path} konnte nicht gelesen werden, sodass die Aktualisierung an dieser Stelle abgebrochen wurde. Möglicherweise ist die Festplatte voll: Schaffe etwas Speicherplatz und starte die Aktualisierung erneut.'
       plan_unwritable: 'Der Plan konnte nicht unter {path} gespeichert werden. Bitte überprüfe, ob der Speicherplatz nicht erschöpft ist und ob das Verzeichnis beschreibbar ist. Es wurden keine Änderungen vorgenommen.'
       registered: 'Composer ist nun über die Änderung informiert'
       reread_done: 'Der Webserver hat die neuen Dateien erneut eingelesen.'
