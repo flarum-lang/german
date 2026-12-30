@@ -563,6 +563,7 @@ core:
       view_hidden_groups_label: 'Symbole verborgener Gruppen ansehen'
       view_last_seen_at_label: 'Zuletzt online einsehen'
       view_post_ips_label: 'IP-Adressen einsehen'
+      view_post_source_label: 'Anzeigen, wie Beiträge erstellt wurden (API oder verbundene App)'
     permissions_controls:
       allow_indefinitely_button: Immer
       allow_never_button: '=> core.ref.never'
@@ -578,6 +579,8 @@ core:
         detail: 'Ein Job in der Warteschlange {queue} wartet bereits seit {minutes} Minuten, obwohl ein Warteschlangen-Worker läuft. Der Worker ist möglicherweise mit anderen Aufträgen beschäftigt oder bearbeitet die Warteschlange {queue} gar nicht: Der vom Scheduler gestartete Worker verarbeitet nur die Standardwarteschlange, sodass andere Warteschlangen einen eigenen Worker benötigen. Überprüfe <code>storage/logs</code> auf Fehler des Workers. Wenn die Warteschlange häufig in Rückstand gerät, ist dein Forum möglicherweise zu groß für die Datenbankwarteschlange geworden: siehe die <link>Dokumentation zur Warteschlange</link>.'
         label: 'In der Warteschlange befindliche Jobs geraten in Verzug'
       not_processing:
+        detail: 'Ein Auftrag in der Warteschlange {queue} wartet bereits seit {minutes} Minuten, und es läuft kein Warteschlangen-Worker, sodass Aufträge wie Benachrichtigungs-E-Mails nicht versendet werden. Überprüfe den Cron-Job des Schedulers, der jede Minute einen Worker startet, oder den Worker, den du selbst ausführst. Der Worker des Schedulers verarbeitet nur die Standardwarteschlange: Andere Warteschlangen benötigen einen eigenen Worker. Weitere Informationen findest du in der <link>Scheduler-Dokumentation</link>.'
+        detail_never_run: 'Ein Auftrag in der Warteschlange {queue} wartet bereits seit {minutes} Minuten, und es läuft kein Warteschlangen-Prozess. Die Datenbankwarteschlange wird vom Flarum-Scheduler abgearbeitet, und Flarum hat keinen Hinweis darauf, dass der Scheduler läuft, sodass Aufgaben wie Benachrichtigungs-E-Mails nicht versendet werden. Richte den Cron-Job des Schedulers ein: siehe die <link>Scheduler-Dokumentation</link>. Der Scheduler-Worker verarbeitet nur die Standardwarteschlange: Andere Warteschlangen benötigen einen eigenen Worker.'
         label: 'Jobs in der Warteschlange werden nicht verarbeitet'
       sync:
         detail: 'Dein Forum nutzt die <code>sync</code>-Warteschlange, sodass Aufgaben wie Benachrichtigungs-E-Mails ausgeführt werden, während jeder Besucher auf die Seite wartet, wobei die Datenbankverbindung die ganze Zeit über aufrechterhalten wird. Das ist für lokale Tests in Ordnung, aber ein Produktionsforum sollte eine echte Warteschlange verwenden: die in Flarum integrierte Datenbankwarteschlange für kleine Foren, Redis für mittelgroße und Horizon für große. Da dein Scheduler läuft, kannst du auf die Datenbankwarteschlange umstellen, indem du den Warteschlangentreiber in der Datei <code>config.php</code> auf <code>database</code> setzt. Weitere Informationen findest du in der <link>Dokumentation zur Warteschlange</link>.'
@@ -1114,6 +1117,7 @@ core:
       next_button: 'Nächste Seite'
       page_counter: 'Seite {current} von {total}'
     search:
+      failed_text: 'Bei dieser Suche ist ein Fehler aufgetreten.'
       gambit_minus_button_a11y_label: 'Einen Negativfilter hinzufügen'
       gambit_plus_button_a11y_label: 'Einen Positivfilter hinzufügen'
       no_results_text: 'Es sieht so aus, als gäbe es hier keine Ergebnisse.'

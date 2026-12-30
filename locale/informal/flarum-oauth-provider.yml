@@ -33,7 +33,8 @@ flarum-oauth-provider:
       connections: '{count, plural, one {# Mitglied} other {# Mitglieder}}'
       connections_none: 'Keine Mitglieder'
       delete_button: Löschen
-      delete_confirm: 'Diesen OAuth-Client löschen? Dadurch werden alle bereits für ihn ausgestellten Tokens ungültig.'
+      delete_confirm: 'Dadurch werden alle bereits für ihn ausgestellten Tokens ungültig.'
+      delete_confirm_title: 'Diesen OAuth-Client löschen?'
       edit_button: Bearbeiten
       id_column: Client-ID
       last_used: 'Zuletzt verwendet {ago}'
@@ -42,7 +43,8 @@ flarum-oauth-provider:
       new_button: 'Client hinzufügen'
       redirects_column: Redirect-URIs
       rotate_button: 'Geheimnis rotieren'
-      rotate_confirm: 'Geheimnis dieses Clients rotieren? Das alte Geheimnis wird sofort ungültig, alle bestehenden Zugriffs- und Aktualisierungstoken werden widerrufen, und alle Apps, die das alte Geheimnis verwenden, benötigen das neue, um die Verbindung wiederherzustellen.'
+      rotate_confirm: 'Das alte Geheimnis wird sofort ungültig, alle bestehenden Zugriffs- und Aktualisierungstoken werden widerrufen, und alle Apps, die das alte Geheimnis verwenden, benötigen das neue, um die Verbindung wiederherzustellen.'
+      rotate_confirm_title: 'Geheimnis dieses Clients rotieren?'
       self_registered:
         empty: 'Keine Anwendung hat sich bisher selbst registriert.'
         heading: 'Selbst registrierte Anwendungen'
@@ -107,9 +109,11 @@ flarum-oauth-provider:
       last_used: 'Zuletzt verwendet'
       never_used: Nie
       revoke_all_button: 'Alle widerrufen'
-      revoke_all_confirm: 'Zugriff für alle verbundenen Anwendungen widerrufen? Jede Anwendung wird abgemeldet und muss erneut um Erlaubnis bitten.'
+      revoke_all_confirm: 'Jede Anwendung wird abgemeldet und muss erneut um Erlaubnis bitten.'
+      revoke_all_confirm_title: 'Zugriff für alle verbundenen Anwendungen widerrufen?'
       revoke_button: Widerrufen
-      revoke_confirm: 'Zugriff für {client} widerrufen? Er wird abgemeldet und muss erneut um Erlaubnis bitten.'
+      revoke_confirm: 'Er wird abgemeldet und muss erneut um Erlaubnis bitten.'
+      revoke_confirm_title: 'Zugriff für {client} widerrufen?'
       revoked: '{client} hat keinen Zugriff auf dein Konto mehr.'
       revoked_all: 'Keine Anwendung hat mehr Zugriff auf dein Konto.'
     consent:
