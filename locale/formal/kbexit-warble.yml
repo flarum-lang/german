@@ -5,6 +5,7 @@
 linkrobins-warble:
   admin:
     check:
+      advice_worker: 'Lasse einen Warteschlangen-Worker laufen (php flarum queue:work, unter Supervisor oder dem Prozessmanager deines Hosts) oder stelle die Warteschlange wieder auf „sync“.'
       endpoint_fail: 'Browser können in diesem Forum nicht auf /api/warble/poll zugreifen. Möglicherweise wird der Zugriff durch eine Firewall, ein Sicherheits-Plugin oder eine Host-Regel blockiert, und ohne diesen Zugriff werden keine Live-Aktualisierungen vorgenommen.'
       endpoint_ok: 'Browser können die Abfrageadresse in diesem Forum aufrufen.'
       interval_auto: 'Die Browser der Besucher prüfen alle {seconds} Sekunden nach Aktualisierungen, wobei der Wert automatisch festgelegt wird. In den letzten Minuten hat die Abfrage etwa {load} % eines Serverprozesses ausgelastet ({polls} Abfragen pro Minute, jeweils {ms} ms). Warble drosselt seine Geschwindigkeit automatisch, wenn dein Host ausgelastet ist. Für sofortige Updates solltest du statt Warble „Realtime“ mit einem eigenen WebSocket-Server verwenden.'
@@ -19,10 +20,10 @@ linkrobins-warble:
       queue_working: 'Deine {driver}-Warteschlange wird gerade bearbeitet: Ein Testauftrag wurde {seconds} Sekunden nach seiner Einreihung in die Warteschlange ausgeführt.'
       realtime: 'Die Realtime-Erweiterung ist aktiviert.'
       realtime_missing: 'Die Realtime-Erweiterung ist nicht aktiviert. Warble überträgt nur die Aktualisierungen von Realtime, daher musst du zunächst „flarum/realtime“ aktivieren.'
-      scheduler_active: 'Der Scheduler (cron) läuft; er wurde zuletzt {at} ausgeführt.'
-      scheduler_never: 'Der Scheduler (cron) wurde noch nie ausgeführt. Wenn keine andere Komponente deine Warteschlange verarbeitet, werden keine Aktualisierungen gesendet.'
+      scheduler_active: 'Der Scheduler (cron) wurde zuletzt {at} ausgeführt. Er verarbeitet diese Warteschlange nur einmal pro Minute. Lasse daher einen Warteschlangen-Worker laufen (php flarum queue:work), um Aktualisierungen innerhalb von Sekunden zu erhalten.'
+      scheduler_never: 'Der Scheduler (cron) wurde noch nie ausgeführt. Lasse einen Warteschlangen-Worker laufen (php flarum queue:work), um Aktualisierungen innerhalb von Sekunden durchzuführen. Ein Cron-Job, der jede Minute „php flarum schedule:run“ ausführt, verarbeitet diese Warteschlange ebenfalls, allerdings mit einer Verzögerung von bis zu einer Minute.'
       scheduler_not_needed: 'Warble benötigt keinen Scheduler (cron) mit einer Synchronisierungswarteschlange.'
-      scheduler_stale: 'Der Scheduler (cron) wurde zuletzt um {at} ausgeführt. Wenn er deine Warteschlange verarbeitet, werden Aktualisierungen zurückgestellt, bis er erneut ausgeführt wird.'
+      scheduler_stale: 'Der Scheduler (cron) wurde zuletzt {at} ausgeführt. Lasse einen Warteschlangen-Worker laufen (php flarum queue:work), um Aktualisierungen innerhalb von Sekunden durchzuführen, oder behebe den Cron-Job, der jede Minute „php flarum schedule:run“ ausführt.'
       updates_quiet: 'Keine Aktualisierungen wurden in den letzten {minutes} Minuten gesendet. Sende eine Antwort in einem anderen Tab und prüfe erneut.'
       updates_seen: 'Die letzte Aktualisierung wurde um {at} gesendet.'
       websocket_leftover: 'Die Datei „config.php“ enthält noch einen WebSocket-Abschnitt, der wahrscheinlich aus dem inzwischen eingestellten gehosteten Warble-Dienst stammt. Warble ignoriert diesen Abschnitt. Du kannst ihn entfernen.'

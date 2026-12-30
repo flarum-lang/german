@@ -531,11 +531,18 @@ flarum-extension-manager:
     health:
       answered: 'Die Webseite hat geantwortet mit {status}.'
       no_response: 'keine Antwort'
+    installed:
+      rewrite_failed: 'Die Datei „vendor/composer/installed.json“ konnte nicht überschrieben werden.'
     migrations:
       already_reversed: 'Bereits rückgängig gemacht: {list}.'
       irreversible: 'Es wurde nichts rückgängig gemacht: Diese Aktualisierung hat die Datenbank mit {migration} geändert, was sich nicht rückgängig machen lässt. Würde man die alte Version wiederherstellen, würde sie auf einer Datenbank laufen, für die sie nicht geschrieben wurde.'
+    opcache:
+      cleared: 'Der Compiled-Code-Cache von PHP wurde geleert, damit die neuen Dateien verwendet werden.'
     permissions:
       and_more: '… und {count} weitere'
+    php:
+      exit_code: 'Exit-Code {code}'
+      wrong_sapi: 'meldet SAPI „{sapi}“, kein CLI'
     php_path:
       not_absolute: 'Gib den vollständigen Pfad ein, beginnend mit /.'
     process:
