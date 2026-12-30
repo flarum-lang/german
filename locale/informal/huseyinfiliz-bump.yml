@@ -2,13 +2,22 @@
 # Use https://weblate.rob006.net/projects/flarum2/huseyinfiliz-bump/de/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      discussion:
+        manually_bumped: 'Diskussion manuell gebumpt {discussion}'
 huseyinfiliz-bump:
   admin:
+    absorber_tags_label: 'Auf Tags anwenden'
     enable_absorber_label: 'Absorber aktivieren'
     enable_manual_label: 'Manuelle Bumps aktivieren'
     manual_bump_tags_label: 'In Tags verfügbar'
+    manual_cooldown_help: 'Zeit, die Nutzer zwischen einzelnen „Bumps“ in derselben Diskussion warten müssen. Setze den Wert auf -1, um „Bumps“ zu deaktivieren, auf 0 für keine Wartezeit oder auf eine positive Zahl für die Anzahl der Stunden. Beispielsweise bedeutet 24, dass Nutzer einmal pro Tag einen „Bump“ einsetzen können.'
+    manual_cooldown_label: 'Abklingdauer (Stunden)'
     settings:
       section_absorber: Absorber-Einstellungen
+      section_bypass: 'Umgehung & Moderationseinstellungen'
       section_manual: 'Einstellungen für Manuelle Bumps'
       section_quota: Kontingenteinstellungen
     stats:
@@ -23,4 +32,5 @@ huseyinfiliz-bump:
     tabs:
       absorber: Absorber
       bump: 'Manueller Bump'
+      group_overrides: Gruppen-Ausnahmen
       recent_bumps: 'Kürzliche Aktivität'
