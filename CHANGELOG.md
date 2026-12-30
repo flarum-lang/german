@@ -7,7 +7,7 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (64 added, 35 changed).
+* Updated Flarum core translations (72 added, 35 changed).
 
 
 **Added support for new extensions**:
@@ -22,6 +22,7 @@ CHANGELOG
 * [`flarum/deck`](https://github.com/flarum/deck) (2 added, 2 changed, 100% complete)
 * [`flarum/gdpr`](https://github.com/flarum/gdpr) (14 added, 2 changed, 100% complete)
 * [`flarum/messages`](https://github.com/flarum/messages) (10 added, 9 changed, 100% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (8 added, 8 changed, 100% complete)
 * [`flarum/realtime`](https://github.com/flarum/realtime) (2 changed, 100% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (6 added, 2 changed, 100% complete)
 * [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (6 added, 2 changed, 100% complete)
