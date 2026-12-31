@@ -5,10 +5,33 @@ CHANGELOG
 2.0.46 (XXXX-XX-XX)
 -------------------
 
+**General changes**:
+
+* Updated Flarum core translations (12 added, 2 changed).
+
+
 **Added support for new extensions**:
 
+* [`huseyinfiliz/flagify`](https://github.com/huseyinfiliz/flagify) (14% complete)
 * [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
 * [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
+
+
+**Updated translations for extensions**:
+
+* [`ekumanov/flarum-ext-markdown-tables`](https://github.com/ekumanov/flarum-ext-markdown-tables) (4 added, 100% complete)
+* [`ernestdefoe/masthead`](https://github.com/ernestdefoe/masthead) (10 added, 100% complete)
+* [`ernestdefoe/sticker-book`](https://github.com/ernestdefoe/sticker-book) (22 added, 91% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (4 added, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (2 added, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (4 added, 100% complete)
+* [`huseyinfiliz/author-moderation`](https://github.com/huseyinfiliz/author-moderation) (14 added, 100% complete)
+* [`huseyinfiliz/language-detection`](https://github.com/huseyinfiliz/language-detection) (16 added, 100% complete)
+* [`huseyinfiliz/pickem`](https://github.com/huseyinfiliz/pickem) (6 added, 100% complete)
+* [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (4 changed, 35% complete)
+* [`tryhackx/flarum-homepage-blocks`](https://github.com/TryHackX/flarum-homepage-blocks) (4 changed, 16% complete)
+* [`tryhackx/flarum-topic-rating`](https://github.com/TryHackX/flarum-topic-rating) (3 changed, 50% complete)
 
 
 All changes: [2.0.45...2.0.46](https://github.com/flarum-lang/german/compare/2.0.45...2.0.46).
