@@ -34,7 +34,6 @@
 			"category": "language",
 			"icon": {
 				"image": "icon.svg",
-				"backgroundColor": "#ffffff",
 				"backgroundSize": "cover",
 				"backgroundPosition": "center"
 			}
