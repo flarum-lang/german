@@ -25,6 +25,6 @@ belong to the Day.js repository - they are picked up here after the next Day.js 
 - `locale/informal/config.js` -> [`src/locale/de.js`](https://github.com/iamkun/dayjs/blob/dev/src/locale/de.js)
 - `locale/formal/config.js` -> [`src/locale/de.js`](https://github.com/iamkun/dayjs/blob/dev/src/locale/de.js)
 
-`CHANGELOG.md`, the translation status in `README.md`, `AGENTS.md`, `CLAUDE.md`, `.gitattributes`, `.gitignore`,
-`composer.json` and `extend.php` are also generated. Other files (like `LICENSE`) are maintained in this repository
-as usual.
+`CHANGELOG.md`, parts of `README*.md` between `<!-- *-start -->` and `<!-- *-stop -->` comments, `AGENTS.md`,
+`CLAUDE.md`, `.gitattributes`, `.gitignore`, `composer.json` and `extend.php` are also generated. Other files (like `LICENSE`)
+are maintained in this repository as usual.
