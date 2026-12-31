@@ -2,6 +2,18 @@ CHANGELOG
 =========
 
 
+2.0.46 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
+* [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
+
+
+All changes: [2.0.45...2.0.46](https://github.com/flarum-lang/german/compare/2.0.45...2.0.46).
+
+
 2.0.45 (2026-12-31)
 -------------------
 
