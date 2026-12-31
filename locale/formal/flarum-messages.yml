@@ -120,6 +120,7 @@ flarum-messages:
       latest_button: Neueste
       newest_button: Neueste
       oldest_button: Älteste
+      toggle_dropdown_accessible_label: 'Sortierung der Unterhaltungsliste ändern'
     message:
       deleted_text: 'Diese Nachricht wurde gelöscht.'
       edited_text: '=> core.forum.post.edited_text'

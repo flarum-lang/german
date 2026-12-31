@@ -192,6 +192,8 @@ core:
         offer_scheme_label: '{scheme} anbieten'
       open_as_app_help: 'Auf Smartphones wird das Forum vom Startbildschirm aus in einem eigenen Fenster ohne die Symbolleiste des Browsers geöffnet, und während des Ladens wird ein Startbildschirm angezeigt: Das App-Symbol ist auf dem Hintergrund des Startbildschirms zu sehen – auf iPhones, iPads und Android-Geräten ist es identisch. Es wird ein App-Symbol benötigt.'
       open_as_app_label: 'Vom Startbildschirm aus als eigene App öffnen'
+      phone_header_logo_help: 'Die Navigation der Seite wird in eine Zeile unterhalb des Logos verschoben, die beim Herunterscrollen ausgeblendet wird und beim Hochscrollen wieder erscheint. Wenn diese Funktion deaktiviert ist oder das Handy quer gehalten wird, befindet sich die Navigation in der Kopfzeile und das Logo im Menü. Dies ist eine neue Funktion, die sich noch ändern kann.'
+      phone_header_logo_label: 'Logo im Header auf Handys anzeigen'
       sections:
         color_schemes:
           description: 'Wie dein Forum im hellen und im dunklen Modus aussieht und welche Einstellungen deine Nutzer ändern können.'
@@ -202,6 +204,8 @@ core:
         logos:
           description: 'Die Bilder, die dein Forum in der Kopfzeile, in Browser-Registerkarten, in E-Mails und auf Startbildschirmen kennzeichnen.'
           label: 'Logos & Symbole'
+        theme_options:
+          label: Design-Optionen
       show_theme_selector_help: 'Gäste können den Wechsel nur von hier aus vornehmen. Mitglieder können auch in ihren Einstellungen wechseln.'
       show_theme_selector_label: 'Farbschema-Auswahl im Header anzeigen'
       splash_screen_background_help: 'Füllt den Bereich um das App-Symbol herum aus – dies gilt gleichermaßen für iPhones, iPads und Android-Geräte. Lasse das Feld leer, um die Farbe hinter dem App-Symbol zu verwenden.'
@@ -695,6 +699,7 @@ core:
       incorrect_password_message: 'Das eingegebene Passwort ist falsch.'
       submit_button: '=> core.ref.save_changes'
       title: '=> core.ref.change_email'
+      too_many_requests_message: '=> core.ref.too_many_attempts_message'
     change_password:
       send_button: 'Passwort zurücksetzen'
       text: 'Klicke auf den Button, um einen Link zum Zurücksetzen deines Passwortes zu erhalten.'
@@ -852,6 +857,7 @@ core:
       newest_button: '=> core.ref.newest'
       oldest_button: '=> core.ref.oldest'
       relevance_button: '=> core.ref.relevance'
+      toggle_dropdown_accessible_label: 'Sortierung der Beitragsliste ändern'
     rename_discussion:
       submit_button: '=> core.ref.rename'
       title: 'Diskussion umbenennen'
@@ -1212,6 +1218,7 @@ core:
     start_a_discussion: 'Diskussion starten'
     title_az: 'Titel (A–Z)'
     title_za: 'Titel (Z–A)'
+    too_many_attempts_message: 'Zu viele Versuche. Bitte warte einige Minuten und versuche es dann erneut.'
     too_many_login_attempts_message: 'Zu viele fehlgeschlagene Anmeldeversuche. Bitte warte einige Minuten und versuche es dann erneut.'
     too_many_password_reset_requests_message: 'Zu viele Anfragen zur Passwortzurücksetzung. Bitte warte einige Minuten und versuche es dann erneut.'
     top: 'Meist diskutiert'

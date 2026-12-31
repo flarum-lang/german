@@ -32,6 +32,11 @@ ernestdefoe-masthead:
       tagline_label: Untertitel
     colour:
       hex: 'Hex-Farbcode, z. B. #0e2340'
+    cover:
+      fill: 'Banner ausfüllen'
+      help: 'So wird das Bild im Banner einer Diskussion angezeigt: Bei der Option „Banner ausfüllen“ wird das Bild auf die Breite des Banners zugeschnitten. Bei der Option „Gesamtes Bild anzeigen“ bleibt die ursprüngliche Form des Bildes erhalten, sodass Screenshots und Anleitungen keine Ränder verlieren und neben dem Bild ein neutraler Hintergrund erscheint. In beiden Fällen wird durch Anklicken des Banners das vollständige Bild geöffnet.'
+      label: Bannerbild
+      whole: 'Gesamtes Bild anzeigen'
     footer:
       add: 'Link hinzufügen'
       help: 'Links, die in der Fußzeile jeder Seite angezeigt werden. Als Adresse sind ein Pfad in diesem Forum (/p/1-rules), eine Webadresse, ein „mailto“-Link oder ein „#“ als Platzhalterlink ohne Ziel möglich („#name“ scrollt zu diesem Teil der Seite). Links zu Facebook, X, Instagram, YouTube, Discord, TikTok, Bluesky und anderen sozialen Netzwerken erhalten automatisch das entsprechende Marken-Symbol; für jedes andere Symbol gib eine Font-Awesome-Klasse ein, z. B. „fas fa-envelope“. Lasse das Feld „Name“ leer, um nur das Symbol anzuzeigen. Durch Ziehen kannst du die Reihenfolge ändern.'
@@ -185,6 +190,7 @@ ernestdefoe-masthead:
       last_reply: 'Letzte Antwort'
       link_copied: 'Link kopiert.'
       more_in: 'Mehr in {tag}'
+      open_picture: 'Vollständiges Bild öffnen'
       participants: '{count, plural, one {# Teilnehmer} other {# Teilnehmer}}'
       participants_label: Teilnehmer
       polls_title: '{count, plural, one {Umfrage} other {Umfragen}}'

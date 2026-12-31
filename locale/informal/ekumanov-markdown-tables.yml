@@ -8,6 +8,7 @@ ekumanov-markdown-tables:
       table_menu:
         column: Spalte
         delete_table: 'Tabelle löschen'
+        edit_as_markdown: 'Als Markdown bearbeiten'
         insert_column_after: 'Spalte dahinter einfügen'
         insert_column_before: 'Spalte vorher einfügen'
         insert_row_after: 'Zeile dahinter einfügen'
@@ -18,5 +19,6 @@ ekumanov-markdown-tables:
         remove_column: 'Spalte löschen'
         remove_row: 'Zeile löschen'
         row: Zeile
+        show_as_table: 'Als Tabelle anzeigen'
         toggle_header_row: 'Titelzeile umschalten'
       table_tooltip: 'Tabelle einfügen'

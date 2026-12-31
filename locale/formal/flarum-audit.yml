@@ -151,6 +151,7 @@ flarum-audit:
         nickname_requested: 'Neuen Spitznamen {new_nickname} für Benutzer {username} beantragt'
         password_change_requested: 'Änderung des Passworts von {username} beantragt'
         password_changed: 'Hat Passwort von {username} geändert'
+        password_confirmation_failed: 'Passwort für {username} konnte nicht bestätigt werden'
         password_reset_attempted: 'Passwortzurücksetzung für {username} angefordert'
         password_reset_attempted_unmatched: 'Passwortzurücksetzung für {email} angefordert (kein dazugehöriges Konto)'
         provider_connected: 'Hat Provider {provider} mit Konto {username} verbunden'

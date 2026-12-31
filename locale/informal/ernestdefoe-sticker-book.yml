@@ -57,6 +57,8 @@ ernestdefoe-sticker-book:
       first_post: 'Ein Zusatzpack für Mitglieder bei ihrem ersten Beitrag des Tages'
       guarantee_rare: 'Mindestens ein seltener Aufkleber pro Pack'
       guarantee_rare_help: 'Der letzte Aufkleber eines Packs ist selten oder besser, wenn alle anderen häufig sind.'
+      likes_per_pack: 'Extrapaket für diese Anzahl erhaltener Likes'
+      likes_per_pack_help: '„Likes“ erforderlich. Das Like jedes Mitglieds zu einem Beitrag zählt einmal, auch wenn es das Like zurücknimmt und erneut ein Like vergibt. Mit 0 wird diese Funktion deaktiviert.'
       nav: 'Sammelalbum in der Seitenleiste anzeigen'
       odds: 'Auftrittswahrscheinlichkeiten in Packs'
       odds_common: Häufig
@@ -66,8 +68,10 @@ ernestdefoe-sticker-book:
       odds_rare: Selten
       pack_size: 'Aufkleber in einem Pack'
       pity: 'Garantie für legendär'
+      pity_help: 'Ein Mitgliedspaket enthält mit Sicherheit eine legendäre Karte, wenn so viele Packs hintereinander ohne eine solche ausgepackt wurden (40 bedeutet das 40. Pack). Bei 0 wird diese Funktion deaktiviert.'
       reactions: 'Mitglieder dürfen Sticker auf Beiträge anwenden'
       reactions_help: 'Jedes Mitglied darf einen Aufkleber aus seinem eigenen Album auf einen Beitrag kleben.'
+      trade_min_age: 'Mindestalter des Kontos bevor Tauschen erlaubt ist (Tage)'
       trade_min_age_help: 'Neue Konten können erst dann Aufkleber zum Tausch anbieten oder annehmen, wenn sie dieses Alter erreicht haben; daher kann eine Gruppe neuer Konten ihre Aufkleber nicht an ein einzelnes Mitglied weitergeben. Mit dem Wert 0 wird diese Funktion deaktiviert.'
   forum:
     album:
@@ -126,6 +130,7 @@ ernestdefoe-sticker-book:
       filter: 'Aufkleber finden…'
       go: 'Aufkleberalbum öffnen'
       none: 'Du hast noch keine Sticker. Öffne zuerst dein kostenloses Pack!'
+      remove: 'Meinen Aufkleber entfernen'
       title: 'Aufkleber auf diesen Beitrag kleben'
     reveal:
       completed: 'Satz vervollständigt: {set}!'
@@ -198,16 +203,22 @@ ernestdefoe-sticker-book:
   lib:
     errors:
       sticker_art_required: 'Wähle ein Bild für den Aufkleber.'
+      sticker_book_empty: 'Es gibt noch keine Aufkleber, die man sammeln kann.'
+      sticker_no_pack: 'Du hast derzeit keine Pakete zum Öffnen.'
       sticker_not_found: 'Dieser Aufkleber ist nicht verfügbar.'
       sticker_post_not_found: 'Dieser Beitrag ist nicht verfügbar.'
+      sticker_slow_down: 'Du bist ein bisschen zu schnell. Versuch es in einer Minute noch einmal.'
+      sticker_trade_closed: 'Dieser Tausch wurde bereits beantwortet oder ist abgelaufen.'
       sticker_trade_empty: 'Wähle mindestens eine deiner Doppelten als Angebot.'
       sticker_trade_no_spares: 'Du hast keine Doppelten mehr.'
       sticker_trade_not_found: 'Dieser Tausch ist nicht verfügbar.'
+      sticker_trade_same: 'Derselbe Aufkleber darf nicht auf beiden Seiten eines Tausches vorkommen.'
       sticker_trade_self: 'Du kannst nicht mit dir selbst tauschen.'
       sticker_trade_they_have_no_spares: 'Sie haben diese nicht mehr als Doppelte.'
       sticker_trade_too_new: 'Dein Konto ist noch zu neu, um schon Stickern zu tauschen. Versuche es in ein paar Tagen erneut.'
       sticker_trade_unavailable: 'Dieses Mitglied darf keine Aufkleber tauschen.'
       sticker_user_not_found: 'Es gibt kein Mitglied mit diesem Benutzernamen.'
+      sticker_window_invalid: 'Das Verfügbarkeitsfenster des Satzes muss mit einem gültigen Start- und Enddatum versehen sein.'
     starter:
       forest-friends:
         bear-cub:

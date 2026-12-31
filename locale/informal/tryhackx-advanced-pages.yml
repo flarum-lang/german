@@ -38,7 +38,7 @@ tryhackx-advanced-pages:
       pin_to_nav_label: 'An das Navigationsmenü anheften'
       preview: Vorschau
       raw: Roh
-      redirect_immediate_help: 'Ein: Besucher werden sofort an die Zielseite weitergeleitet (eine echte HTTP-Weiterleitung). Aus: Die Seite wird kurz angezeigt und leitet dann nach etwa einer Sekunde automatisch weiter. In beiden Fällen wird der Besuch zunächst gezählt.'
+      redirect_immediate_help: 'Aus: Auf der Seite werden ein Link und ein Countdown von {seconds} Sekunden angezeigt, anschließend erfolgt automatisch eine Weiterleitung.'
       redirect_immediate_label: 'Direkt weiterleiten'
       redirect_url_help: 'Wohin Besucher dieser Seite weitergeleitet werden. Verwende eine vollständige https://-Adresse (z. B. https://beispiel.de) oder einen stammverwandten Pfad in diesem Forum (z. B. /tags). Hefte die Seite an, um sie als Link im Navigationsmenü hinzuzufügen – Klicks werden gezählt.'
       redirect_url_label: Weiterleitungs-URL
@@ -55,7 +55,7 @@ tryhackx-advanced-pages:
       actions_column: Aktionen
       create_button: 'Seite erstellen'
       draft: Entwurf
-      drag_hint: 'Zum Neuanordnen ziehen – auf eine Seite ziehen, um sie darunter einzufügen'
+      drag_hint: 'Zum Neuanordnen ziehen. Auf eine Seite ziehen, um sie darunter einzufügen.'
       edit_button: Bearbeiten
       empty: 'Es wurden noch keine Seiten erstellt.'
       everyone: Jeder

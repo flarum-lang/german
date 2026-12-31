@@ -42,7 +42,7 @@ tryhackx-homepage-blocks:
       external_stats_max_time_help: 'Zeitlimit für einen einzelnen Abruf vom Tracker. Bei einem großen Tracker kann die Berechnung der Statistiken etwa eine Minute dauern – erhöhe diesen Wert, wenn der Ladevorgang nicht abgeschlossen wird. Es wird jeweils nur von einem Worker abgerufen. Standardwert: 30 s.'
       external_stats_mode: 'Externe Statistikquelle'
       external_stats_native_url: 'Direkte OpenTracker-URL'
-      external_stats_native_url_help: 'Direkte OpenTracker-Statistik-URL, die XML zurückgibt. Beispiel: http://IP:6969/stats?mode=everything'
+      external_stats_native_url_help: 'Die OpenTracker-Seite, die XML zurückgibt. Leser sehen nie diese Adresse.'
       external_stats_refresh: 'Aktualisierungsintervall für externe Statistiken (Sekunden)'
       external_stats_refresh_help: 'Wie oft die Statistiken des externen Trackers aktualisiert werden sollen. Standard: 5 Sekunden.'
       external_stats_url: 'Proxy-URL (JSON)'
@@ -111,7 +111,7 @@ tryhackx-homepage-blocks:
       resolution_label_help: 'Lasse das Feld leer, um die Standardübersetzung zu verwenden.'
       restore_defaults: Standardwerte
       search_debounce_ms: 'Such-Entprellzeit (ms)'
-      search_debounce_ms_help: 'Verzögerung vor dem Auslösen einer Suche während der Eingabe. Höherer Wert = weniger Anfragen. Standard: 500 ms'
+      search_debounce_ms_help: 'Suchanfragen sofort eingeben.'
       section1_collapsed: 'Abschnitt 1 standardmäßig zusammengeklappt'
       section1_enabled: 'Abschnitt 1 aktivieren (Tracker & Statistiken)'
       section1_title: 'Titel für Abschnitt 1 (Tracker & Statistiken)'

@@ -145,6 +145,7 @@ flarum-gdpr:
         user_confirmed: "Du hast deinen Antrag zur Löschung deines Kontos bestätigt. Wie in der DSGVO vorgeschrieben, werden innerhalb von 30 Tagen Maßnahmen ergriffen.\n"
       text: 'Nach Erhalt und Bestätigung wird ein Administrator deine Anfrage innerhalb von 30 Tagen prüfen, wie in der DSGVO vorgeschrieben.'
       title: 'Kontolöschung beantragen'
+      too_many_requests_message: '=> core.ref.too_many_attempts_message'
     settings:
       data:
         heading: 'Personenbezogene Daten'
@@ -152,6 +153,7 @@ flarum-gdpr:
       export_data_help: 'Wenn du den Datenexport anforderst, erhältst du eine herunterladbare Kopie aller mit deinem Konto verbundenen Informationen. Dazu gehören Beiträge, Kommentare und Profilangaben.'
       request_erasure_button: 'Konto löschen'
       request_erasure_help: 'Wenn du die Löschung beantragst, werden dein Konto und alle damit verbundenen Daten endgültig gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden. Vergewissere dich, bevor du fortfährst, dass du alle Inhalte, die du behalten möchtest, gespeichert hast.'
+      view_erasure_request_button: 'Antrag auf Löschung anzeigen'
   lib:
     data:
       avatar:

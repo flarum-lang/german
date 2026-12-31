@@ -54,8 +54,10 @@ huseyinfiliz-pickem:
       sort: Sortieren
     form:
       allow_draw: 'Unentschieden möglich'
+      away_score: Gastpunkte
       away_team: Gästemannschaft
       end_date: Enddatum
+      home_score: Heimpunkte
       home_team: Heimmannschaft
       logo_url: Logo-URL
       name: Name
@@ -90,6 +92,7 @@ huseyinfiliz-pickem:
       result_saved: 'Ergebnis erfolgreich gespeichert.'
       same_team: 'Teams müssen unterschiedlich sein.'
       saved: 'Erfolgreich gespeichert.'
+      scores_required: 'Beide Punkte eingeben.'
       slug_unique: 'Slug bereits vergeben.'
     nav:
       leaderboard: Rangliste

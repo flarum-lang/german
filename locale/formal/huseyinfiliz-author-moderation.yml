@@ -13,6 +13,12 @@ huseyinfiliz-author-moderation:
     author_only_help: 'Wenn dieser Modus aktiv ist, können nur der Autor der Diskussion und Gruppen mit der Umgehungsberechtigung antworten. Nützlich für persönliche Tagebücher und Fortschrittsprotokolle. Der Lesezugriff bleibt unverändert; Sperren und andere Einschränkungen für Antworten gelten weiterhin.'
     available: Aktiviert
     exemption_help: 'Benutzer mit der Ausnahmegenehmigung sind vor diesen zusätzlichen Autorenberechtigungen geschützt. Administratoren sind automatisch von dieser Regelung ausgenommen. Bestehende Mitarbeiterberechtigungen ermöglichen es weiterhin, ausgenommene Benutzer zu moderieren. Die Ausnahmegenehmigung gewährt keine Berechtigung, in Diskussionen zu antworten, die ausschließlich Autoren vorbehalten sind.'
+    integrations:
+      audit_description: 'Erfasse Änderungen im Modus „Antworten nur vom Autor“ in Flarum Audit zusätzlich zu den üblichen Moderationsprotokollen.'
+      lock_description: 'Autoren die Möglichkeit geben, ihre eigenen Diskussionen mithilfe einer separaten Gruppenberechtigung zu sperren und zu entsperren.'
+      tags_description: 'Festlegen der Moderationsberechtigungen für Autoren pro eingeschränktem Tag über Flarum Tags.'
+      warnings_description: 'Zusätzliche Autorenberechtigungen aussetzen, wenn die Anzahl der aktiven Warnpunkte den eingestellten Schwellenwert erreicht.'
+    integrations_help: 'In diesem Forum erkannte optionale Erweiterungen und deren Integration in die Autorenmoderation.'
     lock_help: 'Wenn „Flarum Lock“ aktiviert ist, kann es Autoren gestattet werden, ihre eigenen Diskussionen zu sperren und wieder zu entsperren. Dies gilt auch für Sperren, die von Mitarbeitern verhängt wurden; die Erweiterung verfolgt nicht, wer eine Diskussion gesperrt hat. Der Kern des Systems erlaubt es Benutzern, die eine Sperre verwalten können, in dieser gesperrten Diskussion zu antworten.'
     moderation_help: 'Weisen Sie jedem Autor die Berechtigungen separat unter „Berechtigungen“ zu. Autoren können diese zusätzlichen Berechtigungen nur in den von ihnen gestarteten Diskussionen nutzen. Die Moderation von Antworten umfasst den Zugriff auf ausgeblendete Antworten in diesen Diskussionen. Die Berechtigungen „Dauerhaft löschen“, „Melden“, „Genehmigen“ und „Anheften“ werden nicht gewährt.'
     navigation: 'Einstellungen zur Autorenmoderation'
@@ -29,9 +35,12 @@ huseyinfiliz-author-moderation:
       restore_discussion: 'Eigene Diskussionen wiederherstellen'
       restore_posts: 'Antworten in eigenen Diskussionen wiederherstellen'
     permissions_help: 'Die Berechtigungen des Autors gelten nur für Diskussionen, die von diesem Benutzer gestartet wurden. Bestehende Berechtigungen für Mitarbeiter bleiben unverändert. Die Berechtigungen zur Verwaltung ausschließlich durch den Autor und zum Umgehen der Antwortpflicht sind von den eigenen Berechtigungen des Autors getrennt. Explizite Einschränkungen durch andere Erweiterungen bleiben weiterhin gültig.'
+    sections:
+      boundaries_title: 'Ausnahmen und Sperrverhalten'
     settings:
       author_only_enabled: 'Modus „Nur Autor darf antworten“ aktivieren'
       author_only_enabled_help: 'Auch Autoren benötigen die Gruppenberechtigung. Durch Deaktivieren dieser Option werden die Einschränkungen ausgesetzt, ohne dass der gespeicherte Modus für Diskussionen zurückgesetzt wird.'
+      invalid_warning_threshold: 'Der Schwellenwert für den Warnpunkt muss eine ganze Zahl von mindestens 1 sein.'
       moderation_enabled: 'Zusätzliche Moderationsberechtigungen für Autoren aktivieren'
       moderation_enabled_help: 'Gruppenberechtigungen legen fest, welche Funktionen die einzelnen Autoren erhalten. Wenn dieser Schalter deaktiviert wird, bleiben die normalen Flarum- und Mitarbeiterberechtigungen unverändert. Der Antwortmodus „Nur für Autoren“ verfügt über einen eigenen Schalter.'
       restore_others: 'Wiederherstellung von Inhalten zulassen, die von einem anderen Benutzer ausgeblendet wurden'

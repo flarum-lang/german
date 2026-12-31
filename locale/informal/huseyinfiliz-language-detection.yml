@@ -9,10 +9,12 @@ huseyinfiliz-language-detection:
       button_help: 'Löscht die Daten, die älter sind als die festgelegte Aufbewahrungsfrist. Wenn du die Frist oben geändert hast, speichere die Änderung bitte zuerst. Dieser Vorgang kann nicht rückgängig gemacht werden.'
       command_description: 'Lösche Statistiken zur Spracherkennung, die älter sind als die festgelegte Aufbewahrungsfrist.'
       confirm: 'Alle Statistikdaten löschen, die älter sind als die Aufbewahrungsfrist? Dieser Vorgang kann nicht rückgängig gemacht werden.'
+      confirm_title: 'Alte Statistiken löschen'
       deleted: '{count} Statistikdaten, die älter als {days} Tage sind, wurden gelöscht.'
       failed: 'Die alten Statistiken konnten nicht gelöscht werden.'
       nothing_to_delete: 'Es gab keine Statistiken, die alt genug waren, um gelöscht zu werden.'
       retention_disabled: 'Statistiken sind so eingestellt, dass sie niemals gelöscht werden, daher wurde nichts entfernt.'
+      section_title: Datenverwaltung
     dashboard:
       analytics_disabled: 'Sprachstatistiken sind deaktiviert, daher werden keine neuen Daten mehr erfasst. Die folgenden Daten wurden vor der Deaktivierung erfasst.'
       card_countries_help: 'Wie vielen Ländern die Besucher zugeordnet wurden. Adressen, die nicht zugeordnet werden konnten, werden hier nicht berücksichtigt.'
@@ -56,6 +58,7 @@ huseyinfiliz-language-detection:
       missing_no_package: 'Kein einziges Sprachpaket'
       missing_title: 'Sprachen, die in diesem Forum nicht angezeigt werden können'
       missing_variants: 'Angefragt als {tags}'
+      summary_title: Zusammenfassung
       tab_countries: Länder
       tab_languages: Sprachen
       tab_missing: Fehlend
@@ -67,6 +70,7 @@ huseyinfiliz-language-detection:
       window_30: '30 Tage'
       window_7: '7 Tage'
       window_90: '90 Tage'
+      window_label: Zeitraum
     ip_data:
       notice: 'Die IP-basierte Länderermittlung nutzt einen mit dieser Erweiterung mitgelieferten Datensatz, der am {date} auf der Grundlage öffentlicher Daten regionaler Internet-Registrierungsstellen erstellt wurde. Durch die Aktualisierung der Erweiterung wird dieser Datensatz aktualisiert.'
       notice_unavailable: 'Der mitgelieferte IP-Datensatz fehlt, daher ist die IP-basierte Länderermittlung deaktiviert und es wird ausschließlich die Spracherkennung des Browsers verwendet.'
@@ -89,3 +93,7 @@ huseyinfiliz-language-detection:
       retention_days_help: 'Tagesdaten, die älter sind als diese, werden automatisch gelöscht.'
       retention_days_label: 'Speicherdauer der Statistiken'
       retention_days_never: 'Nie löschen'
+      section_analytics_description: 'Steuerung der Erfassung aggregierter Tagesstatistiken, der Bot-Filterung und der automatischen Aufbewahrung.'
+      section_analytics_title: 'Analyse & Datenschutz'
+      section_detection_description: 'Lege fest, wie die Sprachen der Besucher ermittelt werden und welche Ausweichoption verwendet werden soll, wenn keine Übereinstimmung gefunden wird.'
+      section_detection_title: Erkennung
