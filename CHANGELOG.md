@@ -2,6 +2,46 @@ CHANGELOG
 =========
 
 
+2.0.45 (2026-12-31)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (72 added, 35 changed).
+
+
+**Added support for new extensions**:
+
+* [`cengizkemec/flarum-social`](https://github.com/cengizkemec/flarum-social) (1% complete)
+
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/fanfare`](https://github.com/ernestdefoe/fanfare) (2 added, 2 changed, 51% complete)
+* [`ernestdefoe/marquee`](https://github.com/ernestdefoe/marquee) (2 changed, 100% complete)
+* [`flarum/deck`](https://github.com/flarum/deck) (2 added, 2 changed, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (98 added, 16 changed, 62% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (14 added, 2 changed, 98% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (10 added, 9 changed, 99% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (8 added, 8 changed, 100% complete)
+* [`flarum/realtime`](https://github.com/flarum/realtime) (2 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (6 added, 2 changed, 97% complete)
+* [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (6 added, 2 changed, 100% complete)
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (12 added, 100% complete)
+* [`huseyinfiliz/awards`](https://github.com/huseyinfiliz/awards) (4 added, 100% complete)
+* [`huseyinfiliz/bump`](https://github.com/huseyinfiliz/bump) (12 added, 25% complete)
+* [`huseyinfiliz/pickem`](https://github.com/huseyinfiliz/pickem) (66 added, 8 changed, 96% complete)
+* [`kbexit/warble`](https://linkrobins.com/KBExit/flarum-warble.git) (10 added, 6 changed, 100% complete)
+* [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (2 changed, 35% complete)
+* [`tryhackx/flarum-homepage-blocks`](https://github.com/TryHackX/flarum-homepage-blocks) (2 changed, 16% complete)
+* [`tryhackx/flarum-magnet-link`](https://github.com/TryHackX/flarum-magnet-link) (16 changed, 25% complete)
+* [`tryhackx/flarum-thumb-sliders`](https://github.com/TryHackX/flarum-thumb-sliders) (4 changed, 28% complete)
+* [`tryhackx/flarum-topic-rating`](https://github.com/TryHackX/flarum-topic-rating) (22 added, 20 changed, 50% complete)
+
+
+All changes: [2.0.44...2.0.45](https://github.com/flarum-lang/german/compare/2.0.44...2.0.45).
+
+
 2.0.44 (2026-12-27)
 -------------------
 
