@@ -10,15 +10,24 @@ huseyinfiliz-sticky-title:
       fof_pages_header_help: 'Seitentitel im Header für Mobilgeräte anzeigen, wenn FoF Pages betrachtet werden'
       fof_pages_header_label: 'Seitentitel im Header auf Mobilgeräten anzeigen'
       fof_pages_section_title: 'Einstellungen für FoF Pages'
-      mobile_scroll_help: 'Wähle, wann der Diskussionstitel im Header auf Mobilgeräten angezeigt wird'
-      mobile_scroll_label: 'Anzeige des Diskussionstitels auf Mobilgeräten'
+      integrations_section_description: 'Spiegelt Seiten- und Artikeltitel in die mobile Kopfzeile, wenn unterstützte Erweiterungen aktiv sind.'
+      integrations_section_title: 'Integrationen von Drittanbietern'
+      mobile_header_enabled_help: 'Aktivieren, um die Beschriftung der Schrubber-Schaltfläche auf Mobilgeräten beim Scrollen durch den Diskussionstitel zu ersetzen'
+      mobile_header_enabled_label: 'Diskussionstitel in der Kopfzeile auf Mobilgeräten anzeigen'
+      mobile_scroll_help: 'Lege fest, wann der Titel der Diskussion in der mobilen Kopfzeile angezeigt werden soll'
+      mobile_scroll_label: 'Auslöser für den Titel-Scroll auf Mobilgeräten'
       mobile_scroll_options:
         always: 'Immer anzeigen'
         never: 'Nie anzeigen'
         scroll_down: 'Beim Scrollen nach unten anzeigen'
         scroll_up: 'Beim Scrollen nach oben anzeigen'
-      mobile_section_title: 'Einstellungen für Mobilgeräte'
+      mobile_section_description: 'Lege fest, ob und wann der Titel der Diskussion beim Scrollen in der mobilen Kopfzeile angezeigt wird.'
+      mobile_section_title: 'Kopfzeile für Mobilgeräte'
       save_settings: 'Einstellungen speichern'
+      scrubber_replace_desktop_help: 'Auf Desktops den Diskussionstitel anstelle von „Originalbeitrag“ anzeigen'
+      scrubber_replace_desktop_label: 'Desktops (992px und breiter)'
+      scrubber_replace_mobile_help: 'Auf Handys den Diskussionstitel anstelle von „Originalbeitrag“ anzeigen'
+      scrubber_replace_mobile_label: 'Handys (bis zu 767px)'
       scrubber_replace_options:
         both: 'Auf Mobilgeräten & Desktop'
         desktop: 'Nur auf Desktop'
@@ -26,7 +35,13 @@ huseyinfiliz-sticky-title:
         never: 'Nie ersetzen'
       scrubber_replace_original_help: 'Wähle, wo der Diskussionstitel anstatt "Erster Beitrag" angezeigt wird'
       scrubber_replace_original_label: '"Erster Beitrag" durch Diskussionstitel ersetzen'
-      scrubber_section_title: 'Einstellungen für Schrubber'
+      scrubber_replace_tablet_help: 'Auf Tablets den Diskussionstitel anstelle von „Originalbeitrag“ anzeigen'
+      scrubber_replace_tablet_label: 'Tablets (768px – 991px)'
+      scrubber_section_description: 'Ersetze die Bezeichnung „Originalbeitrag“ durch den Diskussionstitel innerhalb des Schrubbers bei ausgewählten Gerätegrößen.'
+      scrubber_section_title: Schrubber
+      tabs:
+        display: Anzeige
+        integrations: Integrationen
       tag_color_style_help: 'Wähle aus, wie die Farben des Tags im Seitenleistenbereich angezeigt werden sollen'
       tag_color_style_label: Tag-Farbstil
       tag_color_style_options:
@@ -36,4 +51,5 @@ huseyinfiliz-sticky-title:
       title: 'Einstellungen für Sticky Title'
       web_scrubber_title_help: 'Diskussionstitel oberhalb des Schrubbers auf Desktop anzeigen'
       web_scrubber_title_label: 'Titel oberhalb des Schrubbers anzeigen'
-      web_section_title: 'Einstellungen für Desktop'
+      web_section_description: 'Steuere das feststehende Diskussions-Titel-Feld, das auf dem Desktop über dem Schrubber angezeigt wird.'
+      web_section_title: Desktop-Panel

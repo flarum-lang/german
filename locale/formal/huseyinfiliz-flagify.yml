@@ -6,7 +6,11 @@ huseyinfiliz-flagify:
   admin:
     settings:
       action_mode_hide: 'Quarantäne (Beitrag bis zur Überprüfung ausblenden)'
-      first_post_behavior_help: 'Lege fest, was geschieht, wenn der erste Beitrag einer Diskussion im Quarantänemodus den Schwellenwert für die Markierung erreicht.'
+      action_mode_label: 'Aktion, wenn Schwellenwert erreicht wird'
+      first_post_behavior_help: 'Lege fest, was geschieht, wenn der erste Beitrag einer Diskussion im Quarantänemodus den Schwellenwert für die Meldung erreicht.'
       first_post_hide_discussion: 'Gesamte Diskussion in Quarantäne'
       first_post_hide_post_only: 'Nur Eröffnungsbeitrag in Quarantäne'
+      heading: Flagify-Moderationseinstellungen
+      introduction: 'Lege fest, wie Flagify reagiert, wenn die Anzahl der Meldungen von Community-Nutzern deinen Schwellenwert erreicht. Systemmeldungen von Erweiterungen wie „Approval“ und „Akismet“ werden dabei nicht berücksichtigt.'
       tab_label: Einstellungen
+      threshold_label: 'Schwellenwert für Meldungen'
