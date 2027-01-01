@@ -12,7 +12,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`huseyinfiliz/flagify`](https://github.com/huseyinfiliz/flagify) (14% complete)
+* [`huseyinfiliz/flagify`](https://github.com/huseyinfiliz/flagify) (25% complete)
 * [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
 * [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
 
@@ -29,9 +29,10 @@ CHANGELOG
 * [`huseyinfiliz/author-moderation`](https://github.com/huseyinfiliz/author-moderation) (14 added, 100% complete)
 * [`huseyinfiliz/language-detection`](https://github.com/huseyinfiliz/language-detection) (16 added, 100% complete)
 * [`huseyinfiliz/pickem`](https://github.com/huseyinfiliz/pickem) (6 added, 100% complete)
+* [`huseyinfiliz/sticky-title`](https://github.com/huseyinfiliz/sticky-title) (30 added, 10 changed, 100% complete)
 * [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (4 changed, 35% complete)
 * [`tryhackx/flarum-homepage-blocks`](https://github.com/TryHackX/flarum-homepage-blocks) (4 changed, 16% complete)
-* [`tryhackx/flarum-topic-rating`](https://github.com/TryHackX/flarum-topic-rating) (3 changed, 50% complete)
+* [`tryhackx/flarum-topic-rating`](https://github.com/TryHackX/flarum-topic-rating) (4 changed, 50% complete)
 
 
 All changes: [2.0.45...2.0.46](https://github.com/flarum-lang/german/compare/2.0.45...2.0.46).
