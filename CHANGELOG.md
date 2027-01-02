@@ -12,6 +12,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
+* [`fof/github-autolink`](https://github.com/FriendsOfFlarum/github-autolink) (69% complete)
 * [`huseyinfiliz/flagify`](https://github.com/huseyinfiliz/flagify) (25% complete)
 * [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
 * [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
@@ -26,6 +27,7 @@ CHANGELOG
 * [`flarum/gdpr`](https://github.com/flarum/gdpr) (4 added, 100% complete)
 * [`flarum/messages`](https://github.com/flarum/messages) (2 added, 100% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (4 added, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (18 added, 4 changed, 91% complete)
 * [`huseyinfiliz/author-moderation`](https://github.com/huseyinfiliz/author-moderation) (14 added, 100% complete)
 * [`huseyinfiliz/language-detection`](https://github.com/huseyinfiliz/language-detection) (16 added, 100% complete)
 * [`huseyinfiliz/pickem`](https://github.com/huseyinfiliz/pickem) (6 added, 100% complete)
