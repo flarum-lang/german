@@ -4,6 +4,17 @@
 
 fof-cookie-consent:
   admin:
+    sections:
+      banner:
+        label: Banner
+      colors:
+        label: Farben
+      preferences:
+        description: 'Das Dialogfenster, in dem Besucher sehen können, welche Cookies verwendet werden, und sie ihre Auswahl ändern können.'
+        label: Einstellungen
+      undeclared:
+        description: 'Cookies von Erweiterungen, die den „Cookie Consent Extender“ nicht implementiert haben.'
+        label: 'Nicht deklarierte Cookies'
     settings:
       allowedCookies: 'Diese Cookies nie löschen'
       allowedCookies_help: "Ein Name pro Zeile. Um ein Muster anzugeben, setze es in Schrägstriche, z. B. /^app_/.\nDie von Flarum selbst gesetzten Cookies bleiben immer erhalten.\n"
@@ -11,12 +22,15 @@ fof-cookie-consent:
       backgroundColor: Hintergrund
       buttonBackgroundColor: Hintergrund
       buttonTextColor: Text
+      button_background: 'Hintergrund der Schaltfläche'
+      button_text: 'Text der Schaltfläche'
       catchall_title: 'Nicht deklarierte Cookies'
       colors_help: "Das Banner passt sich dem Design Ihres Forums an, einschließlich des Dunkelmodus. Legen Sie eine Farbe\nfest, um das Design zu überschreiben – lassen Sie das Feld leer, um die Standardeinstellung zu übernehmen.\nEine von Ihnen festgelegte Farbe bleibt im Hell- und Dunkelmodus gleich; legen Sie daher neben der Textfarbe\nauch eine Hintergrundfarbe fest. Wenn Sie nur einen Hintergrund festlegen, wird der Text schwarz oder weiß\ndargestellt, um die Lesbarkeit zu gewährleisten.\n"
       configuration_button_title: 'Link „Weitere Informationen“'
       configuration_title: Einstellungen
       equalWeightButtons: 'Beide Schaltflächen gleiche darstellen'
       equalWeightButtons_help: 'Empfohlen. Wenn die Optionen „Akzeptieren“ und „Ablehnen“ identisch dargestellt werden, wird vermieden, dass Besucher durch die Darstellung verleitet werden, zuzustimmen.'
+      footerLink: 'Link in der Fußzeile anzeigen'
       layout: Layout
       layout_help: 'Steuert die Form und Gestaltung des Einwilligungsbanners.'
       layouts:
@@ -27,8 +41,8 @@ fof-cookie-consent:
         box_wide: 'Kasten (breit)'
         cloud: Wolke
         cloud_inline: 'Wolke (inline)'
-      learnMoreLinkUrl: Link
-      learnMoreLinkUrl_help: 'Lasse das Feld leer, um den Link auszublenden.'
+      learnMoreLinkUrl: '„Mehr erfahren“-Link'
+      learnMoreLinkUrl_help: 'Zum Beispiel die Adresse deiner Datenschutzerklärung. Lasse das Feld leer, um den Link auszublenden.'
       position: Position
       positions:
         bottom_center: 'Unten zentriert'
